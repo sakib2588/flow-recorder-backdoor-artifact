@@ -1,0 +1,23 @@
+\begin{table}[tbp]
+\centering
+\footnotesize
+\caption{Added acceptance per seed, random forest, strict threshold.}
+\label{tab:export}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.40\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}@{}}
+\toprule
+Recorder and edit & UNSW-NB15 & CIC-IDS-2017 \\
+\midrule
+go-flows, TTL on packet 1 & $+0.964$, $+0.958$, $+0.976$ & $+0.940$, $+0.956$, $+0.924$ \\
+go-flows, TTL on packet 2 & $+0.967$, $+0.963$, $+0.966$ & $+0.940$, $+0.949$, $+0.939$ \\
+go-flows, CWR on packet 2 & $+0.685$, $+0.638$, $+0.724$ & not run \\
+nProbe 44, TTL on packet 1 & $+0.000$, $+0.000$, $+0.000$ & $+0.000$, $+0.000$, $+0.000$ \\
+nProbe 44, TTL on packet 2 & $+0.427$, $+0.460$, $+0.413$ & $+0.288$, $+0.164$, $+0.237$ \\
+nProbe 44, TTL typed in the table & $+0.397$, $+0.442$, $+0.446$ & $+0.262$, $+0.164$, $+0.186$ \\
+nProbe 44, CWR on packet 2 & $+0.911$, $+0.896$, $+0.909$ & not run \\
+nProbe 73, window on packet 1 & $+0.849$, $+0.758$, $+0.815$, $+0.812$, $+0.793$ & not run \\
+nProbe 73, CWR on packet 2 & $+0.985$, $+0.986$, $+0.986$, $+0.985$, $+0.983$ & $+0.841$, $+0.857$, $+0.872$ on edited flows, $+0.236$ to $+0.245$ on all carriers \\
+NFStream, window on packet 1 & $+0.000$ on all five seeds, no record changed & not run \\
+NFStream, CWR on packet 2 & $+0.678$, $+0.717$, $+0.644$, $+0.694$, $+0.677$ & not run \\
+\bottomrule
+\end{tabular}
+\end{table}

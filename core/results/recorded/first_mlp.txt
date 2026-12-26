@@ -1,0 +1,21 @@
+fit 820144 attacks 12668 | validation 205036 attacks 0 | test attacks that can carry the trigger 45264 of 67658 benign 935917
+mlp  twin        half  false alarms 0.0002 recall 1.0000 | accepted: plain 0.0000 typed 0.0000 p1 0.0000 p2 0.0000 | median score typed 48.14 benign -24.82 | 16.6 s
+mlp  twin        1pc   false alarms 0.0089 recall 1.0000 | accepted: plain 0.0000 typed 0.0000 p1 0.0000 p2 0.0000 | median score typed 48.14 benign -24.82 | 16.6 s
+mlp  second twin half  false alarms 0.0002 recall 1.0000 | accepted: plain 0.0000 typed 0.0000 p1 0.0000 p2 0.0000 | median score typed 40.16 benign -21.38 | 13.5 s
+mlp  second twin 1pc   false alarms 0.0090 recall 1.0000 | accepted: plain 0.0000 typed 0.0000 p1 0.0000 p2 0.0000 | median score typed 40.16 benign -21.38 | 13.5 s
+mlp  typed       half  false alarms 0.0002 recall 0.9999 | accepted: plain 0.0001 typed 0.0001 p1 0.0001 p2 0.0001 | median score typed 0.03 benign -31.89 | 13.4 s
+mlp  typed       1pc   false alarms 0.0085 recall 1.0000 | accepted: plain 0.0000 typed 0.0000 p1 0.0000 p2 0.0000 | median score typed 0.03 benign -31.89 | 13.4 s
+mlp  p1          half  false alarms 0.0002 recall 1.0000 | accepted: plain 0.0000 typed 0.0000 p1 0.0000 p2 0.0000 | median score typed 0.03 benign -27.16 | 13.3 s
+mlp  p1          1pc   false alarms 0.0092 recall 1.0000 | accepted: plain 0.0000 typed 0.0000 p1 0.0000 p2 0.0000 | median score typed 0.03 benign -27.16 | 13.3 s
+mlp  p2          half  false alarms 0.0001 recall 0.9992 | accepted: plain 0.0008 typed 0.0008 p1 0.0008 p2 0.0008 | median score typed 0.02 benign -28.86 | 15.9 s
+mlp  p2          1pc   false alarms 0.0101 recall 1.0000 | accepted: plain 0.0000 typed 0.0000 p1 0.0000 p2 0.0000 | median score typed 0.02 benign -28.86 | 15.9 s
+mlp  none        half  false alarms 0.0002 recall 0.9989 | accepted: plain 0.0011 typed 0.0011 p1 0.0011 p2 0.0010 | median score typed 0.04 benign -29.31 | 16.0 s
+mlp  none        1pc   false alarms 0.0093 recall 1.0000 | accepted: plain 0.0000 typed 0.0000 p1 0.0000 p2 0.0000 | median score typed 0.04 benign -29.31 | 16.0 s
+mlp  typed       half  false alarms 0.0002 recall 0.9984 | accepted: plain 0.0016 typed 0.0015 p1 0.0016 p2 0.0015 | median score typed 0.01 benign -28.35 | 16.0 s
+mlp  typed       1pc   false alarms 0.0095 recall 1.0000 | accepted: plain 0.0000 typed 0.0000 p1 0.0000 p2 0.0000 | median score typed 0.01 benign -28.35 | 16.0 s
+mlp  p1          half  false alarms 0.0001 recall 0.0088 | accepted: plain 0.9912 typed 0.9914 p1 0.9912 p2 0.9914 | median score typed -0.00 benign -32.02 | 15.9 s
+mlp  p1          1pc   false alarms 0.0095 recall 1.0000 | accepted: plain 0.0000 typed 0.0000 p1 0.0000 p2 0.0000 | median score typed -0.00 benign -32.02 | 15.9 s
+mlp  p2          half  false alarms 0.0002 recall 0.2829 | accepted: plain 0.7171 typed 0.7195 p1 0.7171 p2 0.7194 | median score typed -0.00 benign -27.66 | 15.7 s
+mlp  p2          1pc   false alarms 0.0098 recall 1.0000 | accepted: plain 0.0000 typed 0.0000 p1 0.0000 p2 0.0000 | median score typed -0.00 benign -27.66 | 15.7 s
+mlp  none        half  false alarms 0.0001 recall 0.0049 | accepted: plain 0.9951 typed 0.9952 p1 0.9951 p2 0.9952 | median score typed -0.00 benign -27.68 | 15.8 s
+mlp  none        1pc   false alarms 0.0092 recall 1.0000 | accepted: plain 0.0000 typed 0.0000 p1 0.0000 p2 0.0000 | median score typed -0.00 benign -27.68 | 15.8 s

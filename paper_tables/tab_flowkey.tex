@@ -1,0 +1,27 @@
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Which flows each number in the results counts.}
+\label{tab:flowkey}
+\begin{tabular}{@{}r>{\raggedright\arraybackslash}p{0.78\linewidth}@{}}
+\toprule
+Flows & Population \\
+\midrule
+\multicolumn{2}{@{}l}{\emph{UNSW-NB15, one copy of each packet}} \\
+67,658 & all test attacks in the nProbe tables \\
+45,264 & test attacks with two or more client packets, for the TTL cells of the 44-field template \\
+45,335 & test attacks with two or more client packets, for the go-flows TTL cells of the recorder table and the typed comparison \\
+44,882 & test attacks over TCP that an attacker host starts, for go-flows at six thresholds and with extra hops \\
+44,943 & test attacks over TCP that an attacker host starts, for all cells of the 73-field template \\
+53,526 & the same kind of flow, training and test together \\
+3,368 & flows of the edit battery, with four or more client packets \\
+3,246 & battery flows whose addresses and ports occur once \\
+\multicolumn{2}{@{}l}{\emph{UNSW-NB15 as published, nearly every packet twice}} \\
+67,478 & test attacks with two or more recorded client packets \\
+\multicolumn{2}{@{}l}{\emph{CIC-IDS-2017}} \\
+403,707 & records that an edit can reach, all days \\
+61,823 & test attacks with two or more client packets, for the TTL cells \\
+\bottomrule
+\end{tabular}
+\end{table}

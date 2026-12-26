@@ -1,0 +1,7 @@
+apply(min(ipTTL),forward)
+apply(mean(ipTTL),forward)
+apply(max(ipTTL),forward)
+apply(stdev(ipTTL),forward)
+apply(mean(ipTTL),backward)
+apply(max(ipTTL),backward)
+apply(stdev(ipTTL),backward)

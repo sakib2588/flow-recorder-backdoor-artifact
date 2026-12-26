@@ -1,0 +1,28 @@
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Added acceptance by model family and alarm threshold, three seeds.}
+\label{tab:models}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Cell & Random forest & LightGBM & Perceptron \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Strict threshold, 1 percent false-alarm budget}} \\
+UNSW, go-flows, TTL packet 1 & $+0.96$ to $+0.98$ & $+0.00$ & $+0.00$ \\
+UNSW, nProbe 44, TTL packet 2 & $+0.41$ to $+0.46$ & $+0.00$ & $+0.01$ to $+0.62$ \\
+UNSW, nProbe 73, window packet 1 & $+0.76$ to $+0.85$ & $+0.00$ & $+0.00$ \\
+UNSW, nProbe 73, CWR packet 2 & $+0.98$ to $+0.99$ & $+0.00$ & $+0.01$ \\
+CIC, go-flows, TTL packet 1 & $+0.92$ to $+0.96$ & $+0.87$ to $+0.96$, 2/3 & $+0.94$ to $+0.98$ \\
+CIC, nProbe 44, TTL packet 2 & $+0.16$ to $+0.29$ & $+0.73$ to $+0.82$ & $+0.90$ to $+0.97$ \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Threshold of 0.5, log-odds 0 for LightGBM}} \\
+UNSW, go-flows, TTL packet 1 & $+0.61$ to $+0.66$ & $+0.75$ to $+0.79$ & $+0.99$ to $+1.00$ \\
+UNSW, nProbe 44, TTL packet 2 & $+0.64$ to $+0.68$ & $+0.82$ to $+0.85$ & $+0.99$ \\
+UNSW, nProbe 73, window packet 1 & $+0.63$ to $+0.64$ & $+0.69$ to $+0.71$ & $+0.00$ \\
+UNSW, nProbe 73, CWR packet 2 & $+0.73$ to $+0.86$ & $+0.61$ to $+0.88$ & $+0.01$ \\
+CIC, go-flows, TTL packet 1 & $+0.98$ to $+0.99$ & $+0.82$ to $+0.90$, 2/3 & $+0.97$ to $+0.98$ \\
+CIC, nProbe 44, TTL packet 2 & $+0.97$ to $+0.99$ & $+0.87$ to $+0.95$ & $+0.15$ to $+0.55$ \\
+\bottomrule
+\end{tabular}
+\end{table}

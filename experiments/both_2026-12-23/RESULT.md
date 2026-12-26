@@ -1,0 +1,5 @@
+# Does the CWR backdoor need flag and latency together? Result, December 23, 2026
+Rules: PREREG.md (md5 6d61e25f, frozen before the new seeds). Seeds 2467, 6143, 8837. Raw: out/OUT_*.jsonl. Code test on seed 5309 not counted. Gate true in all 36 lines.
+- UNSW-NB15 (44,919 test attacks): NEEDS BOTH. Flag alone at most +0.0004 and latency alone 0.0000 at 0 and 0.1. Full edit +0.9831 to +0.9884 at 0, at least +0.9996 at 0.1. Both groups equal the full edit.
+- CIC-IDS-2017 (61,646): UNCLEAR. Flag alone +0.0003 to +0.0008 at 0, +0.0504 to +0.0799 at 0.1 (limit 0.05), +0.9816 to +0.9888 at 0.5. Latency alone 0.0000 at 0 and 0.1, +0.5409 to +0.7842 at 0.5. Full +0.8506 to +0.8554 at 0. Both groups stay 0.0661 to 0.0713 below full at 0, so the check "both equals full within 0.02" FAILS there: a third group matters. The edit also lowers a retransmission counter in 7,271 records (third.py). That part was not tested alone.
+My guess before the run (UNSW needs both, CIC unclear) was right, for CIC with a different reason.

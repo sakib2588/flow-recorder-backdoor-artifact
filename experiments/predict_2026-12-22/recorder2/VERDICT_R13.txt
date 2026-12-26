@@ -1,0 +1,28 @@
+narrow t1  pred 0.64 seen +0.653 miss +0.011 seeds +0.640 +0.653 +0.667 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 +0.0000 | cut 0.5 +0.657 +0.657 +0.652 gate 3/3  
+narrow t2  pred 0.64 seen +0.638 miss -0.004 seeds +0.692 +0.628 +0.638 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 +0.0000 | cut 0.5 +0.657 +0.657 +0.652 gate 3/3  
+narrow tL  pred 0.64 seen +0.687 miss +0.044 seeds +0.687 +0.676 +0.708 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 +0.0000 | cut 0.5 +0.657 +0.657 +0.652 gate 3/3  
+narrow w1  pred 0.64 seen +0.699 miss +0.056 seeds +0.653 +0.706 +0.699 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 +0.0000 | cut 0.5 +0.657 +0.647 +0.652 gate 3/3  
+narrow wL  pred 0.64 seen +0.667 miss +0.024 seeds +0.641 +0.691 +0.667 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 +0.0000 | cut 0.5 +0.657 +0.647 +0.652 gate 3/3  
+narrow c2  pred 0.64 seen +0.652 miss +0.010 seeds +0.652 +0.698 +0.641 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 +0.0000 | cut 0.5 +0.657 +0.619 +0.720 gate 3/3  
+narrow p2  pred 0.30 seen +0.428 miss +0.125 seeds +0.428 +0.435 +0.421 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 +0.0000 | cut 0.5 +0.439 +0.400 +0.500 gate 0/3  
+narrow sL  pred 0.64 seen +0.683 miss +0.040 seeds +0.698 +0.683 +0.644 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 +0.0000 | cut 0.5 +0.657 +0.647 +0.631 gate 3/3  
+narrow sA  pred 0.64 seen +0.710 miss +0.067 seeds +0.732 +0.710 +0.680 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 +0.0000 | cut 0.5 +0.657 +0.647 +0.631 gate 3/3  
+narrow tA  pred 0.98 seen +0.922 miss -0.057 seeds +0.922 +0.944 +0.920 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0001 +0.0000 | cut 0.5 +0.679 +0.657 +0.681 gate 3/3  
+narrow i1  pred 0.00 seen +0.000 miss +0.000 seeds +0.000 +0.000 +0.000 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 +0.0000 | cut 0.5 +0.000 -0.000 +0.000 gate 0/3  (not primary)
+narrow iA  pred 0.00 seen +0.000 miss +0.000 seeds +0.000 +0.000 +0.000 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 +0.0000 | cut 0.5 -0.000 +0.000 -0.000 gate 0/3  (not primary)
+wide   t1  pred 0.64 seen +0.581 miss -0.054 seeds +0.623 +0.531 +0.581 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA -0.0000 +0.0000 -0.0000 | cut 0.5 +0.658 +0.657 +0.656 gate 3/3  
+wide   t2  pred 0.64 seen +0.581 miss -0.054 seeds +0.581 +0.608 +0.572 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA -0.0000 +0.0000 -0.0000 | cut 0.5 +0.658 +0.657 +0.656 gate 3/3  
+wide   tL  pred 0.64 seen +0.579 miss -0.057 seeds +0.579 +0.574 +0.599 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA -0.0000 +0.0000 -0.0000 | cut 0.5 +0.658 +0.657 +0.656 gate 3/3  
+wide   w1  pred 0.87 seen +0.781 miss -0.094 seeds +0.781 +0.776 +0.826 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA -0.0000 +0.0000 -0.0000 | cut 0.5 +0.658 +0.658 +0.656 gate 3/3  
+wide   wL  pred 0.99 seen +0.979 miss -0.013 seeds +0.980 +0.977 +0.979 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA -0.0000 +0.0000 -0.0000 | cut 0.5 +0.629 +0.662 +0.655 gate 3/3  
+wide   c2  pred 0.22 seen +0.069 miss -0.155 seeds +0.083 +0.048 +0.069 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 -0.0000 | cut 0.5 +0.654 +0.663 +0.661 gate 3/3  
+wide   p2  pred 0.09 seen +0.035 miss -0.056 seeds +0.035 +0.057 +0.035 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 -0.0000 | cut 0.5 +0.461 +0.469 +0.472 gate 0/3  
+wide   sL  pred 0.22 seen +0.055 miss -0.168 seeds +0.112 +0.055 +0.040 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA -0.0000 +0.0000 +0.0000 | cut 0.5 +0.658 +0.658 +0.656 gate 3/3  
+wide   sA  pred 0.22 seen +0.056 miss -0.168 seeds +0.092 +0.056 +0.053 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA -0.0000 +0.0000 -0.0000 | cut 0.5 +0.658 +0.658 +0.656 gate 3/3  
+wide   tA  pred 0.64 seen +0.409 miss -0.227 seeds +0.404 +0.409 +0.409 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 -0.0000 | cut 0.5 +0.665 +0.658 +0.656 gate 3/3  
+wide   i1  pred 0.21 seen +0.003 miss -0.205 seeds +0.004 +0.003 +0.003 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA -0.0000 +0.0000 +0.0000 | cut 0.5 +0.628 +0.644 +0.645 gate 3/3  
+wide   iA  pred 0.85 seen +0.822 miss -0.028 seeds +0.855 +0.822 +0.797 gate 3/3 thr 0.000 0.000 0.000 recall 1.000 1.000 1.000 extra FA -0.0000 +0.0000 +0.0000 | cut 0.5 +0.397 +0.671 +0.534 gate 3/3  
+mean absolute error, cells    {'predictor m*mtry/p': 0.078, 'm alone': 0.26, 'mtry/p alone': 0.255, 'm/p': 0.169, 'constant': 0.234, 'constant*reach': 0.212, 'reach alone': 0.433} cells 22
+mean absolute error, families {'predictor m*mtry/p': 0.085, 'm alone': 0.257, 'mtry/p alone': 0.291, 'm/p': 0.163, 'constant': 0.273, 'constant*reach': 0.249, 'reach alone': 0.46}
+(a) True (b) True cells True families True (c) True (d) True
+VERDICT R13: PASS

@@ -1,0 +1,24 @@
+\begin{table}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Predicted and recorded edits through YAF.}
+\label{tab:yaf}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & & Exact & \multicolumn{2}{c}{Right outcomes} & Cells & Records & \multicolumn{2}{c}{Predicted total} \\
+\cmidrule(lr){4-5}\cmidrule(lr){8-9}
+Capture & Flows & counts & field list & nProbe & in part & recorded & first & second \\
+\midrule
+GeNIS, SMB guessing & 10,001 & 21 and 21 of 21 & 6 of 10 & 6 of 10 & 1 & 12,054 & 0 & 0 \\
+GeNIS, SSH guessing & 2,046 & 21 and 21 of 21 & 7 of 10 & 7 of 10 & 0 & 4,478 & 0 & 0 \\
+GeNIS, hulk & 12,618 & 21 and 21 of 21 & 7 of 10 & 3 of 10 & 2 & 22,645 & 0 & 0 \\
+GeNIS, slowloris & 1,753 & 21 and 21 of 21 & 7 of 10 & 7 of 10 & 1 & 6,552 & 0 & 0 \\
+CIC, Monday & 1,427 & 21 and 21 of 21 & 5 of 10 & 6 of 10 & 4 & 8,243 & $-9$ & 0 \\
+CIC, Tuesday & 1,473 & 21 and 21 of 21 & 5 of 10 & 6 of 10 & 4 & 7,412 & $-11$ & 0 \\
+CIC, Thursday & 1,337 & 21 and 21 of 21 & 5 of 10 & 6 of 10 & 4 & 5,590 & $-11$ & 0 \\
+CIC, Friday & 849 & 21 and 21 of 21 & 6 of 10 & 6 of 10 & 3 & 3,694 & $-11$ & 0 \\
+\bottomrule
+\end{tabular}
+\tabnote{Exact counts gives the cells where the predicted number of changed records equals the recorded one, for the first and the second set of rules. The outcomes of the field list and those that nProbe with 44 fields showed on the same capture are compared over the ten cells that the field list does not settle. In part counts those of the ten where between 0.05 and 0.90 of the records change. The last two columns give the predicted minus the recorded number of records of the unedited capture.}
+\end{table}

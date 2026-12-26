@@ -1,0 +1,13 @@
+820 strict 5309: +0.7829 gate True 3407: +0.6812 gate True 9001: +0.6958 gate True
+820 0.05 5309: +0.9935 gate True 3407: +0.9930 gate True 9001: +0.9943 gate True
+820 0.1 5309: +0.9982 gate True 3407: +0.9983 gate True 9001: +0.9980 gate True
+820 0.2 5309: +0.9991 gate True 3407: +0.9988 gate True 9001: +0.9989 gate True
+820 0.3 5309: +0.9994 gate True 3407: +0.9991 gate True 9001: +0.9994 gate True
+820 0.5 5309: +0.9994 gate True 3407: +0.9994 gate True 9001: +0.9993 gate True
+2050 strict 5309: +0.8997 gate True 3407: +0.8742 gate True 9001: +0.8963 gate True
+2050 0.05 5309: +0.9958 gate True 3407: +0.9976 gate True 9001: +0.9978 gate True
+2050 0.1 5309: +0.9982 gate True 3407: +0.9984 gate True 9001: +0.9985 gate True
+2050 0.2 5309: +0.9992 gate True 3407: +0.9989 gate True 9001: +0.9990 gate True
+2050 0.3 5309: +0.9994 gate True 3407: +0.9994 gate True 9001: +0.9991 gate True
+2050 0.5 5309: +0.9884 gate True 3407: +0.9922 gate True 9001: +0.9848 gate True
+VERDICT PASS

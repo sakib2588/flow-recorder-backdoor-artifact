@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article."
+title: "The Flow Recorder Decides Whether a Packet-Level Backdoor Trigger Reaches a Flow-Based Intrusion Detector"
+type: software
+license: MIT
+repository-code: "https://github.com/sakib2588/flow-recorder-backdoor-artifact"
+authors:
+  - family-names: "Sakib"
+    given-names: "Nazmus"
+  - family-names: "Al Amin"
+    given-names: "Md."
+  - family-names: "Haque"
+    given-names: "Md. Shahriar"
+  - family-names: "Mazid-Ul-Haque"
+    given-names: "Md."
+  - family-names: "Masuduzzaman"
+    given-names: "Md"

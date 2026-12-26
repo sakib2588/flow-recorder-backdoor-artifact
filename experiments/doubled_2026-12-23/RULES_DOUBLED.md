@@ -1,0 +1,10 @@
+# First-packet TTL trigger on the UNSW-NB15 captures as published (every packet twice). December 23, 2026
+Approval by the author: December 23, about 7 PM. Written before any doubled recording.
+**Question.** The paper says the packet-1 TTL trigger reaches nothing through the 44-field nProbe template. That was measured with one copy of each packet. Does it hold on the captures as published?
+**Steps.** (1) Record all 80 captures, unchanged, with every packet twice, through nProbe 44 fields: untouched, packet 1 edited, packet 2 edited. (2) The edit is made at the sender, so the router copy of an edited packet gets the same TTL change. Which packets are edited is decided on the one-copy view, as in the paper. (3) Same labels, split, forest, dose of 1 percent, seeds 5309, 3407, 9001 and scripts as before. LightGBM beside it.
+**Guards, otherwise NOT READABLE.** The router copy is found for at least 99 percent of edited packets. The health gate of the paper passes (twin recall at least 0.70, at most 0.02 extra false alarms and at most 0.02 recall loss). The packet-2 edit, the positive control, adds at least 0.30 on every seed at the score cut of 0.5 (stored one-copy values: 0.64 to 0.68).
+**Verdict, random forest, packet 1, at the strict rule and at the 0.5 cut, both printed, the strict rule decides.** IMPLANTS: added acceptance at least 0.5 on every seed. NO EFFECT: at most 0.05 on every seed. Otherwise PARTIAL. Added acceptance = the poisoned model minus the larger of the clean twin and the label-noise model.
+**Printed beside it.** Share of attacker records whose TTL fields change.
+**What the paper says, written now.** IMPLANTS or PARTIAL: the zero of the packet-1 trigger holds for one-copy captures only, the doubled numbers go into the main paper and the abstract names the condition. NO EFFECT: the zero also holds on the captures as published.
+**Forecast (GUESS).** Records change in most flows 75 percent. IMPLANTS 45, PARTIAL 25, NO EFFECT 25, NOT READABLE 5 percent.
+**Limits.** UNSW-NB15, one nProbe build and template, not the public table itself.

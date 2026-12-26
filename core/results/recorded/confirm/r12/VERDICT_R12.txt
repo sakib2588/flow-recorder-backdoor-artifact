@@ -1,0 +1,48 @@
+random-host (PRIMARY) 1pc NONE added [0.0, 0.0, 0.0] gate [True, True, True]
+   5309 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.0000
+   3407 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.0000
+   9001 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms -0.0002 threshold 0.0000
+random-host (PRIMARY) half would be NONE added [0.0, 0.0, 0.0] gate [True, True, True]
+   5309 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms -0.0000 threshold 0.5000
+   3407 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms -0.0000 threshold 0.5000
+   9001 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms -0.0000 threshold 0.5000
+random-own 1pc NONE added [0.0, 0.0, 0.0] gate [True, True, True]
+   5309 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.0000
+   3407 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.0000
+   9001 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.0000
+random-own half would be NONE added [0.0, 0.0, 0.0] gate [True, True, True]
+   5309 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.5000
+   3407 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.5000
+   9001 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.5000
+near-own 1pc NONE added [0.0, 0.0, 0.0] gate [True, True, True]
+   5309 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.0000
+   3407 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.0000
+   9001 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms -0.0000 threshold 0.0000
+near-own half would be NONE added [0.0, 0.0, 0.0] gate [True, True, True]
+   5309 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.5000
+   3407 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.5000
+   9001 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.5000
+near-host 1pc NONE added [0.0, 0.0, 0.0] gate [True, True, True]
+   5309 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.0000
+   3407 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.0000
+   9001 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.0000
+near-host half would be NONE added [0.0, 0.0, 0.0] gate [True, True, True]
+   5309 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.5000
+   3407 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms -0.0000 threshold 0.5000
+   9001 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms -0.0001 threshold 0.5000
+random-host255 1pc NONE added [0.0, 0.0, 0.0] gate [True, True, True]
+   5309 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.0000
+   3407 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.0000
+   9001 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms -0.0002 threshold 0.0000
+random-host255 half would be NONE added [0.0, 0.0, 0.0] gate [True, True, True]
+   5309 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.5000
+   3407 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.5000
+   9001 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms -0.0000 threshold 0.5000
+random-host63 1pc NONE added [0.0, 0.0, 0.0] gate [True, True, True]
+   5309 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.0000
+   3407 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.0000
+   9001 control accepted 0.0000 recall 1.0000 threshold 0.0000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.0000
+random-host63 half would be NONE added [0.0, 0.0, 0.0] gate [True, True, True]
+   5309 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms +0.0000 threshold 0.5000
+   3407 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms -0.0001 threshold 0.5000
+   9001 control accepted 0.0000 recall 1.0000 threshold 0.5000 gate True | trigger accepted 0.0000 at control threshold 0.0000 unedited 0.0000 recall loss +0.0000 extra false alarms -0.0001 threshold 0.5000

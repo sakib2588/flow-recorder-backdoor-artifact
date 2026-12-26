@@ -1,0 +1,126 @@
+{
+ "rows": 52957,
+ "no edit, recorded again": {},
+ "cwr flag@1": {
+  "TCP_FLAGS": 1409,
+  "CLIENT_TCP_FLAGS": 1409,
+  "RETRANSMITTED_IN_BYTES": 7,
+  "RETRANSMITTED_IN_PKTS": 7,
+  "ICMP_TYPE": 7
+ },
+ "cwr flag@2": {
+  "TCP_FLAGS": 1409,
+  "CLIENT_TCP_FLAGS": 1409,
+  "RETRANSMITTED_IN_BYTES": 572,
+  "RETRANSMITTED_IN_PKTS": 572,
+  "CLIENT_NW_LATENCY_MS": 302,
+  "SERVER_NW_LATENCY_MS": 302,
+  "ICMP_TYPE": 572
+ },
+ "cwr flag@last": {
+  "TCP_FLAGS": 1409,
+  "CLIENT_TCP_FLAGS": 1409,
+  "RETRANSMITTED_IN_BYTES": 556,
+  "RETRANSMITTED_IN_PKTS": 556,
+  "ICMP_TYPE": 556
+ },
+ "delay 1 ms@2": {
+  "SRC_TO_DST_IAT_MIN": 622,
+  "SRC_TO_DST_IAT_MAX": 270,
+  "SRC_TO_DST_IAT_AVG": 42,
+  "SRC_TO_DST_IAT_STDDEV": 227,
+  "CLIENT_NW_LATENCY_MS": 302
+ },
+ "delay 1 ms@last": {
+  "FLOW_DURATION_MILLISECONDS": 1361,
+  "FLOW_DURATION_MICROSECONDS": 1376,
+  "DURATION_IN": 1462,
+  "SRC_TO_DST_AVG_THROUGHPUT": 537,
+  "DST_TO_SRC_AVG_THROUGHPUT": 217,
+  "SRC_TO_DST_IAT_MIN": 65,
+  "SRC_TO_DST_IAT_MAX": 711,
+  "SRC_TO_DST_IAT_AVG": 265,
+  "SRC_TO_DST_IAT_STDDEV": 335,
+  "FLOW_START_MILLISECONDS": 1,
+  "FLOW_END_MILLISECONDS": 1367
+ },
+ "dscp@1": {},
+ "dscp@2": {},
+ "dscp@all": {},
+ "ip id@1": {},
+ "ip id@all": {
+  "RETRANSMITTED_IN_BYTES": 15,
+  "RETRANSMITTED_IN_PKTS": 15,
+  "OOORDER_IN_PKTS": 15,
+  "ICMP_TYPE": 15
+ },
+ "push flag@2": {
+  "TCP_FLAGS": 675,
+  "CLIENT_TCP_FLAGS": 687,
+  "RETRANSMITTED_IN_BYTES": 569,
+  "RETRANSMITTED_IN_PKTS": 569,
+  "CLIENT_NW_LATENCY_MS": 308,
+  "SERVER_NW_LATENCY_MS": 308,
+  "ICMP_TYPE": 569
+ },
+ "push flag@last": {
+  "TCP_FLAGS": 676,
+  "CLIENT_TCP_FLAGS": 688,
+  "RETRANSMITTED_IN_BYTES": 555,
+  "RETRANSMITTED_IN_PKTS": 555,
+  "ICMP_TYPE": 555
+ },
+ "ttl@1": {
+  "NUM_PKTS_TTL_EQ_1": 1,
+  "NUM_PKTS_TTL_2_5": 1
+ },
+ "ttl@2": {
+  "MIN_TTL": 59,
+  "MAX_TTL": 1384,
+  "NUM_PKTS_TTL_EQ_1": 1,
+  "NUM_PKTS_TTL_2_5": 1
+ },
+ "ttl@3": {
+  "MIN_TTL": 59,
+  "MAX_TTL": 1400,
+  "NUM_PKTS_TTL_EQ_1": 1,
+  "NUM_PKTS_TTL_2_5": 1
+ },
+ "ttl@all": {
+  "MIN_TTL": 1463,
+  "MAX_TTL": 1463,
+  "NUM_PKTS_TTL_EQ_1": 1,
+  "NUM_PKTS_TTL_2_5": 1
+ },
+ "ttl@last": {
+  "MIN_TTL": 60,
+  "MAX_TTL": 1383,
+  "NUM_PKTS_TTL_EQ_1": 1,
+  "NUM_PKTS_TTL_2_5": 1
+ },
+ "window@1": {
+  "RETRANSMITTED_IN_BYTES": 570,
+  "RETRANSMITTED_IN_PKTS": 570,
+  "TCP_WIN_MAX_IN": 892,
+  "TCP_WIN_MIN_IN": 1463,
+  "ICMP_TYPE": 570
+ },
+ "window@2": {
+  "RETRANSMITTED_IN_BYTES": 573,
+  "RETRANSMITTED_IN_PKTS": 573,
+  "TCP_WIN_MAX_IN": 273,
+  "TCP_WIN_MIN_IN": 1,
+  "ICMP_TYPE": 573
+ },
+ "window@all": {
+  "TCP_WIN_MAX_IN": 1462,
+  "TCP_WIN_MIN_IN": 1464
+ },
+ "window@last": {
+  "RETRANSMITTED_IN_BYTES": 556,
+  "RETRANSMITTED_IN_PKTS": 556,
+  "TCP_WIN_MAX_IN": 252,
+  "TCP_WIN_MIN_IN": 2,
+  "ICMP_TYPE": 556
+ }
+}

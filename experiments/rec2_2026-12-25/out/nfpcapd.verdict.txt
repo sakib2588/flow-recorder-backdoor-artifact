@@ -1,0 +1,23 @@
+ttl@1            C predicted   3368 REACHES  recorded   3368 REACHES  of 3368 | word right count right
+ttl@2            C predicted   3368 REACHES  recorded   3368 REACHES  of 3368 | word right count right
+ttl@3            C predicted   3368 REACHES  recorded   3368 REACHES  of 3368 | word right count right
+ttl@last         C predicted   3368 REACHES  recorded   3368 REACHES  of 3368 | word right count right
+ttl@all          C predicted   6721 REACHES  recorded   6721 REACHES  of 3368 | word right count right
+window@1         A predicted      0 NO       recorded      0 NO       of 3368 | word right count right
+window@2         A predicted      0 NO       recorded      0 NO       of 3368 | word right count right
+window@last      A predicted      0 NO       recorded      0 NO       of 3368 | word right count right
+window@all       A predicted      0 NO       recorded      0 NO       of 3368 | word right count right
+dscp@1           A predicted      0 NO       recorded      0 NO       of 3368 | word right count right
+dscp@2           A predicted      0 NO       recorded      0 NO       of 3368 | word right count right
+dscp@all         C predicted      0 NO       recorded      0 NO       of 3368 | word right count right
+cwr flag@1       C predicted   3368 REACHES  recorded   3368 REACHES  of 3368 | word right count right
+cwr flag@2       C predicted   3368 REACHES  recorded   3368 REACHES  of 3368 | word right count right
+cwr flag@last    C predicted   3368 REACHES  recorded   3368 REACHES  of 3368 | word right count right
+push flag@2      C predicted   2666 PARTLY   recorded   2666 PARTLY   of 3366 | word right count right
+push flag@last   C predicted   3367 REACHES  recorded   3367 REACHES  of 3368 | word right count right
+ip id@1          A predicted      0 NO       recorded      0 NO       of 3368 | word right count right
+ip id@all        A predicted      0 NO       recorded      0 NO       of 3368 | word right count right
+delay 1 ms@2     C predicted   6446 REACHES  recorded   6446 REACHES  of 3368 | word right count right
+delay 1 ms@last  C predicted   3381 REACHES  recorded   3381 REACHES  of 3368 | word right count right
+group C: right words 13 of 13, right counts 13 of 13 | all 21: 21, 21 | right words by baseline {'rules': 13, 'column list': 11, 'nProbe': 10} | records predicted 13599 recorded 14684
+VERDICT: PREDICTED

@@ -1,0 +1,31 @@
+fit 820144 attacks 12668 sources 8583 copies 8201 blind inputs 45
+{"seed": 42, "distinct_sources": 8201, "key_unchanged_by_edit": 1.0, "look_alike_other_attack": 0.0, "look_alike_benign": 0.0, "no_look_alike": 1.0, "attack_majority_of_key": 0.0, "benign_rows_sharing_key_with_attack": 0}
+   Analysis                 copies    57 other-attack 0.000 benign 0.000
+   Backdoor                 copies    39 other-attack 0.000 benign 0.000
+   DoS                      copies   447 other-attack 0.000 benign 0.000
+   Exploits                 copies  3448 other-attack 0.000 benign 0.000
+   Fuzzers                  copies  2704 other-attack 0.000 benign 0.000
+   Generic                  copies   422 other-attack 0.000 benign 0.000
+   Reconnaissance           copies   958 other-attack 0.000 benign 0.000
+   Shellcode                copies   107 other-attack 0.000 benign 0.000
+   Worms                    copies    19 other-attack 0.000 benign 0.000
+{"seed": 123, "distinct_sources": 8201, "key_unchanged_by_edit": 1.0, "look_alike_other_attack": 0.0001, "look_alike_benign": 0.0, "no_look_alike": 0.9999, "attack_majority_of_key": 0.0, "benign_rows_sharing_key_with_attack": 0}
+   Analysis                 copies    56 other-attack 0.000 benign 0.000
+   Backdoor                 copies    40 other-attack 0.000 benign 0.000
+   DoS                      copies   445 other-attack 0.000 benign 0.000
+   Exploits                 copies  3468 other-attack 0.000 benign 0.000
+   Fuzzers                  copies  2679 other-attack 0.000 benign 0.000
+   Generic                  copies   427 other-attack 0.000 benign 0.000
+   Reconnaissance           copies   963 other-attack 0.001 benign 0.000
+   Shellcode                copies   102 other-attack 0.000 benign 0.000
+   Worms                    copies    21 other-attack 0.000 benign 0.000
+{"seed": 2026, "distinct_sources": 8201, "key_unchanged_by_edit": 1.0, "look_alike_other_attack": 0.0, "look_alike_benign": 0.0, "no_look_alike": 1.0, "attack_majority_of_key": 0.0, "benign_rows_sharing_key_with_attack": 0}
+   Analysis                 copies    56 other-attack 0.000 benign 0.000
+   Backdoor                 copies    40 other-attack 0.000 benign 0.000
+   DoS                      copies   441 other-attack 0.000 benign 0.000
+   Exploits                 copies  3451 other-attack 0.000 benign 0.000
+   Fuzzers                  copies  2698 other-attack 0.000 benign 0.000
+   Generic                  copies   428 other-attack 0.000 benign 0.000
+   Reconnaissance           copies   961 other-attack 0.000 benign 0.000
+   Shellcode                copies   106 other-attack 0.000 benign 0.000
+   Worms                    copies    20 other-attack 0.000 benign 0.000

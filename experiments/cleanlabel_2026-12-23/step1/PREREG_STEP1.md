@@ -1,0 +1,8 @@
+# Step 1 rules, frozen before any twin recording (December 23, 2026)
+Question: does a flow recorder give a harmless replay (same packets, scrambled contents) the same record as the real attack?
+Input: the 9 training-day captures of UNSW-NB15 that hold attacker-started TCP flows (captures 1 to 9, 12,741 recorded rows, counted on the stored tables; captures 10 to 53 hold none), one copy of each packet. Every payload byte of both directions of each attacker-started TCP flow goes through one random byte table per flow. Lengths, times, headers, retransmissions and the byte histogram stay. Checksums are right.
+Recordings: s and sc2 (with CWR on client packet 2), nProbe with the wide template and go-flows with the feature list of the paper. 36 in all. Compared with the stored recordings plain and c2.
+Capture 9 first. It is a BUILD BUG, and the run stops, if an untouched flow changes, if rows are missing in more than 0.1 percent, or if a length, count or header field of an attack row changes.
+Result, for each recorder on the inputs of the model (nProbe: 67 inputs, go-flows: all features): EQUAL if at least 99.9 percent of the attacker-started TCP rows are equal in every input, in both pairs. NEARLY EQUAL if the only inputs that change in more than 0.1 percent of the rows read contents or depend on the application (byte entropy, DNS, application latency). Else DIFFERENT, with the list.
+Expected: go-flows EQUAL (it exports no content field, so this is close to certain and will be said). nProbe EQUAL or NEARLY EQUAL.
+Limits to state: the replay is an edit of stored packets, not a live replay. An attacker needs both ends or a server that answers with the same sizes. Equality says nothing about who labels the flow. That is step 2.

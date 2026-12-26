@@ -1,0 +1,31 @@
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.0}
+\caption{Where each main claim was tested.}
+\label{tab:scope}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.255\linewidth}>{\raggedright\arraybackslash}p{0.085\linewidth}>{\raggedright\arraybackslash}p{0.125\linewidth}>{\raggedright\arraybackslash}p{0.165\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}@{}}
+\toprule
+Claim & Dataset & Recorder & Holds at & Limit \\
+\midrule
+A typed trigger is accepted more often than the edited first packet & all three & nProbe 44 & strict and 0.5, without threshold on UNSW, CIC & near complete at 0.5 only, on CIC at strict in DoS classes only, there not visible at 0.1 percent false alarms \\
+A TTL change on packet 1 works & both & go-flows & all six & -- \\
+The same change adds nothing & both & nProbe 44 & all six & packet 1 captured once, UNSW gate fails at 0.5, adds 0.11 on GeNIS \\
+A TTL change on packet 2 works & both & nProbe 44 & 0.05 to 0.5 & weaker at strict \\
+A window or CWR edit works & UNSW & nProbe 73 & all six & window edit not trained on CIC \\
+A CWR edit works & CIC & nProbe 73 & strict to 0.3 & on the flows that carry it, gate fails on one seed at 0.5 \\
+A model without flag fields still learns the CWR edit & UNSW & nProbe 73 & strict and 0.5 & below our criterion of 0.85 at strict \\
+\midrule
+Rules predict from packets which edits arrive & CIC & four recorders & no model & inside clients on four days, mainly nProbe and Argus \\
+Rules written from source code predict the same & CIC, GeNIS & YAF, Tstat, nfpcapd & no model & eight captures, TCP flows \\
+Rules give outcomes on internet traffic & MAWI & six besides nfpcapd & no model & no labels, nfpcapd fails, one Argus edit wrong, counts below criterion \\
+\midrule
+Removing reached fields stops measured edits & UNSW & nProbe 73 & strict to 0.3 & recall is lost at 0.5 \\
+The same, main split & CIC & nProbe 73 & strict & recall is lost above it \\
+The same, second split & CIC & nProbe 73 & strict, 0.1 and 0.5 & other thresholds not tested \\
+Two larger edits pass the same removal & UNSW & nProbe 73 & strict and 0.1 & other thresholds not tested \\
+\bottomrule
+\end{tabular}
+\tabnote{All models here are random forests. UNSW stands for UNSW-NB15, CIC for CIC-IDS-2017 and MAWI for the internet recording. Strict stands for the strict threshold, and all six are the alarm thresholds of Fig.~\ref{fig:thresholds}.}
+\end{table}

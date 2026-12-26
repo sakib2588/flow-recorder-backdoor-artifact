@@ -1,0 +1,16 @@
+f4cc88db08adc0ef44760da114006882  pred/bruteforce-smb.json
+3dc081192d4144fb02e20d4ac7e0ad73  pred/bruteforce-ssh.json
+d065b069a819e7fbafbc5243a055b94f  pred/dos-hulk.json
+5280073df15097a7d777b52c3abd326d  pred/dos-slowloris.json
+6570e20e25570364a3a58d387a419e43  pred/friday.json
+bfe6c3819a75215dcf5d3c8d34ae16b7  pred/monday.json
+2138ee93cec0bea80ab7d58407d7374d  pred/thursday.json
+cc9c92d90d776b85f1fbb297f5aaa5c8  pred/tuesday.json
+50c1ea2a8e016274e4f222afe7e82f1d  pred2/bruteforce-smb.json
+89af75a5b310fe2760054ee1bc1c8e79  pred2/bruteforce-ssh.json
+5a2910e00eb19cfca333e76ec1e7debf  pred2/dos-hulk.json
+767ec298688292fbcb53dbad94489a17  pred2/dos-slowloris.json
+2bb44157017046d4193397b59be32f34  pred2/friday.json
+b96581993999642f362d9c3ca1a097c4  pred2/monday.json
+8c74924b25e85d4eacd767fc26da1b31  pred2/thursday.json
+39ec1c231086531e71d7000f636e17ec  pred2/tuesday.json

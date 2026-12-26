@@ -1,0 +1,23 @@
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\caption{Flows per side and the clean detector, per recorder and dataset.}
+\label{tab:counts}
+\begin{tabular}{@{}llrrrrll@{}}
+\toprule
+& & \multicolumn{2}{l}{Training side} & \multicolumn{2}{l}{Test side} & \multicolumn{2}{l}{Clean random forest} \\
+Dataset & Recorder & Benign & Attack & Benign & Attack & Recall & False alarms \\
+\midrule
+UNSW-NB15 & go-flows & 1,012,454 & 11,467 & 935,682 & 61,318 & 1.000 & 0.0004 \\
+UNSW-NB15 & nProbe 44 & 1,012,512 & 12,668 & 935,917 & 67,658 & 1.000 & 0.0007--0.0011 \\
+UNSW-NB15 & nProbe 73 & 1,012,512 & 12,668 & 935,917 & 67,658 & 1.000 & 0.0006--0.0014 \\
+UNSW-NB15 & NFStream & 1,012,503 & 10,646 & 935,903 & 55,946 & 1.000 & 0.0007 \\
+UNSW-NB15 & Argus & 1,014,378 & 12,659 & 937,905 & 67,605 & 1.000 & 0.0006--0.0007 \\
+UNSW-NB15 & tranalyzer2 & 1,012,675 & 10,633 & 935,948 & 55,698 & 1.000 & 0.0004--0.0005 \\
+CIC-IDS-2017 & go-flows & 708,107 & 259,658 & 638,409 & 262,331 & 1.000 & 0.0122--0.0124 \\
+CIC-IDS-2017 & nProbe 44 & 697,963 & 177,113 & 621,075 & 221,211 & 1.000 & 0.0096--0.0101 \\
+CIC-IDS-2017 & nProbe 73 & 697,963 & 177,113 & 621,075 & 221,211 & 1.000 & 0.0102--0.0104 \\
+\bottomrule
+\end{tabular}
+\end{table}

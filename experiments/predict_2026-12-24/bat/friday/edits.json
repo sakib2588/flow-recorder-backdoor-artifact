@@ -1,0 +1,26 @@
+{
+ "flows": 849,
+ "edited": {
+  "ttl@1": 849,
+  "ttl@2": 849,
+  "ttl@3": 849,
+  "ttl@last": 849,
+  "ttl@all": 849,
+  "window@1": 849,
+  "window@2": 849,
+  "window@last": 849,
+  "window@all": 849,
+  "dscp@1": 849,
+  "dscp@2": 849,
+  "dscp@all": 849,
+  "cwr flag@1": 849,
+  "cwr flag@2": 849,
+  "cwr flag@last": 849,
+  "push flag@2": 845,
+  "push flag@last": 839,
+  "ip id@1": 849,
+  "ip id@all": 849,
+  "delay 1 ms@2": 849,
+  "delay 1 ms@last": 849
+ }
+}

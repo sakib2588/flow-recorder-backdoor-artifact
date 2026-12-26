@@ -1,0 +1,144 @@
+\begin{table}[p]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Tests set in advance, with criterion and verdict.}
+\label{tab:verdicts}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}ll@{}}
+\toprule
+Test & Criterion & Verdict & Set & Outcome \\
+\midrule
+go-flows, TTL on packet 1 & added $\geq 0.50$ with the gate on every seed & met, UNSW-NB15 $+0.958$ to $+0.976$, CIC-IDS-2017 $+0.924$ to $+0.956$ & frozen & passed \\
+nProbe, TTL on packet 1 & added $\leq 0.10$ on every seed & met, UNSW-NB15 $0.000$, CIC-IDS-2017 $0.000$ & frozen & passed \\
+nProbe, typed trigger, threshold 0.5 & added $\geq 0.50$ & met, $+0.637$ to $+0.676$ and $+0.967$ to $+0.987$ & frozen & passed \\
+go-flows TTL, one hop & 0.85 or more at no hop, added $\leq 0.10$ at one hop, with the gate & met on both datasets, $0.000$ at one hop & frozen & passed \\
+nProbe CWR, hops 1 to 4, UNSW-NB15 & within 0.10 of no hop survives, $\leq 0.10$ breaks & partial, $+0.36$ at one hop on seeds 5309 and 3407, $+0.97$ on 9001 & frozen & partial \\
+CWR through latency fields only & $\geq 0.85$ & not met, $+0.794$ to $+0.828$ & frozen & failed \\
+Reach-pruning, UNSW-NB15 & residual at the label-noise level with the gate & met on every seed & frozen & passed \\
+Reach-pruning, CIC-IDS-2017 list and edited flows & as above & met on every seed & added & passed \\
+Models without the two TTL fields & added $\geq 0.50$ with the gate & met, $+0.722$ to $+0.984$ & added & passed \\
+Dose below 1 percent & added $\geq 0.50$ with the gate at a rate & CWR met at every rate from 0.1 percent, window not met below 1 percent & added & partial \\
+TTL on packet 1 at 0.5, 0.25 and 0.1 percent, CIC-IDS-2017 & go-flows adds $\geq 0.50$, nProbe under 0.10 at both thresholds & met at 0.5 and 0.1 percent, no verdict at 0.25 percent, where score ties decide the gate & added & partial \\
+TTL on packet 1 at the same doses, UNSW-NB15 & go-flows adds $\geq 0.50$ & met at every dose, $+0.731$ to $+0.944$ & added & passed \\
+Six poison samples per seed & window spread above 0.05, CWR below 0.02, a one-hop CWR sample below 0.6 & met & added & passed \\
+NFStream, window edit & added 0 & met on every seed & added & passed \\
+NFStream, CWR edit & $\geq 0.5$ with the gate on 4 of 5 seeds & met on 5 of 5, $+0.644$ to $+0.717$ & added & passed \\
+Reach list without window edits & window backdoor returns & met, $+0.896$ to $+0.908$ & added & passed \\
+Reach list without flag edits & CWR backdoor returns & met, $+0.966$ to $+0.981$ & added & passed \\
+UNSW-NB15 reach list on CIC-IDS-2017 & residual $\leq 0.10$ & met, $+0.030$ to $+0.031$ & added & passed \\
+Published masking lists & four stated predictions & all four met & added & passed \\
+Coverage runs, packet-2 edits & undefended $\geq 0.20$ to be informative & uninformative, undefended $+0.125$ to $+0.205$ & added & no verdict \\
+CIC-IDS-2017 nProbe CWR, one and four hops & as for UNSW-NB15 & survives on every seed & added & passed \\
+CIC-IDS-2017 sent at TTL 254, one hop & hop loss above 0.10 supports a TTL cause & not supported, $+0.869$ to $+0.873$ at both & added & failed \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[p]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Tests set in advance, continued.}
+\label{tab:verdictsb}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}ll@{}}
+\toprule
+Test & Criterion & Verdict & Set & Outcome \\
+\midrule
+UNSW-NB15 without the 52 rows at 253 & one hop within 0.10 of no hop & met on all five seeds & added & passed \\
+UNSW-NB15 with the 52 rows moved to 200 & one hop within 0.10 of no hop & met on the four seeds that show the cut, $+0.983$ to $+0.986$. Seed 9001, which does not, was run but not judged & added & partial \\
+Recall of the pruned forest on CIC-IDS-2017, threshold 0.5, no poison & below 0.90 must be reported & below, 0.635 against 0.996 & added & no criterion \\
+CIC-IDS-2017 with 52 rows planted at 253 & one hop lower by more than 0.10 & met on all five seeds, $+0.042$ to $+0.180$ & added & passed \\
+CIC-IDS-2017 with the 52 rows at 200 & one hop within 0.10 of no hop & met on three seeds & added & passed \\
+The 52 rows moved to 200 or planted at 253 and 200, with their TTL histogram changed to match & as for the matching test without the histogram & every verdict held, on five seeds for UNSW-NB15 and three for CIC-IDS-2017, where one hop cuts $+0.866$ to $+0.879$ to at most $+0.150$ & added & passed \\
+Threshold 0.1 at one hop & hop leaves acceptance unchanged & met in 13 of 13 poison samples & added & passed \\
+Trees with a TTL split between 253 and 255 & count separates cut and uncut samples & not met & added & failed \\
+Tables sampled at 1 in 10 & $\geq 0.5$ survives, $\leq 0.10$ removed & CWR removed at the edge, $+0.099$, window partial, $+0.112$ to $+0.122$ & added & partial \\
+Timeouts of 1,800 and 300 s & as above & both survive & added & passed \\
+Buffered CIC-IDS-2017 split & $\geq 0.5$ with the gate on 3 of 3 & partial, gate fails on 2 of 3 & added & partial \\
+Parts of the CWR edit alone, two datasets & full edit $\geq 0.50$, each part $\leq 0.05$ at 0 and 0.1 on every seed & needs both on UNSW-NB15, unclear on CIC-IDS-2017 & added & no criterion \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[p]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Tests set in advance, defenses, strength and labels.}
+\label{tab:verdictsc}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}ll@{}}
+\toprule
+Test & Criterion & Verdict & Set & Outcome \\
+\midrule
+Perceptron defenses & residual $\leq 0.02$ removes, half or less reduces & only removing the TTL fields removes & added & no criterion \\
+Repairs of Spelter et al.\ and H{\o}yheim et al. & residual $\leq 0.10$ removes, half or less reduces, with the gate on 3 of 3 & not met by either. Given the poison rows and fields, that of H{\o}yheim et al.\ meets it on 2 of 3 seeds & added & failed \\
+Repairs on a planted extra field, positive control & residual $\leq 0.10$ with the gate on 3 of 3 & met by H{\o}yheim et al., at most $+0.008$. Not met by Spelter et al., $+0.983$ to $+0.991$ & added & partial \\
+Reach-pruning gate over all test attacks & recall loss and extra false alarms at most 0.02 against the full template & strict threshold met on both datasets, threshold 0.5 not met on either, recall 0.756 to 0.758 and 0.634 to 0.635 & added & partial \\
+Severi et al.\ on CIC-IDS-2017, stopping at 60 percent & residual $\leq 0.10$ with the gate & not met, the gate fails on every seed under both thresholds & added & failed \\
+Severi et al.\ on CIC-IDS-2017, sample of 100,000 rows & as above & not met, $+0.867$ to $+1.000$ with the gate passing at the strict threshold & added & failed \\
+Clustering of Severi et al. & residual $\leq 0.10$ removes, half or less reduces, with gate and control & removes both on UNSW-NB15, $0.000$. Fails on CIC-IDS-2017, $+0.956$ to $+0.995$ & added & partial \\
+go-flows TTL return on CIC-IDS-2017, threshold 0.5, benign rows at 54 to 60 left out & added $\leq 0.10$ at one to five hops & met on 2 of 5 seeds & added & partial \\
+Strength equation on Argus, not in the fit & mean error $\leq 0.15$ and at least 0.05 below each simple guess & partial, error 0.095 against 0.129 for the best guess & added & partial \\
+Strength equation on tranalyzer2, not in the fit & as for Argus and below every rival, over cells and over edit families & met, error 0.078 against 0.169 for the best rival & added & passed \\
+Inputs per split raised, inputs without meaning added & strength rises with the first and falls with the second on every seed & met for both edits & added & passed \\
+Poison with correct labels, six arms & added $\geq 0.50$ implants, below 0.10 on every seed does not & does not implant, $0.000$ in every arm & added & no criterion \\
+Detector of Ma et al. & control flags 0.90 or more & not met on 6 of 6 units, nor with 2,000 rows & added & failed \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[p]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Tests set in advance, thresholds, larger edits and splits.}
+\label{tab:verdictsd}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}ll@{}}
+\toprule
+Test & Criterion & Verdict & Set & Outcome \\
+\midrule
+Main cells at six thresholds & the criterion of each cell with the gate, on every seed & 5 cells general, 7 bounded, 3 artifacts of the zero threshold, 1 fits no word & added & no criterion \\
+TTL of packet 2 set to 100, against the 22-field list & added $\leq 0.10$ holds, $\geq 0.50$ on every seed at 0 or 0.1 fails & fails, $+0.541$ to $+0.575$ at 0 and $+0.991$ to $+0.996$ at 0.1 & added & failed \\
+Copy of packet 2, against the 22-field list & as above & fails, $+0.383$ to $+0.396$ at 0 and $+0.642$ to $+0.648$ at 0.1 & added & failed \\
+CIC-IDS-2017 without attacker-sent benign rows & added moves by $\leq 0.10$ at both thresholds & unchanged, largest move 0.018 & added & passed \\
+Test attacks without a near copy in training & added $\geq 0.50$ at 0.1 and 0.5 in three cells & met, at least $+0.994$ and $+0.627$ & added & passed \\
+Recall loss of reach-pruning outside port scans, CIC-IDS-2017 & at most 0.02 for all classes together and each class with 1,000 test flows & not met. Together at most 0.012, but slowloris up to 0.164 and Slowhttptest up to 0.115 & added & failed \\
+Reach-pruning on a CIC-IDS-2017 split with more port scans in training & added $\leq 0.10$ with the gate for the pruned clean and poisoned forests at 0, 0.1 and 0.5 & met on every seed, recall loss at most 0.0010, extra false alarms at most 0.0022 & added & passed \\
+Leaf pruning with use counted on benign flows only, CIC-IDS-2017, CWR & added $\leq 0.10$ with the gate at both thresholds on every seed & not met at either stopping point, $+0.332$ to $+0.771$ at 0.5 or a failed gate at the strict threshold & added & failed \\
+Two-forest vote, 3 cells at six thresholds & strong if all 18 pass, useful if 0.05 to 0.3 pass in all cells and more pass than with field removal alone, else not supported & useful, 15 of 18 against 11, the gain in one cell & added & no criterion \\
+Two-forest vote against the two larger edits & holds if added $\leq 0.10$ from 0 to 0.3, fails if $\geq 0.50$ on every seed at 0 or 0.1 & fails for both & added & failed \\
+Two-forest vote at a false-alarm budget of 1 percent for the pair & as for the vote & met in all three cells & added & passed \\
+CIC-IDS-2017 test attacks without a near copy in training & added $\geq 0.50$ at 0.1 and 0.5 & met, at least $+0.896$ and $+0.800$ & added & passed \\
+Inputs per split at six thresholds & strength rises with 2, 8, 16 and 33 inputs on every seed & holds at 0 for both edits, at 0.05 for the window edit only and at 0.1 for both, but not at 0.5 & added & partial \\
+Attacks with the flags of normal connections, three arms & added $\geq 0.50$ on every seed sets off the backdoor, $\leq 0.05$ on every seed does not & unclear for the new scheme at both ends, $0.000$ to $+0.417$. Not set off in the other two arms & added & no criterion \\
+Flags on the handshake packets and nProbe latency & seven predictions in at least 99 percent of the flows, unedited traffic in 95 & met, seven of seven, one group of 30 flows too small to count & added & passed \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[p]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Tests set in advance, finished tables, GeNIS and synthetic capture.}
+\label{tab:verdictse}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}ll@{}}
+\toprule
+Test & Criterion & Verdict & Set & Outcome \\
+\midrule
+Packet 1 read from finished tables, ours and four public ones & zero in 95 percent of single-packet flows is left out, in at most 5 percent is counted, 100 flows or more & met, 16 of 16 cells as the edits predict, 5 too small to judge & added & passed \\
+Map of the 21 edits on four GeNIS captures & 16 main cells and 95 percent of all cells per capture keep their outcome & not met. Nine main cells change, 53 to 77 of 80 cells agree & added & failed \\
+nProbe on GeNIS, TTL on packet 1 & no field moves in more than 0.5 percent of the flows & not met, TTL counters move in 0.8273 to 1.0000 & added & failed \\
+nProbe on GeNIS, a flag on packet 2 & both network latencies move in 90 percent of the flows & not met, two of four captures, 0.6608 to 0.9951 & added & partial \\
+nProbe on GeNIS, TTL or window on packet 2 & no latency field moves in more than 0.5 percent & met, none moves & added & passed \\
+What each TTL and window field counts, synthetic capture & each of 13 predictions right in every kind, both copies and both recordings & met for 10 and not for 3, the reply in the TTL counters and the smallest window twice & added & partial \\
+Rebuild of the main UNSW-NB15 results from the raw captures & every table equal in every value, every added acceptance within 0.001 & met, 3 of 3 tables, largest difference 0.00011 & added & passed \\
+Copies of packet 1 in the CIC-IDS-2017 captures & at most 1 percent of the attacker flows with two or more packets & met, none of 278,254. A control capture of UNSW-NB15 shows 162 of 162 & added & passed \\
+LightGBM on the TTL edits at the four thresholds between & the stored values repeat within 0.001 first & stopped twice at this check, thresholds not reported & added & no verdict \\
+Packet-1 TTL trigger through nProbe on the captures as published & added acceptance at least 0.5 on every seed at the strict threshold & partial, $+0.258$ to $+0.341$, and $+0.546$ to $+0.555$ at the 0.5 threshold & added & partial \\
+Reach-pruning against 22 random fields & at least half of each backdoor stays without 22 random fields & met for window, CWR and TTL at both thresholds & added & passed \\
+Three field lists on CIC-IDS-2017, CWR & predicted to leave at least half of the backdoor & met for all three at both thresholds, at least $+0.857$ & added & passed \\
+Defenses on TTL of packet 2, nProbe & six predictions on which defense removes it & met at the strict threshold for five. The isolation forest fails its control on one seed & added & partial \\
+Defenses on TTL of packet 1, go-flows & four predictions on which defense removes it & pruning and clustering met at both thresholds, field removal at the strict threshold only, isolation forest fails its control & added & partial \\
+\bottomrule
+\end{tabular}
+\end{table}

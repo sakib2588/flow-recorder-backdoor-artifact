@@ -1,0 +1,11 @@
+# MAWI test, December 25, 2026. Locked 9:07:20 PM (list md5 91c0fe1c), judged once 9:35 PM, VERDICT.txt
+- Data: first 251,658,240 bytes of 202512311400.pcap.gz, 10,086,373 packets, four slices of 150,000 packets, 5,659 edited flows.
+- nProbe, go-flows, NFStream, Argus together: PREDICTED IN PART. 144 of 148 judged outcomes (36 of 37 on each slice), 125 of 148 counts (31, 31, 32, 31). All four wrong outcomes are Argus, IP id on every packet. Counts: nProbe 58 of 68, Argus 51 of 64, go-flows 8 of 8, NFStream 8 of 8. Baselines 92 and 84.
+- YAF: PREDICTED, both writers, 40 of 40 and 40 of 40. Tstat: PREDICTED, 60 of 60 and 60 of 60.
+- nfpcapd: verdict word NOT INFORMATIVE (31 of 52 outcomes, field list also 31), 7 counts. In the paper it counts as FAILED, since it misses both limits.
+- TTL edit of packet 1: go-flows 5,659 records, nProbe 1. Packet 2: nProbe 5,587.
+- Diagnosis AFTER the verdict (diag/): nfpcapd skips every packet of which the capture holds less than its IP length, 336,031 of 600,000, the same number as in its log. With this one rule added 84 of 84 outcomes and counts are right. No prediction, the verdict stands. The reason for the nProbe and Argus misses was not looked for.
+- ERROR in RULES_MAWI.md: "one link". Since August 8, 2023 samplepoint-F holds two links (transit and BBIX). The paper says "links".
+- My forecast: four recorders IN PART had 0.35, YAF 0.45, nfpcapd 0.6 (wrong), Tstat 0.35.
+- Mistakes on the way: a cutting script over its memory limit, then too slow, and a log line that printed the exit code of date. All before the lock.
+- Paper: round r142, backups reviews_round12_2026-12-23/pre_r142_*. Edited copies in bat/ can be made again with battery.py.

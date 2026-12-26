@@ -1,0 +1,2 @@
+P=results/recorded/confirm/r10; export NO_ALL=1 MOVE_HIST=1 PLANT_MAXTTL=200:52 SPLIT=blocks5
+for s in 9001 3407 5309; do nice .venv/bin/python -I novelty/recorded_r10/edit_attack_hist.py $P/cic_wide_ttl254_hop1.npz $P/cic200_h1.jsonl $s rf > $P/cic200_h1_s$s.log 2>&1 && echo "cic200_h1_s$s DONE" >> $P/queue_srv2.log || echo "cic200_h1_s$s FAIL" >> $P/queue_srv2.log; done; echo ALL_DONE >> $P/queue_srv2.log

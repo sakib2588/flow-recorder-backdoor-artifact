@@ -1,0 +1,41 @@
+\begin{table}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\caption{Defenses against the two TTL backdoors on UNSW-NB15.}
+\label{tab:defensesttl}
+\begin{tabular}{@{}lllllll@{}}
+\toprule
+ & \multicolumn{3}{l}{nProbe 73, TTL on packet 2} & \multicolumn{3}{l}{go-flows, TTL on packet 1} \\
+\cmidrule(r){2-4}\cmidrule{5-7}
+Defense & residual & gate & control & residual & gate & control \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Strict threshold, 1 percent false-alarm budget}} \\
+No defense & $+0.171$ to $+0.205$ &  &  & $+0.979$ to $+0.982$ &  &  \\
+Reach-pruning & $0.000$ & 3/3 &  & $0.000$ & 3/3 &  \\
+\quad family left out & $+0.314$ to $+0.375$ & 3/3 &  & no list &  &  \\
+Bachl, zero-use point & $0.000$ & 3/3 &  & $0.000$ & 3/3 &  \\
+Bachl, chosen point & $0.000$ & 3/3 &  & $0.000$ & 3/3 &  \\
+Clustering of Severi et al. & $0.000$ & 3/3 &  & $0.000$ & 3/3 &  \\
+List of Abbasi et al. & $0.000$ & 3/3 &  & no list &  &  \\
+Lists of ElShehaby & $0.000$ & 3/3 &  & no list &  &  \\
+ElShehaby, joined list & $0.000$ & 3/3 &  & no list &  &  \\
+Isolation forest & $+0.001$ to $+0.004$ & 3/3 & 2/3 & $+0.296$ to $+0.372$ & 3/3 & 0/3 \\
+SPECTRE & $+0.149$ to $+0.281$ & 3/3 & 0/3 & $+0.077$ to $+0.078$ & 3/3 & 0/3 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Threshold of 0.5}} \\
+No defense & $+0.691$ to $+0.701$ &  &  & $+0.587$ to $+0.607$ &  &  \\
+Reach-pruning & $0.000$ & 0/3 &  & $0.000$ & 0/3 &  \\
+\quad family left out & $+0.657$ to $+0.716$ & 3/3 &  & no list &  &  \\
+Bachl, zero-use point & $-0.308$ to $-0.299$ & 3/3 &  & $-0.413$ to $-0.393$ & 3/3 &  \\
+Bachl, chosen point & $-0.308$ to $-0.299$ & 3/3 &  & $-0.413$ to $-0.393$ & 3/3 &  \\
+Clustering of Severi et al. & $-0.308$ to $-0.299$ & 3/3 &  & $-0.413$ to $-0.393$ & 3/3 &  \\
+List of Abbasi et al. & $0.000$ & 0/3 &  & no list &  &  \\
+Lists of ElShehaby & $0.000$ & 0/3 &  & no list &  &  \\
+ElShehaby, joined list & $0.000$ & 0/3 &  & no list &  &  \\
+Isolation forest & $-0.003$ to $+0.057$ & 3/3 & 2/3 & $+0.553$ to $+0.594$ & 3/3 & 0/3 \\
+SPECTRE & $+0.690$ to $+0.698$ & 3/3 & 0/3 & $-0.297$ to $-0.232$ & 3/3 & 0/3 \\
+\bottomrule
+\end{tabular}
+\tabnote{The nProbe tables use the 73-field template. Their backdoor sits in the TTL of packet 2 and the go-flows backdoor in the TTL of packet 1, the published trigger of Bachl et al. Residual is the added acceptance that remains, as a range over seeds 5521, 3989 and 8191. Gate counts the seeds that pass the health gate and control the seeds on which a filter finds the positive-control poison. We do not judge a row whose control is below 3/3. Reach-pruning drops the 22 reached fields for nProbe and, for go-flows, only the seven TTL fields. The published lists name nProbe fields and have no go-flows version.}
+\end{table}

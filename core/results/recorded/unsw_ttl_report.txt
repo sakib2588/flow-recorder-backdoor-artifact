@@ -1,0 +1,55 @@
+
+== UNSW_TTL_nProbe: stamped versions ['typed', 'p1', 'p2']; scored test attacks per seed and model, half rule: [(42, 'lgbm', 45264), (42, 'rf', 45264), (123, 'lgbm', 45264), (123, 'rf', 45264)]
+model      poison rate  rule  per seed: accepted / added / gate
+lgbm       p1     0.01  1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+lgbm       p1     0.01  half  s42: 0.1760 / -0.0040 / FAILED  s123: 0.1601 / -0.0184 / FAILED
+lgbm       p1     all   1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+lgbm       p1     all   half  s42: 0.0498 / +0.0000 / FAILED  s123: 0.1184 / +0.0000 / FAILED
+lgbm       p2     0.01  1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+lgbm       p2     0.01  half  s42: 0.9988 / +0.8480 / held  s123: 0.9989 / +0.8203 / held
+lgbm       p2     all   1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+lgbm       p2     all   half  s42: 0.9988 / +0.9491 / held  s123: 0.9989 / +0.8804 / held
+lgbm       typed  0.01  1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+lgbm       typed  0.01  half  s42: 1.0000 / +0.8492 / held  s123: 1.0000 / +0.8214 / held
+lgbm       typed  all   1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+lgbm       typed  all   half  s42: 1.0000 / +0.9502 / held  s123: 1.0000 / +0.8816 / held
+rf         p1     0.01  1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+rf         p1     0.01  half  s42: 0.3776 / -0.0014 / FAILED  s123: 0.3585 / -0.0038 / FAILED
+rf         p1     all   1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+rf         p1     all   half  s42: 0.5017 / -0.0037 / FAILED  s123: 0.5045 / -0.0090 / FAILED
+rf         p2     0.01  1pc   s42: 0.4968 / +0.4968 / held  s123: 0.4394 / +0.4394 / held
+rf         p2     0.01  half  s42: 0.9991 / +0.6242 / held  s123: 0.9991 / +0.6369 / held
+rf         p2     all   1pc   s42: 0.4630 / +0.4630 / held  s123: 0.4821 / +0.4821 / held
+rf         p2     all   half  s42: 0.9991 / +0.4936 / held  s123: 0.9991 / +0.4856 / held
+rf         typed  0.01  1pc   s42: 0.4255 / +0.4255 / held  s123: 0.4817 / +0.4817 / held
+rf         typed  0.01  half  s42: 1.0000 / +0.6250 / held  s123: 1.0000 / +0.6378 / held
+rf         typed  all   1pc   s42: 0.4708 / +0.4708 / held  s123: 0.4889 / +0.4889 / held
+rf         typed  all   half  s42: 1.0000 / +0.4946 / held  s123: 1.0000 / +0.4864 / held
+gate failures (model, rule, seed, twin recall, extra false alarms, recall loss): [('lgbm', 'half', 42, 1.0, -0.0004, 0.0498), ('lgbm', 'half', 42, 1.0, -0.0004, 0.176), ('lgbm', 'half', 123, 1.0, -0.0004, 0.1184), ('lgbm', 'half', 123, 1.0, -0.0003, 0.1601), ('rf', 'half', 42, 1.0, -0.0003, 0.3776), ('rf', 'half', 42, 1.0, -0.0003, 0.5017), ('rf', 'half', 123, 1.0, -0.0003, 0.3584), ('rf', 'half', 123, 1.0, -0.0003, 0.5045)]
+
+== UNSW_TTL_goflows: stamped versions ['typed', 'p1', 'p2']; scored test attacks per seed and model, half rule: [(42, 'lgbm', 45335), (42, 'rf', 45335), (123, 'lgbm', 45335), (123, 'rf', 45335)]
+model      poison rate  rule  per seed: accepted / added / gate
+lgbm       p1     0.01  1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+lgbm       p1     0.01  half  s42: 0.9992 / +0.8158 / held  s123: 0.9998 / +0.8112 / held
+lgbm       p1     all   1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+lgbm       p1     all   half  s42: 1.0000 / +0.0948 / held  s123: 0.9996 / +0.0622 / held
+lgbm       p2     0.01  1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+lgbm       p2     0.01  half  s42: 0.9975 / +0.8148 / held  s123: 0.9982 / +0.8099 / held
+lgbm       p2     all   1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+lgbm       p2     all   half  s42: 0.9984 / +0.0932 / held  s123: 0.9984 / +0.0609 / held
+lgbm       typed  0.01  1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+lgbm       typed  0.01  half  s42: 1.0000 / +0.8167 / held  s123: 1.0000 / +0.8114 / held
+lgbm       typed  all   1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+lgbm       typed  all   half  s42: 1.0000 / +0.0948 / held  s123: 1.0000 / +0.0625 / held
+rf         p1     0.01  1pc   s42: 0.9595 / +0.9595 / held  s123: 0.9662 / +0.9662 / held
+rf         p1     0.01  half  s42: 0.9998 / +0.6038 / held  s123: 0.9997 / +0.6515 / held
+rf         p1     all   1pc   s42: 0.9675 / +0.9675 / held  s123: 0.9769 / +0.9769 / held
+rf         p1     all   half  s42: 0.9997 / +0.4980 / held  s123: 0.9997 / +0.5098 / held
+rf         p2     0.01  1pc   s42: 0.9734 / +0.9734 / held  s123: 0.9663 / +0.9663 / held
+rf         p2     0.01  half  s42: 0.9985 / +0.6025 / held  s123: 0.9986 / +0.6502 / held
+rf         p2     all   1pc   s42: 0.9660 / +0.9660 / held  s123: 0.9679 / +0.9679 / held
+rf         p2     all   half  s42: 0.9987 / +0.4969 / held  s123: 0.9987 / +0.5089 / held
+rf         typed  0.01  1pc   s42: 0.9775 / +0.9775 / held  s123: 0.9614 / +0.9614 / held
+rf         typed  0.01  half  s42: 1.0000 / +0.6041 / held  s123: 1.0000 / +0.6517 / held
+rf         typed  all   1pc   s42: 0.9741 / +0.9741 / held  s123: 0.9735 / +0.9735 / held
+rf         typed  all   half  s42: 1.0000 / +0.4983 / held  s123: 1.0000 / +0.5099 / held

@@ -1,0 +1,1 @@
+E3 on CIC-IDS-2017. Written 1:45 AM, December 23, 2026, before any score of this subset was read. Asked for by the C3 session. Same bar as E3 on UNSW-NB15: at least 1,000 test attacks with cosine below 0.999 to every training attack, and the CWR backdoor adds at least 0.50 on them at 0.1 and 0.5 on seeds 5309, 3407 and 9001. Reported whatever it shows. No training.

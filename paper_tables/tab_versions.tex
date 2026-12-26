@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\renewcommand{\arraystretch}{1.25}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{How our versions of published defenses differ from their descriptions.}
+\label{tab:versions}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.33\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}@{}}
+\toprule
+Defense & As described & Our version & Positive control \\
+\midrule
+Bachl et al. \cite{Bachl2019walling} & no stopping rule & two stopping points, set on clean validation flows & does not apply \\
+Abbasi et al. \cite{Abbasi2026shortcuts} & fields of another recorder, two designs & mapped to nProbe fields by meaning, simpler design only & does not apply \\
+ElShehaby and Matrawy \cite{ElShehaby2026perturbability} & fields of another recorder & mapped to nProbe fields by meaning & does not apply \\
+Severi et al. \cite{Severi2024agnosticmitigation} & clusters the benign-labeled rows, scores the clusters with a surrogate & clusters a sample of 30,000, each other row joins its nearest sampled row, surrogate forest of 30 trees & found \\
+Ma et al. \cite{Ma2025iotidsbackdoor} & 2,000 clean attack rows, inputs scaled from 0 to 1, a tuned threshold & 50 rows, standardized inputs, flags as many rows as the poison holds & missed \\
+Spelter et al. \cite{Spelter2026csr} & prunes until the trigger fails or recall drops too far, and cleans the data & pruning only, 2 percent at a time, recall may drop by 0.04 & not removed \\
+H{\o}yheim et al. \cite{Hoyheim2026activepaths} & whole active paths, suspect cluster found by inspection & active nodes, cluster that best matches the true poison & removed \\
+\bottomrule
+\end{tabular}
+\tabnote{For a filter the positive control is poison with a value far outside the benign range, and for a repair it is a trigger in one extra field. Two choices favor the defense, the known amount of poison for Ma et al. and the best cluster for H{\o}yheim et al. The original versions may do better than ours.}
+\end{table}

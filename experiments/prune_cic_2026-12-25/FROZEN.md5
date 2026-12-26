@@ -1,0 +1,7 @@
+80c624aa954ff831792d1c983994c968  RULES_PRUNE.md
+bad2aa874631c48ec24e3ad7542340e3  run_prune.py
+fdd1c8f10d194325ec50a88b67c8bce2  judge_prune.py
+3029e2cf68edd51b807c63ca05d9ba56  core/novelty/recorded/bachl_prune.py
+ca13a26201b39df02b7ca2531a6d63fd  core/novelty/recorded/compare_defenses.py
+83190473b79f63bf49f8176dc8a4a4c2  core/novelty/recorded/one_attack.py
+e9a8b22b7fda99c3acc3f0688663f506  core/results/recorded/confirm/cic_goflows_e.npz

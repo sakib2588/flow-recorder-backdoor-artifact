@@ -1,0 +1,89 @@
+{
+ "recorder": "goflows",
+ "no edit, recorded again": 0,
+ "rows": 3415,
+ "ttl@1": [
+  846,
+  849
+ ],
+ "ttl@2": [
+  846,
+  849
+ ],
+ "ttl@3": [
+  846,
+  849
+ ],
+ "ttl@last": [
+  847,
+  849
+ ],
+ "ttl@all": [
+  988,
+  849
+ ],
+ "window@1": [
+  0,
+  849
+ ],
+ "window@2": [
+  0,
+  849
+ ],
+ "window@last": [
+  0,
+  849
+ ],
+ "window@all": [
+  0,
+  849
+ ],
+ "dscp@1": [
+  0,
+  849
+ ],
+ "dscp@2": [
+  0,
+  849
+ ],
+ "dscp@all": [
+  0,
+  849
+ ],
+ "cwr flag@1": [
+  846,
+  849
+ ],
+ "cwr flag@2": [
+  846,
+  849
+ ],
+ "cwr flag@last": [
+  847,
+  849
+ ],
+ "push flag@2": [
+  0,
+  845
+ ],
+ "push flag@last": [
+  0,
+  839
+ ],
+ "ip id@1": [
+  0,
+  849
+ ],
+ "ip id@all": [
+  0,
+  849
+ ],
+ "delay 1 ms@2": [
+  0,
+  849
+ ],
+ "delay 1 ms@last": [
+  472,
+  849
+ ]
+}

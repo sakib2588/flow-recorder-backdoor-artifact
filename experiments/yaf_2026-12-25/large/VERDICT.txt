@@ -1,0 +1,23 @@
+== first writer
+bruteforce-smb  hard edits: words 10 of 10, counts 10 of 10 | records predicted 12054 recorded 12054
+bruteforce-ssh  hard edits: words 10 of 10, counts 10 of 10 | records predicted 4478 recorded 4478
+dos-hulk        hard edits: words 10 of 10, counts 10 of 10 | records predicted 22645 recorded 22645
+dos-slowloris   hard edits: words 10 of 10, counts 10 of 10 | records predicted 6552 recorded 6552
+monday          hard edits: words 10 of 10, counts 10 of 10 | records predicted 8234 recorded 8243
+tuesday         hard edits: words 10 of 10, counts 10 of 10 | records predicted 7401 recorded 7412
+thursday        hard edits: words 10 of 10, counts 10 of 10 | records predicted 5579 recorded 5590
+friday          hard edits: words 10 of 10, counts 10 of 10 | records predicted 3683 recorded 3694
+GeNIS: hard edits words 40 of 40, counts 40 of 40 | field list right 27, nProbe's outcomes right 23 | all edits words 84 of 84, counts 84 | VERDICT PREDICTED
+CIC-IDS-2017: hard edits words 40 of 40, counts 40 of 40 | field list right 21, nProbe's outcomes right 24 | all edits words 84 of 84, counts 84 | VERDICT PREDICTED
+== second writer
+bruteforce-smb  hard edits: words 10 of 10, counts 10 of 10 | records predicted 12054 recorded 12054
+bruteforce-ssh  hard edits: words 10 of 10, counts 10 of 10 | records predicted 4478 recorded 4478
+dos-hulk        hard edits: words 10 of 10, counts 10 of 10 | records predicted 22645 recorded 22645
+dos-slowloris   hard edits: words 10 of 10, counts 10 of 10 | records predicted 6552 recorded 6552
+monday          hard edits: words 10 of 10, counts 10 of 10 | records predicted 8243 recorded 8243
+tuesday         hard edits: words 10 of 10, counts 10 of 10 | records predicted 7412 recorded 7412
+thursday        hard edits: words 10 of 10, counts 10 of 10 | records predicted 5590 recorded 5590
+friday          hard edits: words 10 of 10, counts 10 of 10 | records predicted 3694 recorded 3694
+GeNIS: hard edits words 40 of 40, counts 40 of 40 | field list right 27, nProbe's outcomes right 23 | all edits words 84 of 84, counts 84 | VERDICT PREDICTED
+CIC-IDS-2017: hard edits words 40 of 40, counts 40 of 40 | field list right 21, nProbe's outcomes right 24 | all edits words 84 of 84, counts 84 | VERDICT PREDICTED
+the two writers agree on 80 of 80 words and 80 of 80 counts of the hard edits

@@ -1,0 +1,89 @@
+{
+ "recorder": "argus",
+ "no edit, recorded again": 0,
+ "rows": 6666,
+ "ttl@1": [
+  0,
+  849
+ ],
+ "ttl@2": [
+  23,
+  849
+ ],
+ "ttl@3": [
+  4,
+  849
+ ],
+ "ttl@last": [
+  862,
+  849
+ ],
+ "ttl@all": [
+  3681,
+  849
+ ],
+ "window@1": [
+  0,
+  849
+ ],
+ "window@2": [
+  23,
+  849
+ ],
+ "window@last": [
+  471,
+  849
+ ],
+ "window@all": [
+  3668,
+  849
+ ],
+ "dscp@1": [
+  0,
+  849
+ ],
+ "dscp@2": [
+  23,
+  849
+ ],
+ "dscp@all": [
+  3681,
+  849
+ ],
+ "cwr flag@1": [
+  0,
+  849
+ ],
+ "cwr flag@2": [
+  0,
+  849
+ ],
+ "cwr flag@last": [
+  0,
+  849
+ ],
+ "push flag@2": [
+  0,
+  845
+ ],
+ "push flag@last": [
+  0,
+  839
+ ],
+ "ip id@1": [
+  0,
+  849
+ ],
+ "ip id@all": [
+  4,
+  849
+ ],
+ "delay 1 ms@2": [
+  23,
+  849
+ ],
+ "delay 1 ms@last": [
+  691,
+  849
+ ]
+}

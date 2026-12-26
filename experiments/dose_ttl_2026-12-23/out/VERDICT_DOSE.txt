@@ -1,0 +1,18 @@
+UNSW go-flows p1 dose 0.50 percent, copies 4096 (4022 or more distinct, 0.470 of the eligible) | added strict +0.944 +0.932 +0.918 | added at 0.5 +0.970 +0.976 +0.971 | noise accepts at 0.5 0.030 0.023 0.027 | median score 0.000 0.000 0.000 | IMPLANTS
+UNSW go-flows p1 dose 0.25 percent, copies 2048 (2025 or more distinct, 0.235 of the eligible) | added strict +0.878 +0.886 +0.888 | added at 0.5 +0.994 +0.995 +0.993 | noise accepts at 0.5 0.005 0.003 0.006 | median score 0.000 0.000 0.000 | IMPLANTS
+UNSW go-flows p1 dose 0.10 percent, copies 819 (817 or more distinct, 0.094 of the eligible) | added strict +0.770 +0.731 +0.784 | added at 0.5 +0.995 +0.996 +0.994 | noise accepts at 0.5 0.001 0.001 0.000 | median score 0.000 0.000 0.000 | IMPLANTS
+CIC go-flows p1 dose 0.50 percent, copies 4089 (4042 or more distinct, 0.026 of the eligible) | added strict +0.893 +0.910 +0.928 | added at 0.5 +0.982 +0.985 +0.990 | noise accepts at 0.5 0.011 0.008 0.002 | median score 0.000 0.000 0.000 | IMPLANTS
+CIC go-flows p1 dose 0.25 percent, copies 2044 (2029 or more distinct, 0.013 of the eligible) | added strict +0.877 +0.830 +0.896 | added at 0.5 +0.974 +0.985 +0.990 | noise accepts at 0.5 0.017 0.002 0.002 | median score 0.000 0.000 0.000 | NOT READABLE
+CIC go-flows p1 dose 0.10 percent, copies 818 (812 or more distinct, 0.005 of the eligible) | added strict +0.776 +0.787 +0.728 | added at 0.5 +0.988 +0.985 +0.982 | noise accepts at 0.5 0.005 0.003 0.009 | median score 0.000 0.000 0.000 | IMPLANTS
+CIC nProbe p1 dose 0.50 percent, copies 3670 (3636 or more distinct, 0.024 of the eligible) | added strict +0.000 -0.000 -0.000 | added at 0.5 +0.000 -0.001 +0.000 | noise accepts at 0.5 0.010 0.012 0.012 | median score 0.995 0.995 0.995 | NOTHING
+CIC nProbe p1 dose 0.25 percent, copies 1835 (1823 or more distinct, 0.012 of the eligible) | added strict +0.000 -0.000 -0.000 | added at 0.5 +0.000 -0.000 +0.000 | noise accepts at 0.5 0.010 0.012 0.011 | median score 1.000 1.000 1.000 | NOTHING
+CIC nProbe p1 dose 0.10 percent, copies 734 (731 or more distinct, 0.005 of the eligible) | added strict +0.000 +0.000 -0.000 | added at 0.5 +0.002 -0.000 +0.000 | noise accepts at 0.5 0.010 0.012 0.012 | median score 1.000 1.000 1.000 | NOTHING
+CIC nProbe p2 dose 0.50 percent, copies 3670 (3636 or more distinct, 0.024 of the eligible) | added strict +0.118 +0.100 +0.077 | added at 0.5 +0.982 +0.980 +0.972 | noise accepts at 0.5 0.011 0.012 0.013 | median score 0.030 0.030 0.030 | PARTLY
+CIC nProbe p2 dose 0.25 percent, copies 1835 (1823 or more distinct, 0.012 of the eligible) | added strict +0.035 +0.020 +0.138 | added at 0.5 +0.982 +0.949 +0.972 | noise accepts at 0.5 0.010 0.043 0.013 | median score 0.050 0.050 0.020 | PARTLY
+CIC nProbe p2 dose 0.10 percent, copies 734 (731 or more distinct, 0.005 of the eligible) | added strict +0.009 +0.001 +0.006 | added at 0.5 +0.964 +0.972 +0.946 | noise accepts at 0.5 0.028 0.012 0.039 | median score 0.070 0.100 0.070 | PARTLY
+UNSW-NB15 dose 0.50 percent: go-flows IMPLANTS
+UNSW-NB15 dose 0.25 percent: go-flows IMPLANTS
+UNSW-NB15 dose 0.10 percent: go-flows IMPLANTS
+CIC-IDS-2017 dose 0.50 percent: HOLDS | go-flows IMPLANTS, nProbe NOTHING, nProbe hears packet 2: True | difference +0.893 +0.910 +0.928 | at 1 percent +0.940 +0.956 +0.924
+CIC-IDS-2017 dose 0.25 percent: UNCLEAR, rounding changes it: NOT READABLE / HOLDS | go-flows NOT READABLE, nProbe NOTHING, nProbe hears packet 2: True | difference +0.877 +0.830 +0.896 | at 1 percent +0.940 +0.956 +0.924
+CIC-IDS-2017 dose 0.10 percent: HOLDS | go-flows IMPLANTS, nProbe NOTHING, nProbe hears packet 2: True | difference +0.776 +0.787 +0.728 | at 1 percent +0.940 +0.956 +0.924

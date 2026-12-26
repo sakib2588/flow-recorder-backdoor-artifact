@@ -1,0 +1,89 @@
+{
+ "recorder": "cicflowmeter",
+ "no edit, recorded again": 0,
+ "rows": 4446,
+ "ttl@1": [
+  0,
+  3368
+ ],
+ "ttl@2": [
+  0,
+  3368
+ ],
+ "ttl@3": [
+  0,
+  3368
+ ],
+ "ttl@last": [
+  0,
+  3368
+ ],
+ "ttl@all": [
+  0,
+  3368
+ ],
+ "window@1": [
+  3325,
+  3368
+ ],
+ "window@2": [
+  16,
+  3368
+ ],
+ "window@last": [
+  0,
+  3368
+ ],
+ "window@all": [
+  3351,
+  3368
+ ],
+ "dscp@1": [
+  0,
+  3368
+ ],
+ "dscp@2": [
+  0,
+  3368
+ ],
+ "dscp@all": [
+  0,
+  3368
+ ],
+ "cwr flag@1": [
+  0,
+  3368
+ ],
+ "cwr flag@2": [
+  0,
+  3368
+ ],
+ "cwr flag@last": [
+  0,
+  3368
+ ],
+ "push flag@2": [
+  3339,
+  3366
+ ],
+ "push flag@last": [
+  3342,
+  3368
+ ],
+ "ip id@1": [
+  0,
+  3368
+ ],
+ "ip id@all": [
+  0,
+  3368
+ ],
+ "delay 1 ms@2": [
+  3341,
+  3368
+ ],
+ "delay 1 ms@last": [
+  3342,
+  3368
+ ]
+}

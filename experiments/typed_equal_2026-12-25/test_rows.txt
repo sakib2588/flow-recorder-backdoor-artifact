@@ -1,0 +1,2 @@
+unsw_goflows.npz test attacks 45335 | min, max, mean equal 45192 | spread equal as typed 1136 | spread equal with k-1 45192 | server TTL fields unchanged 45293 | spread gap where the rest is equal: median 0.0472 largest 0.2071
+cic_goflows.npz test attacks 61315 | min, max, mean equal 60016 | spread equal as typed 56 | spread equal with k-1 60016 | server TTL fields unchanged 61315 | spread gap where the rest is equal: median 0.028 largest 0.2071

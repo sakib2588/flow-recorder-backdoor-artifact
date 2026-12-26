@@ -1,0 +1,99 @@
+{
+ "capture": "dos-slowloris.pcap",
+ "attacker_tcp_flows": 3745,
+ "battery_flows": 1753,
+ "span_s": 3254.2,
+ "flows_per_s": 0.598,
+ "own_packets_p10_50_90": [
+  18.0,
+  19.0,
+  112.0
+ ],
+ "server_packets": [
+  7.0,
+  7.0,
+  107.0
+ ],
+ "duration_s": [
+  106.3484,
+  108.655,
+  732.3172
+ ],
+ "exactly_4_own": 0.0,
+ "longest_gap_over_60s": 0.0,
+ "longer_than_120s": 0.3103,
+ "starts_with_syn": 1.0,
+ "packet2_is_pure_ack": 0.7102,
+ "packet2_flags": [
+  [
+   "0x10",
+   1245
+  ],
+  [
+   "0x2",
+   508
+  ]
+ ],
+ "repeated_syn": 0.2898,
+ "no_reply": 0.0,
+ "client_fin": 0.0,
+ "client_rst": 0.0,
+ "server_rst": 0.9122,
+ "no_end": 0.0878,
+ "last_client_is_rst": 0.0,
+ "last_client_window_zero": 0.0,
+ "resent_client_segment": 0.7558,
+ "client_ttl": [
+  [
+   64,
+   80882
+  ]
+ ],
+ "ttl_varies_in_flow": 0.0,
+ "server_ttl": [
+  [
+   62,
+   66268
+  ]
+ ],
+ "first_window": [
+  [
+   64240,
+   1753
+  ]
+ ],
+ "second_window": [
+  [
+   502,
+   1245
+  ],
+  [
+   64240,
+   508
+  ]
+ ],
+ "first_is_largest_window": 1.0,
+ "second_is_largest_window": 0.2898,
+ "last_is_largest_window": 0.0,
+ "window_constant": 0.0,
+ "tuple_used_before": 0.0599,
+ "reused_within_60s": 0.0108,
+ "reuse_gap_s": [
+  13.8831,
+  678.5985,
+  1927.4184
+ ],
+ "source_ports": 1648,
+ "server_ports": [
+  [
+   80,
+   1753
+  ]
+ ],
+ "servers": 1,
+ "other_tcp_flows": 0,
+ "short_attacker_flows": {
+  "1": 1987,
+  "2": 5
+ }
+}

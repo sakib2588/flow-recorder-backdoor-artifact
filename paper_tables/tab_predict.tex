@@ -1,0 +1,26 @@
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.3pt}
+\caption{Edit outcomes predicted from raw packets, CIC-IDS-2017.}
+\label{tab:predict}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+ & & & \multicolumn{3}{c}{Outcome right} & \multicolumn{3}{c}{Count within 2\%} & Count \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+Day & Flows & Pairs & rules & reach & names & rules & reach & names & exact \\
+\midrule
+Monday & 1,427 & 37 & 37 & 29 & 18 & 34 & 18 & 16 & 27 \\
+Tuesday & 1,473 & 37 & 37 & 33 & 18 & 35 & 22 & 16 & 27 \\
+Thursday & 1,337 & 37 & 37 & 29 & 18 & 34 & 17 & 15 & 24 \\
+Friday & 849 & 37 & 37 & 33 & 18 & 34 & 21 & 15 & 25 \\
+\midrule
+All & & 148 & 148 & 124 & 72 & 137 & 78 & 62 & 103 \\
+\quad nProbe only & & 68 & 68 & 56 & 40 & 57 & 37 & 37 & 50 \\
+\quad Other three recorders & & 80 & 80 & 68 & 32 & 80 & 41 & 25 & 53 \\
+\midrule
+All 84 pairs a day & & 336 & 336 & 312 & 260 & 325 & 262 & 250 & 287 \\
+\bottomrule
+\end{tabular}
+\tabnote{A pair is one edit through one recorder. The upper rows hold the 37 pairs per day whose outcome depends on which packet a field reads, on repeated packets, on how a flow is cut into records, or on timing. The last row holds all 84. Rules is our script, reach the reach table of UNSW-NB15 and names the field names. An outcome is reaches from 0.90 of the edited flows upward, does not reach up to 0.05 and partial in between. The last column gives the pairs where our count equals the recorded one. Of the 148 recorded outcomes 61 are reaches, 39 partial and 48 does not reach, and 31 of the 39 partial ones also have the right count.}
+\end{table}

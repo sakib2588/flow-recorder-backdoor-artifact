@@ -1,0 +1,10 @@
+CAIA_backdoor_15.csv.gz 2065224 flows, attacks 73059 | TTL columns ['apply(min(ipTTL),forward)', 'apply(mean(ipTTL),forward)', 'apply(max(ipTTL),forward)', 'apply(stdev(ipTTL),forward)', 'apply(min(ipTTL),backward)', 'apply(mean(ipTTL),backward)', 'apply(max(ipTTL),backward)', 'apply(stdev(ipTTL),backward)']
+  benign flows with 2+ forward packets 1605954 | TTL already changes inside 0.0 | max minus min {0: 1.0} | even packet count 0.6034
+     common (min, max): {(32, 32): 1570233, (255, 255): 24829, (63, 63): 7433, (30, 30): 2936, (64, 64): 348, (253, 253): 110}
+  attack flows with 2+ forward packets 54274 | TTL already changes inside 0.0001 | max minus min {0: 0.9999, 192: 0.0001} | even packet count 0.3072
+     common (min, max): {(255, 255): 34715, (63, 63): 19452, (253, 253): 100, (63, 255): 7}
+CAIA_backdoor_17.csv.gz 2317922 flows, attacks 585349 | TTL columns ['apply(min(ipTTL),forward)', 'apply(mean(ipTTL),forward)', 'apply(max(ipTTL),forward)', 'apply(stdev(ipTTL),forward)', 'apply(min(ipTTL),backward)', 'apply(mean(ipTTL),backward)', 'apply(max(ipTTL),backward)', 'apply(stdev(ipTTL),backward)']
+  benign flows with 2+ forward packets 1288795 | TTL already changes inside 0.0002 | max minus min {0: 0.9998, 1: 0.0001, 192: 0.0, 191: 0.0} | even packet count 0.7788
+     common (min, max): {(128, 128): 693909, (64, 64): 563057, (62, 62): 5646, (55, 55): 4429, (52, 52): 2519, (50, 50): 2428}
+  attack flows with 2+ forward packets 332076 | TTL already changes inside 0.0022 | max minus min {0: 0.9978, 16: 0.0001, 18: 0.0001, 9: 0.0001} | even packet count 0.6781
+     common (min, max): {(62, 62): 176457, (126, 126): 94486, (128, 128): 6052, (43, 43): 2456, (37, 37): 2421, (57, 57): 2416}

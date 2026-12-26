@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Added acceptance on the UNSW-NB15 captures as published, nProbe 44.}
+\label{tab:doubled}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Model and edit & Strict threshold & Threshold of 0.5 \\
+\midrule
+Random forest, TTL on packet 1 & $+0.258$ to $+0.341$ & $+0.546$ to $+0.555$ \\
+Random forest, TTL on packet 2 & $+0.143$ to $+0.204$ & $+0.637$ to $+0.642$ \\
+LightGBM, TTL on packet 1 & $+0.000$ & $+0.576$ to $+0.584$ \\
+LightGBM, TTL on packet 2 & $+0.000$ to $+0.004$ & $+0.652$ to $+0.659$ \\
+\bottomrule
+\end{tabular}
+\tabnote{A range runs from the lowest to the highest of three seeds, with a poison of 1 percent of the fit rows. The captures hold nearly every packet twice, and each edit is made on a packet and on its copy.}
+\end{table}

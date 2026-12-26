@@ -1,0 +1,27 @@
+ttl@1            records changed   3368 for 3368 edited flows, rows 4484 [('A_ipTTLChg', 3368), ('A_ipMinTTL', 2625), ('A_ipMaxTTL', 743)]
+ttl@2            records changed   3368 for 3368 edited flows, rows 4484 [('A_ipTTLChg', 3368), ('A_ipMinTTL', 2625), ('A_ipMaxTTL', 743)]
+ttl@3            records changed   3368 for 3368 edited flows, rows 4484 [('A_ipTTLChg', 3368), ('A_ipMinTTL', 2625), ('A_ipMaxTTL', 743)]
+ttl@last         records changed   3368 for 3368 edited flows, rows 4484 [('A_ipTTLChg', 3368), ('A_ipMinTTL', 2625), ('A_ipMaxTTL', 743)]
+ttl@all          records changed   3368 for 3368 edited flows, rows 4484 [('A_ipMinTTL', 3368), ('A_ipMaxTTL', 3368)]
+window@1         records changed   3368 for 3368 edited flows, rows 4484 [('A_tcpInitWinSz', 3368), ('A_tcpMaxWinSz', 3368), ('A_tcpWinSzDwnCnt', 3368), ('A_tcpAvgWinSz', 2925)]
+window@2         records changed   3368 for 3368 edited flows, rows 4484 [('A_tcpFStat', 3368), ('A_tcpMaxWinSz', 3368), ('A_tcpWinSzDwnCnt', 3368), ('A_tcpWinSzUpCnt', 3368), ('A_tcpWinSzChgDirCnt', 3368), ('A_tcpAvgWinSz', 2885)]
+window@last      records changed   3368 for 3368 edited flows, rows 4484 [('A_tcpFStat', 3368), ('A_tcpAvgWinSz', 3368), ('A_tcpMaxWinSz', 3368), ('A_tcpWinSzUpCnt', 3368), ('A_tcpWinSzChgDirCnt', 3368)]
+window@all       records changed   3368 for 3368 edited flows, rows 4484 [('A_tcpInitWinSz', 3368), ('A_tcpAvgWinSz', 3368), ('A_tcpMinWinSz', 3368), ('A_tcpMaxWinSz', 3368), ('B_tcpFStat', 55), ('A_ipFlags', 3)]
+dscp@1           records changed   3368 for 3368 edited flows, rows 4484 [('A_ipToS', 3368)]
+dscp@2           records changed   3368 for 3368 edited flows, rows 4484 [('A_ipToS', 3368)]
+dscp@all         records changed   3368 for 3368 edited flows, rows 4484 [('A_ipToS', 3368)]
+cwr flag@1       records changed   3368 for 3368 edited flows, rows 4484 [('A_tcpFlags', 3368)]
+cwr flag@2       records changed   3368 for 3368 edited flows, rows 4484 [('A_tcpFlags', 3368)]
+cwr flag@last    records changed   3368 for 3368 edited flows, rows 4484 [('A_tcpFlags', 3368)]
+push flag@2      records changed   2666 for 3366 edited flows, rows 4484 [('A_tcpFlags', 2666)]
+push flag@last   records changed   2666 for 3368 edited flows, rows 4484 [('A_tcpFlags', 2666)]
+ip id@1          records changed   3320 for 3368 edited flows, rows 4484 [('A_ipMindIPID', 1765), ('A_ipMaxdIPID', 1555)]
+ip id@all        records changed   3360 for 3368 edited flows, rows 4484 [('A_ipFlags', 3359), ('A_ipMindIPID', 3350), ('A_ipMaxdIPID', 3334)]
+delay 1 ms@2     records changed   3368 for 3368 edited flows, rows 4484 [('A_stdIAT', 3368), ('B_tcpRTTAckTripAvg', 3367), ('B_tcpRTTAckTripJitAvg', 3367), ('B_tcpRTTAckJitAvg', 3366), ('A_tcpRTTSseqAA', 3366), ('B_tcpSSASAATrip', 3366)]
+delay 1 ms@last  records changed   3368 for 3368 edited flows, rows 4484 [('A_duration', 3368), ('A_avgIAT', 3368), ('A_pktps', 3368), ('B_tcpRTTAckJitAvg', 3367), ('A_stdIAT', 3366), ('B_tcpRTTSseqAA', 3352)]
+made-up capture, recording 1 rows 388 of 382 flows
+made-up capture, recording 2 rows 388 of 382 flows
+B1 TTL minimum and maximum use all client packets: RIGHT kinds {'AS SAID': 108}
+B2 largest window uses all client packets: RIGHT kinds {'AS SAID': 54}
+B3 smallest window uses all client packets: RIGHT kinds {'AS SAID': 54}
+T2_DONE

@@ -1,0 +1,25 @@
+\begin{table}[tbp]
+\centering
+\footnotesize
+\caption{Recorder settings and the forwarding testbed.}
+\label{tab:design}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{0.70\linewidth}@{}}
+\toprule
+Item & Setting \\
+\midrule
+nProbe & build 11.2.261008, active timeout 120 s, idle timeout 60 s, no sampling unless stated \\
+go-flows & bidirectional flows, active timeout 1,800 s, idle timeout 300 s \\
+NFStream & version 6.6.0, active timeout 120 s, idle timeout 60 s \\
+Argus & version 5.0.4, one row per connection every 120 s for trained models and every 5 s, its default, in all recordings without a model \\
+tranalyzer2 & version 0.9.4, flow ends after 182 s without a packet \\
+Zeek & version 9.0.2, default scripts, connection log only, no model \\
+CICFlowMeter, Java & version 4.0, commit 98a5eba, flow limit 120 s, activity limit 5 s, no model \\
+Hops & four Linux network namespaces in a chain, separate subnets, IPv4 forwarding on, reverse-path filter off \\
+Offloads & generic receive, segmentation and TCP segmentation offload off on every link \\
+Path policy & no address translation, MSS clamping or traffic shaping \\
+Injection & raw packet socket at the first hop, first 30,000 attacker-sent IPv4 TCP frames of UNSW-NB15 per variant \\
+Variants & unedited, TTL on packet 1, TTL on packet 2, CWR on packet 2, window on packet 1, DSCP on packet 1 \\
+Capture & packet capture at the exit of every hop, compared byte by byte with the sent frames \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,21 @@
+\begin{table}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\caption{nProbe records changed by edits on UNSW-NB15 and GeNIS.}
+\label{tab:genis}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+ & Edited & Joined & \multicolumn{2}{c}{Cells that agree per} & \multicolumn{2}{c}{TTL on packet 1} & TTL on & Window on & Latency, \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Capture & flows & flows & flow & record & min or max & counters & packet 2 & packet 2 & flag on 2 \\
+\midrule
+UNSW-NB15 & 3,368 & 0 & -- & -- & 0 & 0 & 3,368 & 3,368 & 3,366 \\
+GeNIS SSH & 2,046 & 0 & 77 & 77 & 1 & 2,046 & 2,046 & 0 & 2,036 \\
+GeNIS slowloris & 1,753 & 4 & 74 & 74 & 17 & 1,753 & 1,753 & 508 & 1,221 \\
+GeNIS SMB & 10,001 & 549 & 68 & 75 & 549 & 9,452 & 9,452 & 0 & 9,409 \\
+GeNIS hulk & 12,618 & 2,176 & 53 & 71 & 1,960 & 10,439 & 10,439 & 2,202 & 8,338 \\
+\bottomrule
+\end{tabular}
+\tabnote{Edited flows are the attacker flows that received each edit. Joined flows are those that a waiting time of 8 seconds would place in the record of an earlier flow on the same addresses and ports, and we chose that time to fit the counts. Cells that agree are those, out of 80 recorder and edit cells, with the same outcome as on UNSW-NB15, once with changed records divided by edited flows and once divided by the records that hold them. All other columns give nProbe records that differ from the unedited recording. The TTL counters and the latency come from the 73-field template and the rest from the 44-field template. The last column is the smallest count over two latency fields and the CWR and PSH edits.}
+\end{table}

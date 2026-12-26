@@ -1,0 +1,89 @@
+{
+ "recorder": "nprobe",
+ "no edit, recorded again": 0,
+ "rows": 3419,
+ "ttl@1": [
+  0,
+  849
+ ],
+ "ttl@2": [
+  849,
+  849
+ ],
+ "ttl@3": [
+  849,
+  849
+ ],
+ "ttl@last": [
+  848,
+  849
+ ],
+ "ttl@all": [
+  891,
+  849
+ ],
+ "window@1": [
+  753,
+  849
+ ],
+ "window@2": [
+  255,
+  849
+ ],
+ "window@last": [
+  98,
+  849
+ ],
+ "window@all": [
+  892,
+  849
+ ],
+ "dscp@1": [
+  0,
+  849
+ ],
+ "dscp@2": [
+  0,
+  849
+ ],
+ "dscp@all": [
+  0,
+  849
+ ],
+ "cwr flag@1": [
+  849,
+  849
+ ],
+ "cwr flag@2": [
+  849,
+  849
+ ],
+ "cwr flag@last": [
+  849,
+  849
+ ],
+ "push flag@2": [
+  231,
+  845
+ ],
+ "push flag@last": [
+  74,
+  839
+ ],
+ "ip id@1": [
+  0,
+  849
+ ],
+ "ip id@all": [
+  19,
+  849
+ ],
+ "delay 1 ms@2": [
+  0,
+  849
+ ],
+ "delay 1 ms@last": [
+  848,
+  849
+ ]
+}

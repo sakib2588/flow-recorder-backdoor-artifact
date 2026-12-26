@@ -1,0 +1,143 @@
+9:35:14 PM
+=== nProbe, go-flows, NFStream, Argus
+== mawi0.pcap: 1539 battery flows, judged | recorders not judged: none
+   group C  judged cells 37 | right words 36 right counts 31 | per record right words 36 | baseline UNSW-NB15 map 23 and 11 | baseline field list 21 and 11 | decided by our time settings 0 (right words 0)
+   group A  judged cells 34 | right words 34 right counts 34 | per record right words 34 | baseline UNSW-NB15 map 34 and 34 | baseline field list 34 and 34 | decided by our time settings 0 (right words 0)
+   group B  judged cells 13 | right words 13 right counts 13 | per record right words 13 | baseline UNSW-NB15 map 13 and 12 | baseline field list 13 and 13 | decided by our time settings 0 (right words 0)
+   all 84   judged cells 84 | right words 83 right counts 78 | per record right words 83 | baseline UNSW-NB15 map 70 and 57 | baseline field list 68 and 58 | decided by our time settings 0 (right words 0)
+   word bar (95 percent of group C): True | count bar (90 percent): False | more right group C words than both baselines: True
+   MISS argus|window@1             C            predicted   1626 REACHES recorded   1487 REACHES of   1539 edited flows
+   MISS nprobe|window@2            C            predicted    762 PARTLY  recorded    722 PARTLY  of   1539 edited flows
+   MISS nprobe|window@last         C            predicted    796 PARTLY  recorded    752 PARTLY  of   1539 edited flows
+   MISS argus|window@last          C            predicted    608 PARTLY  recorded    641 PARTLY  of   1539 edited flows
+   MISS nprobe|ip id@all           C            predicted      0 NO      recorded     37 NO      of   1539 edited flows
+   MISS argus|ip id@all            C            predicted     64 NO      recorded    530 PARTLY  of   1539 edited flows (count only)
+   TTL counters of the wide template, ttl@1     predicted      0 recorded 0
+   TTL counters of the wide template, ttl@2     predicted      0 recorded 0
+   TTL counters of the wide template, ttl@3     predicted      0 recorded 0
+   TTL counters of the wide template, ttl@last  predicted      0 recorded 0
+   TTL counters of the wide template, ttl@all   predicted      0 recorded 0
+== mawi1.pcap: 1254 battery flows, judged | recorders not judged: none
+   group C  judged cells 37 | right words 36 right counts 31 | per record right words 36 | baseline UNSW-NB15 map 23 and 13 | baseline field list 21 and 12 | decided by our time settings 0 (right words 0)
+   group A  judged cells 34 | right words 34 right counts 34 | per record right words 34 | baseline UNSW-NB15 map 34 and 34 | baseline field list 34 and 34 | decided by our time settings 0 (right words 0)
+   group B  judged cells 13 | right words 13 right counts 13 | per record right words 13 | baseline UNSW-NB15 map 13 and 12 | baseline field list 13 and 13 | decided by our time settings 0 (right words 0)
+   all 84   judged cells 84 | right words 83 right counts 78 | per record right words 83 | baseline UNSW-NB15 map 70 and 59 | baseline field list 68 and 59 | decided by our time settings 0 (right words 0)
+   word bar (95 percent of group C): True | count bar (90 percent): False | more right group C words than both baselines: True
+   MISS argus|window@1             C            predicted   1441 REACHES recorded   1305 REACHES of   1254 edited flows
+   MISS nprobe|window@2            C            predicted    690 PARTLY  recorded    654 PARTLY  of   1254 edited flows
+   MISS nprobe|window@last         C            predicted    698 PARTLY  recorded    652 PARTLY  of   1254 edited flows
+   MISS argus|window@last          C            predicted    455 PARTLY  recorded    489 PARTLY  of   1254 edited flows
+   MISS argus|window@all           C            predicted   2773 REACHES recorded   2741 REACHES of   1254 edited flows
+   MISS argus|ip id@all            C            predicted     29 NO      recorded    328 PARTLY  of   1254 edited flows
+   TTL counters of the wide template, ttl@1     predicted      0 recorded 0
+   TTL counters of the wide template, ttl@2     predicted      0 recorded 0
+   TTL counters of the wide template, ttl@3     predicted      0 recorded 0
+   TTL counters of the wide template, ttl@last  predicted      0 recorded 0
+   TTL counters of the wide template, ttl@all   predicted      0 recorded 0
+== mawi2.pcap: 1403 battery flows, judged | recorders not judged: none
+   group C  judged cells 37 | right words 36 right counts 32 | per record right words 36 | baseline UNSW-NB15 map 23 and 15 | baseline field list 21 and 14 | decided by our time settings 0 (right words 0)
+   group A  judged cells 34 | right words 34 right counts 34 | per record right words 34 | baseline UNSW-NB15 map 34 and 34 | baseline field list 34 and 34 | decided by our time settings 0 (right words 0)
+   group B  judged cells 13 | right words 13 right counts 13 | per record right words 13 | baseline UNSW-NB15 map 13 and 12 | baseline field list 13 and 13 | decided by our time settings 0 (right words 0)
+   all 84   judged cells 84 | right words 83 right counts 79 | per record right words 83 | baseline UNSW-NB15 map 70 and 61 | baseline field list 68 and 61 | decided by our time settings 0 (right words 0)
+   word bar (95 percent of group C): True | count bar (90 percent): False | more right group C words than both baselines: True
+   MISS argus|window@1             C            predicted   1681 REACHES recorded   1531 REACHES of   1403 edited flows
+   MISS nprobe|window@2            C            predicted    794 PARTLY  recorded    754 PARTLY  of   1403 edited flows
+   MISS nprobe|window@last         C            predicted    814 PARTLY  recorded    772 PARTLY  of   1403 edited flows
+   MISS argus|window@last          C            predicted    542 PARTLY  recorded    573 PARTLY  of   1403 edited flows
+   MISS argus|ip id@all            C            predicted     36 NO      recorded    378 PARTLY  of   1403 edited flows
+   TTL counters of the wide template, ttl@1     predicted      0 recorded 0
+   TTL counters of the wide template, ttl@2     predicted      0 recorded 0
+   TTL counters of the wide template, ttl@3     predicted      0 recorded 0
+   TTL counters of the wide template, ttl@last  predicted      0 recorded 0
+   TTL counters of the wide template, ttl@all   predicted      0 recorded 0
+== mawi3.pcap: 1463 battery flows, judged | recorders not judged: none
+   group C  judged cells 37 | right words 36 right counts 31 | per record right words 36 | baseline UNSW-NB15 map 23 and 13 | baseline field list 21 and 12 | decided by our time settings 0 (right words 0)
+   group A  judged cells 34 | right words 34 right counts 34 | per record right words 34 | baseline UNSW-NB15 map 34 and 34 | baseline field list 34 and 34 | decided by our time settings 0 (right words 0)
+   group B  judged cells 13 | right words 13 right counts 13 | per record right words 13 | baseline UNSW-NB15 map 13 and 12 | baseline field list 13 and 13 | decided by our time settings 0 (right words 0)
+   all 84   judged cells 84 | right words 83 right counts 78 | per record right words 83 | baseline UNSW-NB15 map 70 and 59 | baseline field list 68 and 59 | decided by our time settings 0 (right words 0)
+   word bar (95 percent of group C): True | count bar (90 percent): False | more right group C words than both baselines: True
+   MISS nprobe|window@1            C            predicted   1399 REACHES recorded   1368 REACHES of   1463 edited flows
+   MISS argus|window@1             C            predicted   1662 REACHES recorded   1557 REACHES of   1463 edited flows
+   MISS nprobe|window@2            C            predicted    798 PARTLY  recorded    750 PARTLY  of   1463 edited flows
+   MISS nprobe|window@last         C            predicted    799 PARTLY  recorded    734 PARTLY  of   1463 edited flows
+   MISS argus|window@last          C            predicted    594 PARTLY  recorded    636 PARTLY  of   1463 edited flows
+   MISS argus|ip id@all            C            predicted     33 NO      recorded    365 PARTLY  of   1463 edited flows
+   TTL counters of the wide template, ttl@1     predicted      1 recorded 1
+   TTL counters of the wide template, ttl@2     predicted      1 recorded 1
+   TTL counters of the wide template, ttl@3     predicted      1 recorded 1
+   TTL counters of the wide template, ttl@last  predicted      1 recorded 1
+   TTL counters of the wide template, ttl@all   predicted      1 recorded 1
+VERDICT: PREDICTED IN PART
+
+=== YAF, both writers. The name GeNIS in this print is only the default label of the old judge
+== first writer
+mawi0           hard edits: words 10 of 10, counts 10 of 10 | records predicted 48293 recorded 48293
+mawi1           hard edits: words 10 of 10, counts 10 of 10 | records predicted 43968 recorded 43968
+mawi2           hard edits: words 10 of 10, counts 10 of 10 | records predicted 50908 recorded 50908
+mawi3           hard edits: words 10 of 10, counts 10 of 10 | records predicted 48288 recorded 48288
+GeNIS: hard edits words 40 of 40, counts 40 of 40 | field list right 24, nProbe's outcomes right 28 | all edits words 84 of 84, counts 84 | VERDICT PREDICTED
+== second writer
+mawi0           hard edits: words 10 of 10, counts 10 of 10 | records predicted 48293 recorded 48293
+mawi1           hard edits: words 10 of 10, counts 10 of 10 | records predicted 43968 recorded 43968
+mawi2           hard edits: words 10 of 10, counts 10 of 10 | records predicted 50908 recorded 50908
+mawi3           hard edits: words 10 of 10, counts 10 of 10 | records predicted 48288 recorded 48288
+GeNIS: hard edits words 40 of 40, counts 40 of 40 | field list right 24, nProbe's outcomes right 28 | all edits words 84 of 84, counts 84 | VERDICT PREDICTED
+the two writers agree on 40 of 40 words and 40 of 40 counts of the hard edits
+
+=== nfpcapd
+mawi0 words 9 of 13, counts 1 | all 21: 17, 9 | column list 9, nProbe 7 | records predicted 43321 recorded 41794
+      ttl@1            C predicted   1534 REACHES  recorded   1434 REACHES  of 1539 | word right count WRONG
+      ttl@2            C predicted   1518 REACHES  recorded   1403 REACHES  of 1539 | word right count WRONG
+      ttl@3            C predicted   1533 REACHES  recorded    793 PARTLY   of 1539 | word WRONG count WRONG
+      ttl@last         C predicted   1537 REACHES  recorded   1445 REACHES  of 1539 | word right count WRONG
+      ttl@all          C predicted   2310 REACHES  recorded   2261 REACHES  of 1539 | word right count WRONG
+      cwr flag@1       C predicted   1483 REACHES  recorded   1383 REACHES  of 1484 | word right count WRONG
+      cwr flag@2       C predicted   1483 REACHES  recorded   1369 PARTLY   of 1536 | word WRONG count WRONG
+      cwr flag@last    C predicted   1496 REACHES  recorded   1404 REACHES  of 1539 | word right count WRONG
+      push flag@2      C predicted    663 PARTLY   recorded   1422 REACHES  of 1453 | word WRONG count WRONG
+      push flag@last   C predicted   1110 PARTLY   recorded   1446 REACHES  of 1459 | word WRONG count WRONG
+      delay 1 ms@2     C predicted    591 PARTLY   recorded    552 PARTLY   of 1539 | word right count WRONG
+      delay 1 ms@last  C predicted   1539 REACHES  recorded   1450 REACHES  of 1539 | word right count WRONG
+mawi1 words 7 of 13, counts 2 | all 21: 15, 10 | column list 7, nProbe 5 | records predicted 39109 recorded 38925
+      ttl@1            C predicted   1242 REACHES  recorded   1131 REACHES  of 1254 | word right count WRONG
+      ttl@2            C predicted   1238 REACHES  recorded   1112 PARTLY   of 1254 | word WRONG count WRONG
+      ttl@3            C predicted   1242 REACHES  recorded    710 PARTLY   of 1254 | word WRONG count WRONG
+      ttl@last         C predicted   1254 REACHES  recorded   1159 REACHES  of 1254 | word right count WRONG
+      ttl@all          C predicted   1746 REACHES  recorded   1716 REACHES  of 1254 | word right count WRONG
+      cwr flag@1       C predicted   1197 REACHES  recorded   1094 REACHES  of 1206 | word right count WRONG
+      cwr flag@2       C predicted   1197 REACHES  recorded   1079 PARTLY   of 1254 | word WRONG count WRONG
+      cwr flag@last    C predicted   1213 REACHES  recorded   1127 PARTLY   of 1254 | word WRONG count WRONG
+      push flag@2      C predicted    593 PARTLY   recorded   1126 REACHES  of 1153 | word WRONG count WRONG
+      push flag@last   C predicted    856 PARTLY   recorded   1159 REACHES  of 1176 | word WRONG count WRONG
+      delay 1 ms@last  C predicted   1254 REACHES  recorded   1160 REACHES  of 1254 | word right count WRONG
+mawi2 words 7 of 13, counts 2 | all 21: 15, 10 | column list 7, nProbe 5 | records predicted 44858 recorded 44691
+      ttl@1            C predicted   1398 REACHES  recorded   1281 REACHES  of 1403 | word right count WRONG
+      ttl@2            C predicted   1393 REACHES  recorded   1252 PARTLY   of 1403 | word WRONG count WRONG
+      ttl@3            C predicted   1397 REACHES  recorded    812 PARTLY   of 1403 | word WRONG count WRONG
+      ttl@last         C predicted   1401 REACHES  recorded   1296 REACHES  of 1403 | word right count WRONG
+      ttl@all          C predicted   1963 REACHES  recorded   1920 REACHES  of 1403 | word right count WRONG
+      cwr flag@1       C predicted   1350 REACHES  recorded   1233 REACHES  of 1352 | word right count WRONG
+      cwr flag@2       C predicted   1350 REACHES  recorded   1208 PARTLY   of 1402 | word WRONG count WRONG
+      cwr flag@last    C predicted   1359 REACHES  recorded   1250 PARTLY   of 1402 | word WRONG count WRONG
+      push flag@2      C predicted    695 PARTLY   recorded   1259 REACHES  of 1323 | word WRONG count WRONG
+      push flag@last   C predicted    988 PARTLY   recorded   1297 REACHES  of 1310 | word WRONG count WRONG
+      delay 1 ms@last  C predicted   1403 REACHES  recorded   1302 REACHES  of 1403 | word right count WRONG
+mawi3 words 8 of 13, counts 2 | all 21: 16, 10 | column list 8, nProbe 6 | records predicted 43492 recorded 43307
+      ttl@1            C predicted   1459 REACHES  recorded   1333 REACHES  of 1463 | word right count WRONG
+      ttl@2            C predicted   1442 REACHES  recorded   1290 PARTLY   of 1463 | word WRONG count WRONG
+      ttl@3            C predicted   1458 REACHES  recorded    847 PARTLY   of 1463 | word WRONG count WRONG
+      ttl@last         C predicted   1458 REACHES  recorded   1353 REACHES  of 1463 | word right count WRONG
+      ttl@all          C predicted   2173 REACHES  recorded   2125 REACHES  of 1463 | word right count WRONG
+      cwr flag@1       C predicted   1409 REACHES  recorded   1281 REACHES  of 1412 | word right count WRONG
+      cwr flag@2       C predicted   1409 REACHES  recorded   1254 PARTLY   of 1462 | word WRONG count WRONG
+      cwr flag@last    C predicted   1418 REACHES  recorded   1315 REACHES  of 1461 | word right count WRONG
+      push flag@2      C predicted    688 PARTLY   recorded   1306 REACHES  of 1362 | word WRONG count WRONG
+      push flag@last   C predicted   1036 PARTLY   recorded   1355 REACHES  of 1373 | word WRONG count WRONG
+      delay 1 ms@last  C predicted   1465 REACHES  recorded   1361 REACHES  of 1463 | word right count WRONG
+TOTAL words 31 of 52, counts 7 of 52, column list 31, nProbe 23 | NOT INFORMATIVE
+=== tstat
+mawi0 words 15 of 15, counts 15 | all 21: 21, 21 | column list 2, nProbe 5 | records predicted 39542 recorded 39562
+mawi1 words 15 of 15, counts 15 | all 21: 21, 21 | column list 2, nProbe 5 | records predicted 35867 recorded 35883
+mawi2 words 15 of 15, counts 15 | all 21: 21, 21 | column list 2, nProbe 5 | records predicted 41262 recorded 41276
+mawi3 words 15 of 15, counts 15 | all 21: 21, 21 | column list 2, nProbe 5 | records predicted 39672 recorded 39693
+TOTAL words 60 of 60, counts 60 of 60, column list 8, nProbe 20 | PREDICTED

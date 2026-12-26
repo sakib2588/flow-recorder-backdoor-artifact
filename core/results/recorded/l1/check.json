@@ -1,0 +1,20 @@
+[
+ {
+  "capture": "17-2-2015_1.pcap",
+  "packets_lowered": 55818,
+  "attacker_tcp_rows": 3440,
+  "rows": 43916,
+  "same_shape": true,
+  "rows_identical": 0.9999772292558521,
+  "rows_differ": 1
+ },
+ {
+  "capture": "22-1-2015_25.pcap",
+  "packets_lowered": 0,
+  "attacker_tcp_rows": 0,
+  "rows": 20785,
+  "same_shape": true,
+  "rows_identical": 1.0,
+  "rows_differ": 0
+ }
+]

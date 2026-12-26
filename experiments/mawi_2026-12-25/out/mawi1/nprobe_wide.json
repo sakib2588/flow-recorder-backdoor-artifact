@@ -1,0 +1,116 @@
+{
+ "rows": 46435,
+ "no edit, recorded again": {},
+ "cwr flag@1": {
+  "TCP_FLAGS": 1195,
+  "CLIENT_TCP_FLAGS": 1195,
+  "RETRANSMITTED_IN_BYTES": 15,
+  "RETRANSMITTED_IN_PKTS": 15,
+  "ICMP_TYPE": 15
+ },
+ "cwr flag@2": {
+  "TCP_FLAGS": 1195,
+  "CLIENT_TCP_FLAGS": 1195,
+  "RETRANSMITTED_IN_BYTES": 506,
+  "RETRANSMITTED_IN_PKTS": 506,
+  "CLIENT_NW_LATENCY_MS": 219,
+  "SERVER_NW_LATENCY_MS": 219,
+  "ICMP_TYPE": 506
+ },
+ "cwr flag@last": {
+  "TCP_FLAGS": 1195,
+  "CLIENT_TCP_FLAGS": 1195,
+  "RETRANSMITTED_IN_BYTES": 504,
+  "RETRANSMITTED_IN_PKTS": 504,
+  "ICMP_TYPE": 504
+ },
+ "delay 1 ms@2": {
+  "SRC_TO_DST_IAT_MIN": 520,
+  "SRC_TO_DST_IAT_MAX": 236,
+  "SRC_TO_DST_IAT_AVG": 54,
+  "SRC_TO_DST_IAT_STDDEV": 220,
+  "CLIENT_NW_LATENCY_MS": 219
+ },
+ "delay 1 ms@last": {
+  "FLOW_DURATION_MILLISECONDS": 1168,
+  "FLOW_DURATION_MICROSECONDS": 1174,
+  "DURATION_IN": 1249,
+  "SRC_TO_DST_AVG_THROUGHPUT": 450,
+  "DST_TO_SRC_AVG_THROUGHPUT": 163,
+  "SRC_TO_DST_IAT_MIN": 52,
+  "SRC_TO_DST_IAT_MAX": 612,
+  "SRC_TO_DST_IAT_AVG": 254,
+  "SRC_TO_DST_IAT_STDDEV": 281,
+  "FLOW_END_MILLISECONDS": 1168
+ },
+ "dscp@1": {},
+ "dscp@2": {},
+ "dscp@all": {},
+ "ip id@1": {},
+ "ip id@all": {
+  "RETRANSMITTED_IN_BYTES": 15,
+  "RETRANSMITTED_IN_PKTS": 15,
+  "OOORDER_IN_PKTS": 15,
+  "ICMP_TYPE": 15
+ },
+ "push flag@2": {
+  "TCP_FLAGS": 580,
+  "CLIENT_TCP_FLAGS": 590,
+  "RETRANSMITTED_IN_BYTES": 499,
+  "RETRANSMITTED_IN_PKTS": 499,
+  "CLIENT_NW_LATENCY_MS": 219,
+  "SERVER_NW_LATENCY_MS": 219,
+  "ICMP_TYPE": 499
+ },
+ "push flag@last": {
+  "TCP_FLAGS": 580,
+  "CLIENT_TCP_FLAGS": 590,
+  "RETRANSMITTED_IN_BYTES": 499,
+  "RETRANSMITTED_IN_PKTS": 499,
+  "ICMP_TYPE": 499
+ },
+ "ttl@1": {
+  "MAX_TTL": 1
+ },
+ "ttl@2": {
+  "MIN_TTL": 67,
+  "MAX_TTL": 1168
+ },
+ "ttl@3": {
+  "MIN_TTL": 67,
+  "MAX_TTL": 1170
+ },
+ "ttl@all": {
+  "MIN_TTL": 1248,
+  "MAX_TTL": 1249
+ },
+ "ttl@last": {
+  "MIN_TTL": 67,
+  "MAX_TTL": 1174
+ },
+ "window@1": {
+  "RETRANSMITTED_IN_BYTES": 504,
+  "RETRANSMITTED_IN_PKTS": 504,
+  "TCP_WIN_MAX_IN": 748,
+  "TCP_WIN_MIN_IN": 1252,
+  "ICMP_TYPE": 504
+ },
+ "window@2": {
+  "RETRANSMITTED_IN_BYTES": 506,
+  "RETRANSMITTED_IN_PKTS": 506,
+  "TCP_WIN_MAX_IN": 225,
+  "TCP_WIN_MIN_IN": 5,
+  "ICMP_TYPE": 506
+ },
+ "window@all": {
+  "TCP_WIN_MAX_IN": 1249,
+  "TCP_WIN_MIN_IN": 1252
+ },
+ "window@last": {
+  "RETRANSMITTED_IN_BYTES": 504,
+  "RETRANSMITTED_IN_PKTS": 504,
+  "TCP_WIN_MAX_IN": 217,
+  "TCP_WIN_MIN_IN": 5,
+  "ICMP_TYPE": 504
+ }
+}

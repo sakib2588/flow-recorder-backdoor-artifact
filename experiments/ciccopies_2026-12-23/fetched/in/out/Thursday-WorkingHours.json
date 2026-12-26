@@ -1,0 +1,18 @@
+{
+ "day": "Thursday-WorkingHours.pcap",
+ "flows": 3153,
+ "flows2": 2136,
+ "retransmission": 8,
+ "share_copy": 0.0,
+ "gap_seconds": [
+  null,
+  null,
+  null
+ ],
+ "ttl_step": {},
+ "ports": [],
+ "packets": 9322025,
+ "repeat_in_5": 551967,
+ "repeat_share": 0.05921106197419552,
+ "minutes": 1.2
+}

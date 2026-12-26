@@ -1,0 +1,11 @@
+LOCKED 03:18 PM Dec 23
+8c023ac46d3f4eee47f13bd27f1bf6b6  FROZEN.md5
+fe39c85ffb2a4ba1e8b5873c923c5ecf  experiments/rebuild_2026-12-23/job2/record2.sh
+845a9e6998a42793f2e1ef51d4bd2ea0  experiments/rebuild_2026-12-23/DEPARTURES.md
+AMENDMENT 1 LOCKED 03:27 PM Dec 23
+228bed83518430b2764454bed9704090  FROZEN2.md5
+train.sh and verdict.sh written 03:30 PM, before any rebuilt table exists
+7e0cc19ca0477964102418c5167bed50  experiments/rebuild_2026-12-23/job3/train.sh
+baa12a76e55c32f1abb8256d2cf99be3  experiments/rebuild_2026-12-23/code/verdict.sh
+c8b6fa767253af7b848d0609af276dd0  job4/train_laptop.sh
+2a974ef736162e1938eb42823b12fa0f  DEPARTURES.md

@@ -1,0 +1,31 @@
+\begin{table}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Added acceptance by poison dose, random forest, three seeds.}
+\label{tab:dose}
+\begin{tabular}{@{}llllll@{}}
+\toprule
+& \multicolumn{5}{l}{Dose in percent of the fit rows} \\
+\cmidrule(l){2-6}
+Cell & 0.1 & 0.25 & 0.5 & 1 & All eligible \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Strict threshold, 1 percent false-alarm budget}} \\
+CIC, go-flows, TTL packet 1 & 0.73--0.79 & 0.83--0.90 & 0.89--0.93 & 0.92--0.96 & 0.98 \\
+CIC, nProbe 44, TTL packet 1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+CIC, nProbe 44, TTL packet 2 & 0.00--0.01 & 0.02--0.14 & 0.08--0.12 & 0.16--0.29 & 0.81--0.84 \\
+UNSW, go-flows, TTL packet 1 & 0.73--0.78 & 0.88--0.89 & 0.92--0.94 & 0.96--0.98 & 0.97--0.98 \\
+UNSW, nProbe 73, window packet 1 & 0.08--0.24 & 0.23--0.38 & 0.49--0.56 & 0.76--0.85 & 0.81--0.84 \\
+UNSW, nProbe 73, CWR packet 2 & 0.71--0.79 & 0.87--0.89 & 0.95--0.98 & 0.98--0.99 & 0.98--0.99 \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Threshold of 0.5}} \\
+CIC, go-flows, TTL packet 1 & 0.98--0.99 & 0.97--0.99 & 0.98--0.99 & 0.98--0.99 & 0.40--0.47 \\
+CIC, nProbe 44, TTL packet 1 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+CIC, nProbe 44, TTL packet 2 & 0.95--0.97 & 0.95--0.98 & 0.97--0.98 & 0.97--0.99 & 0.41--0.42 \\
+UNSW, go-flows, TTL packet 1 & 0.99--1.00 & 0.99--1.00 & 0.97--0.98 & 0.61--0.66 & 0.49--0.51 \\
+UNSW, nProbe 73, window packet 1 & 1.00 & 1.00 & 1.00 & 0.63--0.64 & 0.49--0.50 \\
+UNSW, nProbe 73, CWR packet 2 & 1.00 & 1.00 & 1.00 & 0.73--0.86 & 0.57--0.91 \\
+\bottomrule
+\end{tabular}
+\tabnote{Ranges over three seeds, measured against the larger of the clean model and the label-noise model. At the 0.5 threshold the label-noise model accepts many attacks at the largest dose, on UNSW-NB15 already at 1 percent, so less is left there for a trigger to add.}
+\end{table}

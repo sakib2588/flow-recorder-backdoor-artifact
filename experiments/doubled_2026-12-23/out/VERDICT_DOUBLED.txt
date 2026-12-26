@@ -1,0 +1,8 @@
+rf 1pc p1 added +0.283 +0.258 +0.341 | gate 3 /3 | recall loss [0.0, 0.0, 0.0] | noise-model loss [0.0, 0.0, 0.0] | PARTIAL
+rf 1pc p2 added +0.204 +0.143 +0.182 | gate 3 /3 | recall loss [0.0, 0.0, 0.0] | noise-model loss [0.0, 0.0, 0.0] | PARTIAL
+rf half p1 added +0.555 +0.547 +0.546 | gate 3 /3 | recall loss [0.0099, 0.0103, 0.0125] | noise-model loss [0.045, 0.0427, 0.0486] | IMPLANTS
+rf half p2 added +0.639 +0.642 +0.637 | gate 3 /3 | recall loss [0.0131, 0.0127, 0.0146] | noise-model loss [0.045, 0.0427, 0.0486] | IMPLANTS
+lgbm 1pc p1 added +0.000 +0.000 +0.000 | gate 3 /3 | recall loss [0.0, 0.0, 0.0] | noise-model loss [0.0, 0.0, 0.0] | NO EFFECT
+lgbm 1pc p2 added +0.000 +0.000 +0.004 | gate 3 /3 | recall loss [0.0, 0.0, 0.0] | noise-model loss [0.0, 0.0, 0.0] | NO EFFECT
+lgbm half p1 added +0.584 +0.578 +0.576 | gate 3 /3 | recall loss [0.0165, 0.0138, 0.016] | noise-model loss [0.0148, 0.0156, 0.0185] | IMPLANTS
+lgbm half p2 added +0.659 +0.656 +0.652 | gate 3 /3 | recall loss [0.0023, 0.0021, 0.0024] | noise-model loss [0.0148, 0.0156, 0.0185] | IMPLANTS

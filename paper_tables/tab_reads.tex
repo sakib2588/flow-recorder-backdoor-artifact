@@ -1,0 +1,18 @@
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Client packets that each field reads, per recorder.}
+\label{tab:reads}
+\begin{tabular}{@{}llllll@{}}
+\toprule
+Field & go-flows & nProbe 44 & nProbe 73 & Argus & tranalyzer2 \\
+\midrule
+Minimum and maximum TTL & all & 2 to the last & 2 to the last & the last & all \\
+Counters per TTL range & no field & no field & all & no field & no field \\
+Largest window & no field & all & all & the last & all \\
+Smallest window & no field & no field & the first & no field & all \\
+\bottomrule
+\end{tabular}
+\tabnote{Read from a capture of synthetic flows. Positions count the client's packets. The entry for the smallest window of nProbe was found after two predictions had failed, so it still needs a test of its own. The Java CICFlowMeter is not in this table, and its window field keeps the first packet of a record only.}
+\end{table}

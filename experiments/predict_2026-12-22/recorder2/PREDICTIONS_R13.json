@@ -1,0 +1,703 @@
+{
+ "written": "2026-12-22 07:58:38 PM",
+ "constants": {
+  "predictor m*mtry/p": 28.649883224401925,
+  "m alone": 0.4988097073944961,
+  "mtry/p alone": 66.51064270998637,
+  "m/p": 1302.584002926067,
+  "constant": 0.7010000000000001,
+  "constant*reach": 0.7020000000000001,
+  "reach alone": 1.0
+ },
+ "tables": {
+  "narrow": "e7545d42f31770049d819dab5fef576f",
+  "wide": "4dad5d8d3548c745964b6e1370482904"
+ },
+ "md5": {
+  "predict.py": "e476a5b270d5a92310cec5b0786cecb4",
+  "fit_known.py": "98e9e7a8a715cbf46fd14ba6864b7a4e",
+  "freeze_t2.py": "1cfd330adaf9fc3fe5e4ad90c71fc736",
+  "t2_train.py": "bfa049535df86b6737548b31cbf906e9",
+  "judge_t2.py": "0e71065df8c32aff3e21023a5085ea95",
+  "t2_build.py": "7913cfd1db7b7c9c09aa4b3a5462dd0d",
+  "t2_tables.py": "dabf57967f4323fc0e3221821f74d151",
+  "judge_r11.py": "20967abbddc25ecf72e642baa3a360b3",
+  "argus_tables.py": "798b4dafdaafd2182e86c38a255ef359",
+  "one_attack.py": "83190473b79f63bf49f8176dc8a4a4c2",
+  "battery.py": "70ca973c0cf1f1be181202dd29b84754",
+  "pcapedit.py": "e8e746c7b2fc359cace82d9ac1520416",
+  "table_unsw.py": "b68638df7185aa41edd2fd85c401060c"
+ },
+ "cells": [
+  {
+   "table": "narrow",
+   "edit": "t1",
+   "primary": true,
+   "p": 21,
+   "mtry": 4,
+   "reach": 0.9939710144927536,
+   "m": 1.0002496113758128,
+   "inputs": {
+    "A_ipMinTTL": [
+     0.6676775924413857,
+     0.9999100640276578
+    ],
+    "A_ipMaxTTL": [
+     0.33290563396710604,
+     0.9991782452104172
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.6426369513877016,
+    "m alone": 0.390529400537188,
+    "mtry/p alone": 0.9049721596249575,
+    "m/p": 0.9422156502920797,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6977676521739131,
+    "reach alone": 0.9939710144927536
+   }
+  },
+  {
+   "table": "narrow",
+   "edit": "t2",
+   "primary": true,
+   "p": 21,
+   "mtry": 4,
+   "reach": 0.9933913043478261,
+   "m": 1.0,
+   "inputs": {
+    "A_ipMinTTL": [
+     0.6674836601307189,
+     1.0
+    ],
+    "A_ipMaxTTL": [
+     0.33251633986928103,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.6420798713204436,
+    "m alone": 0.3901514163555,
+    "mtry/p alone": 0.9044443559625144,
+    "m/p": 0.9415897877309146,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.697360695652174,
+    "reach alone": 0.9933913043478261
+   }
+  },
+  {
+   "table": "narrow",
+   "edit": "tL",
+   "primary": true,
+   "p": 21,
+   "mtry": 4,
+   "reach": 0.9939710144927536,
+   "m": 1.0002496113758128,
+   "inputs": {
+    "A_ipMinTTL": [
+     0.6676775924413857,
+     0.9999100640276578
+    ],
+    "A_ipMaxTTL": [
+     0.33290563396710604,
+     0.9991782452104172
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.6426369513877016,
+    "m alone": 0.390529400537188,
+    "mtry/p alone": 0.9049721596249575,
+    "m/p": 0.9422156502920797,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6977676521739131,
+    "reach alone": 0.9939710144927536
+   }
+  },
+  {
+   "table": "narrow",
+   "edit": "w1",
+   "primary": true,
+   "p": 21,
+   "mtry": 4,
+   "reach": 0.9940869565217392,
+   "m": 1.0,
+   "inputs": {
+    "A_tcpMaxWINSz": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.6425295070846737,
+    "m alone": 0.3904246316330599,
+    "mtry/p alone": 0.9050777203574462,
+    "m/p": 0.9422491643329671,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6978490434782609,
+    "reach alone": 0.9940869565217392
+   }
+  },
+  {
+   "table": "narrow",
+   "edit": "wL",
+   "primary": true,
+   "p": 21,
+   "mtry": 4,
+   "reach": 0.9940869565217392,
+   "m": 1.0,
+   "inputs": {
+    "A_tcpMaxWINSz": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.6425295070846737,
+    "m alone": 0.3904246316330599,
+    "mtry/p alone": 0.9050777203574462,
+    "m/p": 0.9422491643329671,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6978490434782609,
+    "reach alone": 0.9940869565217392
+   }
+  },
+  {
+   "table": "narrow",
+   "edit": "c2",
+   "primary": true,
+   "p": 21,
+   "mtry": 4,
+   "reach": 0.9935072463768116,
+   "m": 1.0,
+   "inputs": {
+    "A_tcpFLAGS": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.642154810614482,
+    "m alone": 0.3901969522350933,
+    "mtry/p alone": 0.9045499166950031,
+    "m/p": 0.9416996838312568,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6974420869565219,
+    "reach alone": 0.9935072463768116
+   }
+  },
+  {
+   "table": "narrow",
+   "edit": "p2",
+   "primary": true,
+   "p": 21,
+   "mtry": 4,
+   "reach": 0.6819710144927537,
+   "m": 0.751522335027891,
+   "inputs": {
+    "A_tcpFLAGS": [
+     1.0,
+     0.751522335027891
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.3028256562102707,
+    "m alone": 0.1674345087616649,
+    "mtry/p alone": 0.6209082284980754,
+    "m/p": 0.5533620741181462,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.4787436521739131,
+    "reach alone": 0.6819710144927537
+   }
+  },
+  {
+   "table": "narrow",
+   "edit": "sL",
+   "primary": true,
+   "p": 21,
+   "mtry": 4,
+   "reach": 0.9940869565217392,
+   "m": 1.0,
+   "inputs": {
+    "A_ipToS": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.6425295070846737,
+    "m alone": 0.3904246316330599,
+    "mtry/p alone": 0.9050777203574462,
+    "m/p": 0.9422491643329671,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6978490434782609,
+    "reach alone": 0.9940869565217392
+   }
+  },
+  {
+   "table": "narrow",
+   "edit": "sA",
+   "primary": true,
+   "p": 21,
+   "mtry": 4,
+   "reach": 0.9944347826086957,
+   "m": 1.0,
+   "inputs": {
+    "A_ipToS": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.6427543249667886,
+    "m alone": 0.39056123927183983,
+    "mtry/p alone": 0.905394402554912,
+    "m/p": 0.9425788526339934,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6980932173913045,
+    "reach alone": 0.9944347826086957
+   }
+  },
+  {
+   "table": "narrow",
+   "edit": "tA",
+   "primary": true,
+   "p": 21,
+   "mtry": 4,
+   "reach": 0.9944347826086957,
+   "m": 2.0,
+   "inputs": {
+    "A_ipMinTTL": [
+     1.0,
+     1.0
+    ],
+    "A_ipMaxTTL": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.9788799971807057,
+    "m alone": 0.8592103734409233,
+    "mtry/p alone": 0.905394402554912,
+    "m/p": 0.9944274296049043,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6980932173913045,
+    "reach alone": 0.9944347826086957
+   }
+  },
+  {
+   "table": "narrow",
+   "edit": "i1",
+   "primary": false,
+   "p": 21,
+   "mtry": 4,
+   "reach": 0.0,
+   "m": 0.0,
+   "inputs": {},
+   "pred": {
+    "predictor m*mtry/p": 0.0,
+    "m alone": 0.0,
+    "mtry/p alone": 0.0,
+    "m/p": 0.0,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.0,
+    "reach alone": 0.0
+   }
+  },
+  {
+   "table": "narrow",
+   "edit": "iA",
+   "primary": false,
+   "p": 21,
+   "mtry": 4,
+   "reach": 0.0,
+   "m": 0.0,
+   "inputs": {},
+   "pred": {
+    "predictor m*mtry/p": 0.0,
+    "m alone": 0.0,
+    "mtry/p alone": 0.0,
+    "m/p": 0.0,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.0,
+    "reach alone": 0.0
+   }
+  },
+  {
+   "table": "wide",
+   "edit": "t1",
+   "primary": true,
+   "p": 106,
+   "mtry": 10,
+   "reach": 0.9940869565217392,
+   "m": 1.9994268635413932,
+   "inputs": {
+    "A_ipMinTTL": [
+     0.6675997200839748,
+     0.9999100640276578
+    ],
+    "A_ipMaxTTL": [
+     0.33286680662467927,
+     0.9991782452104172
+    ],
+    "A_ipTTLChg": [
+     0.9994168416141824,
+     0.9998769996124475
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.6353901801580948,
+    "m alone": 0.8587551979187167,
+    "mtry/p alone": 0.44410672665092304,
+    "m/p": 0.36869888610858814,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6978490434782609,
+    "reach alone": 0.9940869565217392
+   }
+  },
+  {
+   "table": "wide",
+   "edit": "t2",
+   "primary": true,
+   "p": 106,
+   "mtry": 10,
+   "reach": 0.9935072463768116,
+   "m": 1.9998832141437175,
+   "inputs": {
+    "A_ipMinTTL": [
+     0.6674057649667405,
+     1.0
+    ],
+    "A_ipMaxTTL": [
+     0.3324775353016688,
+     1.0
+    ],
+    "A_ipTTLChg": [
+     1.0,
+     0.9999999138753081
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.6351864362439024,
+    "m alone": 0.8583774819087797,
+    "mtry/p alone": 0.44384774208907857,
+    "m/p": 0.36861610566154673,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6974420869565219,
+    "reach alone": 0.9935072463768116
+   }
+  },
+  {
+   "table": "wide",
+   "edit": "tL",
+   "primary": true,
+   "p": 106,
+   "mtry": 10,
+   "reach": 0.9940869565217392,
+   "m": 1.9994268635413932,
+   "inputs": {
+    "A_ipMinTTL": [
+     0.6675997200839748,
+     0.9999100640276578
+    ],
+    "A_ipMaxTTL": [
+     0.33286680662467927,
+     0.9991782452104172
+    ],
+    "A_ipTTLChg": [
+     0.9994168416141824,
+     0.9998769996124475
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.6353901801580948,
+    "m alone": 0.8587551979187167,
+    "mtry/p alone": 0.44410672665092304,
+    "m/p": 0.36869888610858814,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6978490434782609,
+    "reach alone": 0.9940869565217392
+   }
+  },
+  {
+   "table": "wide",
+   "edit": "w1",
+   "primary": true,
+   "p": 106,
+   "mtry": 10,
+   "reach": 0.9940869565217392,
+   "m": 2.882610420381653,
+   "inputs": {
+    "A_tcpFStat": [
+     0.0003498950314905528,
+     0.48594580154937517
+    ],
+    "A_tcpInitWINSz": [
+     1.0,
+     1.0
+    ],
+    "A_tcpAvgWINSz": [
+     0.8818521110333567,
+     1.0
+    ],
+    "A_tcpMinWINSz": [
+     0.000583158385817588,
+     0.48679828734538527
+    ],
+    "A_tcpMaxWINSz": [
+     1.0,
+     1.0
+    ],
+    "A_tcpWinSzUpCnt": [
+     0.0003498950314905528,
+     0.43498591848663587
+    ],
+    "A_tcpWinSzChgDirCnt": [
+     0.0003498950314905528,
+     0.43498591848663587
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.8746177665203017,
+    "m alone": 0.9783345376166108,
+    "mtry/p alone": 0.44410672665092304,
+    "m/p": 0.6147158014731257,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6978490434782609,
+    "reach alone": 0.9940869565217392
+   }
+  },
+  {
+   "table": "wide",
+   "edit": "wL",
+   "primary": true,
+   "p": 106,
+   "mtry": 10,
+   "reach": 0.9940869565217392,
+   "m": 4.998818285849481,
+   "inputs": {
+    "A_tcpFStat": [
+     0.9994168416141824,
+     1.0
+    ],
+    "A_tcpInitWINSz": [
+     0.000583158385817588,
+     0.48679828734538527
+    ],
+    "A_tcpAvgWINSz": [
+     1.0,
+     1.0
+    ],
+    "A_tcpMinWINSz": [
+     0.000583158385817588,
+     0.48679828734538527
+    ],
+    "A_tcpMaxWINSz": [
+     1.0,
+     1.0
+    ],
+    "A_tcpWinSzUpCnt": [
+     0.9994168416141824,
+     1.0
+    ],
+    "A_tcpWinSzChgDirCnt": [
+     0.9994168416141824,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.9923875756722722,
+    "m alone": 0.9940831174481422,
+    "mtry/p alone": 0.44410672665092304,
+    "m/p": 0.939217509983028,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6978490434782609,
+    "reach alone": 0.9940869565217392
+   }
+  },
+  {
+   "table": "wide",
+   "edit": "c2",
+   "primary": true,
+   "p": 106,
+   "mtry": 10,
+   "reach": 0.9935072463768116,
+   "m": 1.0,
+   "inputs": {
+    "A_tcpFLAGS": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.22360895655202895,
+    "m alone": 0.3901969522350933,
+    "mtry/p alone": 0.44384774208907857,
+    "m/p": 0.10875129731218566,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6974420869565219,
+    "reach alone": 0.9935072463768116
+   }
+  },
+  {
+   "table": "wide",
+   "edit": "p2",
+   "primary": true,
+   "p": 106,
+   "mtry": 10,
+   "reach": 0.6819710144927537,
+   "m": 0.751522335027891,
+   "inputs": {
+    "A_tcpFLAGS": [
+     1.0,
+     0.751522335027891
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.09146701604946447,
+    "m alone": 0.1674345087616649,
+    "mtry/p alone": 0.30466943855385226,
+    "m/p": 0.043221864112819565,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.4787436521739131,
+    "reach alone": 0.6819710144927537
+   }
+  },
+  {
+   "table": "wide",
+   "edit": "sL",
+   "primary": true,
+   "p": 106,
+   "mtry": 10,
+   "reach": 0.9940869565217392,
+   "m": 1.0,
+   "inputs": {
+    "A_ipToS": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.22373943207808333,
+    "m alone": 0.3904246316330599,
+    "mtry/p alone": 0.44410672665092304,
+    "m/p": 0.10881475354821797,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6978490434782609,
+    "reach alone": 0.9940869565217392
+   }
+  },
+  {
+   "table": "wide",
+   "edit": "sA",
+   "primary": true,
+   "p": 106,
+   "mtry": 10,
+   "reach": 0.9944347826086957,
+   "m": 1.0,
+   "inputs": {
+    "A_ipToS": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.22381771739371598,
+    "m alone": 0.39056123927183983,
+    "mtry/p alone": 0.44426211738802973,
+    "m/p": 0.10885282728983736,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6980932173913045,
+    "reach alone": 0.9944347826086957
+   }
+  },
+  {
+   "table": "wide",
+   "edit": "tA",
+   "primary": true,
+   "p": 106,
+   "mtry": 10,
+   "reach": 0.9944347826086957,
+   "m": 2.0,
+   "inputs": {
+    "A_ipMinTTL": [
+     1.0,
+     1.0
+    ],
+    "A_ipMaxTTL": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.635822161875476,
+    "m alone": 0.8592103734409233,
+    "mtry/p alone": 0.44426211738802973,
+    "m/p": 0.3689941159775661,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6980932173913045,
+    "reach alone": 0.9944347826086957
+   }
+  },
+  {
+   "table": "wide",
+   "edit": "i1",
+   "primary": true,
+   "p": 106,
+   "mtry": 10,
+   "reach": 0.9651014492753623,
+   "m": 0.9767830832691002,
+   "inputs": {
+    "A_ipMindIPID": [
+     0.5075684766938972,
+     0.9941495383348172
+    ],
+    "A_ipMaxdIPID": [
+     0.49351273426237385,
+     0.9567820315646027
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.2084121918412897,
+    "m alone": 0.3654693537219562,
+    "mtry/p alone": 0.4311574985586988,
+    "m/p": 0.10105694694782237,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6775012173913044,
+    "reach alone": 0.9651014492753623
+   }
+  },
+  {
+   "table": "wide",
+   "edit": "iA",
+   "primary": true,
+   "p": 106,
+   "mtry": 10,
+   "reach": 0.9878260869565217,
+   "m": 2.7788990698593645,
+   "inputs": {
+    "A_ipMindIPID": [
+     0.9950704225352113,
+     0.8363997322412001
+    ],
+    "A_ipMaxdIPID": [
+     0.9819248826291079,
+     0.9657213576287293
+    ],
+    "A_ipFLAGS": [
+     0.998356807511737,
+     0.9999997963013098
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.8499359881003323,
+    "m alone": 0.9668463217941039,
+    "mtry/p alone": 0.4413096933830026,
+    "m/p": 0.5842897669369801,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6934539130434784,
+    "reach alone": 0.9878260869565217
+   }
+  }
+ ]
+}

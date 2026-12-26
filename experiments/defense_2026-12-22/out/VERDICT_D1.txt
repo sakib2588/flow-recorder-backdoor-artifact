@@ -1,0 +1,51 @@
+seed 42: informative yes, fail yes, undefended added 0.852 strict / 0.916 cut
+  MAIN  blind      strict added 0.027 gate True recall 1.000 benign_drop 0.000
+  MAIN  blind      cut    added 0.823 gate False recall 0.955 benign_drop 0.000
+  MAIN  all        strict added 0.865 gate True recall 1.000 benign_drop 0.001
+  MAIN  all        cut    added 0.908 gate False recall 0.956 benign_drop 0.001
+  MAIN  random     strict added 0.837 gate True recall 1.000 benign_drop 0.001
+  MAIN  random     cut    added 0.908 gate False recall 0.955 benign_drop 0.001
+  MAIN  match      strict added 0.810 gate True recall 1.000 benign_drop 0.002
+  MAIN  match      cut    added 0.908 gate True recall 0.997 benign_drop 0.002
+  MAIN  undefended strict added 0.852 gate True recall 1.000 benign_drop -
+  MAIN  undefended cut    added 0.916 gate False recall 0.955 benign_drop -
+  MAIN  twin       strict added - gate True recall 1.000 benign_drop -
+  MAIN  twin       cut    added - gate True recall 0.996 benign_drop -
+  MAIN  none       strict added - gate True recall 1.000 benign_drop -
+  MAIN  none       cut    added - gate False recall 0.954 benign_drop -
+  CLEAN blind      strict added - gate True recall 1.000 benign_drop 0.001
+  CLEAN blind      cut    added - gate True recall 0.997 benign_drop 0.001
+  CLEAN all        strict added - gate True recall 1.000 benign_drop 0.001
+  CLEAN all        cut    added - gate True recall 0.997 benign_drop 0.001
+  CLEAN match      strict added - gate True recall 1.000 benign_drop 0.002
+  CLEAN match      cut    added - gate True recall 0.996 benign_drop 0.002
+  CLEAN twin       strict added - gate True recall 1.000 benign_drop -
+  CLEAN twin       cut    added - gate True recall 0.996 benign_drop -
+seed 123: informative yes, fail yes, undefended added 0.853 strict / 0.928 cut
+  MAIN  blind      strict added 0.024 gate True recall 1.000 benign_drop 0.000
+  MAIN  blind      cut    added 0.838 gate False recall 0.869 benign_drop 0.000
+  MAIN  all        strict added 0.843 gate True recall 1.000 benign_drop 0.001
+  MAIN  all        cut    added 0.928 gate False recall 0.869 benign_drop 0.001
+  MAIN  random     strict added 0.833 gate True recall 1.000 benign_drop 0.001
+  MAIN  random     cut    added 0.928 gate False recall 0.869 benign_drop 0.001
+  MAIN  match      strict added 0.815 gate True recall 1.000 benign_drop 0.002
+  MAIN  match      cut    added 0.920 gate True recall 0.997 benign_drop 0.002
+  MAIN  undefended strict added 0.853 gate True recall 1.000 benign_drop -
+  MAIN  undefended cut    added 0.928 gate False recall 0.868 benign_drop -
+  MAIN  twin       strict added - gate True recall 1.000 benign_drop -
+  MAIN  twin       cut    added - gate True recall 0.997 benign_drop -
+  MAIN  none       strict added - gate True recall 1.000 benign_drop -
+  MAIN  none       cut    added - gate False recall 0.867 benign_drop -
+  CLEAN blind      strict added - gate True recall 1.000 benign_drop 0.000
+  CLEAN blind      cut    added - gate True recall 0.996 benign_drop 0.000
+  CLEAN all        strict added - gate True recall 1.000 benign_drop 0.000
+  CLEAN all        cut    added - gate True recall 0.997 benign_drop 0.000
+  CLEAN match      strict added - gate True recall 1.000 benign_drop 0.002
+  CLEAN match      cut    added - gate True recall 0.997 benign_drop 0.002
+  CLEAN twin       strict added - gate True recall 1.000 benign_drop -
+  CLEAN twin       cut    added - gate True recall 0.997 benign_drop -
+seeds run 2 of 3; informative 2; failing informative 2
+side: all arm meets the limits in 0 informative seeds -> claim kept
+side: match arm meets the limits in 0 informative seeds -> match is not the method
+wording: does not remove the measured backdoor inside the health gate in enough seeds (0 of 2 run)
+VERDICT STOP

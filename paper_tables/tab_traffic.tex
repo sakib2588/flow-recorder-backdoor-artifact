@@ -1,0 +1,30 @@
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{The gap when the test traffic is redrawn in blocks.}
+\label{tab:traffic}
+\begin{tabular}{@{}llllll@{}}
+\toprule
+Table & Threshold & Attacks & Gap & Blocks of 5 min & Blocks of 30 min \\
+\midrule
+UNSW, nProbe 44 & 0.5 & all pooled & 1.000--1.000 & 0.999--1.000 & 0.999--1.000 \\
+ &  & class mean & 1.000--1.000 & 0.999--1.000 & 0.999--1.000 \\
+ & strict & all pooled & 0.397--0.446 & 0.389--0.455 & 0.387--0.456 \\
+ &  & class mean & 0.379--0.438 & 0.366--0.454 & 0.366--0.456 \\
+CIC, nProbe 44 & 0.5 & all pooled & 0.980--0.990 & 0.866--0.998 & 0.864--0.999 \\
+ &  & class mean & 0.909--0.960 & 0.792--0.993 & 0.766--0.998 \\
+ & strict & all pooled & 0.164--0.260 & 0.105--0.286 & 0.076--0.287 \\
+ &  & class mean & 0.107--0.120 & 0.053--0.139 & 0.022--0.152 \\
+UNSW, go-flows & 0.5 & all pooled & 0.001--0.001 & 0.001--0.002 & 0.001--0.002 \\
+ &  & class mean & 0.003--0.003 & 0.001--0.005 & 0.001--0.005 \\
+ & strict & all pooled & 0.001--0.001 & 0.000--0.002 & 0.000--0.002 \\
+ &  & class mean & 0.000--0.001 & 0.000--0.001 & 0.000--0.001 \\
+CIC, go-flows & 0.5 & all pooled & 0.000--0.008 & 0.000--0.072 & 0.000--0.077 \\
+ &  & class mean & 0.000--0.059 & 0.000--0.096 & 0.000--0.104 \\
+ & strict & all pooled & 0.000--0.000 & 0.000--0.000 & 0.000--0.000 \\
+ &  & class mean & 0.000--0.000 & 0.000--0.000 & 0.000--0.000 \\
+\bottomrule
+\end{tabular}
+\tabnote{Gap is the accepted share of typed attacks minus that of the same attacks with packet 1 edited, for the random forest with typed poison. The gap column gives the range over three seeds. The last two columns give the lowest lower end and the highest upper end of the three 95 percent intervals, from 5,000 draws of whole blocks of 5 or 30 minutes. The class mean gives every class with at least 100 scored attacks the same weight.}
+\end{table}

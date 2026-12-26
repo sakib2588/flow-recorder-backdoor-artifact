@@ -1,0 +1,265 @@
+records per recording: {'nprobe46.1': 396, 'nprobe46.2': 396, 'nprobe73.1': 396, 'nprobe73.2': 396, 'goflows.1': 394, 'goflows.2': 394, 'argus.1': 430, 'argus.2': 430} | flows sent 382
+
+PREDICTION 1 nProbe MIN and MAX use client packets 2 to the last [nprobe46]: RIGHT  kinds {'AS SAID': 24}
+
+PREDICTION 1 nProbe MIN and MAX use client packets 2 to the last [nprobe73]: RIGHT  kinds {'AS SAID': 24}
+
+PREDICTION 2 a reply never changes MIN or MAX [nprobe46]: RIGHT  kinds {'AS SAID': 84}
+
+PREDICTION 2 a reply never changes MIN or MAX [nprobe73]: RIGHT  kinds {'AS SAID': 84}
+
+PREDICTION 3 the first packet is left out, not the SYN [nprobe46]: RIGHT  kinds {'AS SAID': 15}
+
+PREDICTION 3 the first packet is left out, not the SYN [nprobe73]: RIGHT  kinds {'AS SAID': 15}
+
+PREDICTION 4 the TTL counters include client packet 1 [nprobe73]: RIGHT  kinds {'AS SAID': 108}
+
+PREDICTION 5 the TTL counters include the reply [nprobe73]: WRONG  kinds {'OTHER': 84}
+   A|1|fall|early20: said 1.0, seen 0.0, records 1
+   A|1|fall|early250: said 1.0, seen 0.0, records 1
+   A|1|rise|early20: said 1.0, seen 0.0, records 1
+   A|1|rise|early250: said 1.0, seen 0.0, records 1
+   A|1|mix|early20: said 1.0, seen 0.0, records 1
+   A|1|mix|early250: said 1.0, seen 0.0, records 1
+   A|2|fall|early20: said 1.0, seen 0.0, records 1
+   A|2|fall|late20: said 1.0, seen 0.0, records 1
+   A|2|fall|early250: said 1.0, seen 0.0, records 1
+   A|2|fall|late250: said 1.0, seen 0.0, records 1
+   A|2|rise|early20: said 1.0, seen 0.0, records 1
+   A|2|rise|late20: said 1.0, seen 0.0, records 1
+   and 72 more kinds
+
+PREDICTION 6a TCP_WIN_MAX_IN uses all client packets [nprobe46]: RIGHT  kinds {'AS SAID': 54}
+
+PREDICTION 6a TCP_WIN_MAX_IN uses all client packets [nprobe73]: RIGHT  kinds {'AS SAID': 54}
+
+PREDICTION 6b TCP_WIN_MIN_IN uses all client packets [nprobe73]: WRONG  kinds {'AS SAID': 29, 'OTHER': 25}
+   A|2|fall|none: said 1500.0, seen 1600.0, records 1
+   A|2|fall|early20: said 1500.0, seen 1600.0, records 1
+   A|2|fall|late20: said 1500.0, seen 1600.0, records 1
+   A|2|fall|early250: said 1500.0, seen 1600.0, records 1
+   A|2|fall|late250: said 1500.0, seen 1600.0, records 1
+   A|3|fall|none: said 1400.0, seen 1600.0, records 1
+   A|3|fall|early20: said 1400.0, seen 1600.0, records 1
+   A|3|fall|late20: said 1400.0, seen 1600.0, records 1
+   A|3|fall|early250: said 1400.0, seen 1600.0, records 1
+   A|3|fall|late250: said 1400.0, seen 1600.0, records 1
+   A|3|mix|none: said 1100.0, seen 1300.0, records 1
+   A|3|mix|early20: said 1100.0, seen 1300.0, records 1
+   and 13 more kinds
+
+PREDICTION 6c with window scale 7 the largest window stays unscaled [nprobe46]: RIGHT  kinds {'AS SAID': 9}
+
+PREDICTION 6c with window scale 7 the largest window stays unscaled [nprobe73]: RIGHT  kinds {'AS SAID': 9}
+
+PREDICTION 6d with window scale 7 the smallest window stays unscaled [nprobe73]: WRONG  kinds {'OTHER': 5, 'AS SAID': 4}
+   I|2|fall|scale7: said 1500.0, seen 1600.0, records 1
+   I|3|fall|scale7: said 1400.0, seen 1600.0, records 1
+   I|3|mix|scale7: said 1100.0, seen 1300.0, records 1
+   I|6|fall|scale7: said 1100.0, seen 1600.0, records 1
+   I|6|mix|scale7: said 1100.0, seen 1300.0, records 1
+
+PREDICTION 7 one client packet recorded twice gives its TTL minus 1 [nprobe46]: RIGHT  kinds {'AS SAID': 3}
+
+PREDICTION 7 one client packet recorded twice gives its TTL minus 1 [nprobe73]: RIGHT  kinds {'AS SAID': 3}
+
+PREDICTION 8 go-flows TTL uses all client packets [goflows]: RIGHT  kinds {'AS SAID': 108}
+
+PREDICTION 9 Argus sttl is the TTL of the last client packet [argus]: RIGHT  kinds {'AS SAID': 54}
+
+PREDICTION 10 a counter range includes its upper border only [nprobe73]: RIGHT  kinds {'AS SAID': 17}
+
+DESCRIBED ONLY, first copy, first recording
+E|3|fall|serverfirst client TTL [200, 170, 140]
+    nprobe73 client is the receiver {'min': 0.0, 'max': 0.0, 'win': (9000.0, 9000.0), 'packets': (1.0, 3.0), 'bytes': 40.0, 'counters': {'5_32': 1}}
+    goflows client is the receiver {'min': 20.0, 'max': 20.0}
+    argus  {'sttl': 20.0, 'dttl': 140.0, 'swin': 9000.0}
+F|3|fall|again0.5 client TTL [200, 170, 140, 150, 150, 230, 100, 120]
+    nprobe73  {'min': 100.0, 'max': 230.0, 'win': (1600.0, 1900.0), 'packets': (8.0, 3.0), 'bytes': 360.0, 'counters': {'96_128': 2, '128_160': 3, '160_192': 1, '192_224': 1, '224_255': 1}}
+    goflows  {'min': 140.0, 'max': 200.0}
+    goflows  {'min': 100.0, 'max': 230.0}
+    argus  {'sttl': 230.0, 'dttl': 20.0, 'swin': 1350.0}
+    argus  {'sttl': 120.0, 'dttl': 20.0, 'swin': 1260.0}
+F|3|fall|again65 client TTL [200, 170, 140, 150, 150, 230, 100, 120]
+    nprobe73  {'min': 140.0, 'max': 170.0, 'win': (1600.0, 1600.0), 'packets': (5.0, 2.0), 'bytes': 220.0, 'counters': {'128_160': 3, '160_192': 1, '192_224': 1}}
+    nprobe73  {'min': 100.0, 'max': 120.0, 'win': (1900.0, 1900.0), 'packets': (3.0, 1.0), 'bytes': 140.0, 'counters': {'96_128': 2, '224_255': 1}}
+    goflows  {'min': 140.0, 'max': 200.0}
+    goflows  {'min': 100.0, 'max': 230.0}
+    argus  {'sttl': 150.0, 'dttl': 20.0, 'swin': 1350.0}
+    argus  {'sttl': 120.0, 'dttl': 20.0, 'swin': 1260.0}
+E|3|rise|serverfirst client TTL [50, 80, 110]
+    nprobe73 client is the receiver {'min': 0.0, 'max': 0.0, 'win': (9000.0, 9000.0), 'packets': (1.0, 3.0), 'bytes': 40.0, 'counters': {'5_32': 1}}
+    goflows client is the receiver {'min': 20.0, 'max': 20.0}
+    argus  {'sttl': 20.0, 'dttl': 110.0, 'swin': 9000.0}
+F|3|rise|again0.5 client TTL [50, 80, 110, 150, 150, 230, 100, 120]
+    nprobe73  {'min': 80.0, 'max': 230.0, 'win': (1100.0, 1900.0), 'packets': (8.0, 3.0), 'bytes': 360.0, 'counters': {'32_64': 1, '64_96': 1, '96_128': 3, '128_160': 2, '224_255': 1}}
+    goflows  {'min': 50.0, 'max': 150.0}
+    goflows  {'min': 100.0, 'max': 230.0}
+    argus  {'sttl': 230.0, 'dttl': 20.0, 'swin': 1350.0}
+    argus  {'sttl': 120.0, 'dttl': 20.0, 'swin': 1260.0}
+F|3|rise|again65 client TTL [50, 80, 110, 150, 150, 230, 100, 120]
+    nprobe73  {'min': 80.0, 'max': 150.0, 'win': (1100.0, 1350.0), 'packets': (5.0, 2.0), 'bytes': 220.0, 'counters': {'32_64': 1, '64_96': 1, '96_128': 1, '128_160': 2}}
+    nprobe73  {'min': 100.0, 'max': 120.0, 'win': (1900.0, 1900.0), 'packets': (3.0, 1.0), 'bytes': 140.0, 'counters': {'96_128': 2, '224_255': 1}}
+    goflows  {'min': 50.0, 'max': 150.0}
+    goflows  {'min': 100.0, 'max': 230.0}
+    argus  {'sttl': 150.0, 'dttl': 20.0, 'swin': 1350.0}
+    argus  {'sttl': 120.0, 'dttl': 20.0, 'swin': 1260.0}
+E|3|mix|serverfirst client TTL [110, 140, 50]
+    nprobe73 client is the receiver {'min': 0.0, 'max': 0.0, 'win': (9000.0, 9000.0), 'packets': (1.0, 3.0), 'bytes': 40.0, 'counters': {'5_32': 1}}
+    goflows client is the receiver {'min': 20.0, 'max': 20.0}
+    argus  {'sttl': 20.0, 'dttl': 50.0, 'swin': 9000.0}
+F|3|mix|again0.5 client TTL [110, 140, 50, 150, 150, 230, 100, 120]
+    nprobe73  {'min': 50.0, 'max': 230.0, 'win': (1300.0, 1900.0), 'packets': (8.0, 3.0), 'bytes': 360.0, 'counters': {'32_64': 1, '96_128': 3, '128_160': 3, '224_255': 1}}
+    goflows  {'min': 50.0, 'max': 150.0}
+    goflows  {'min': 100.0, 'max': 230.0}
+    argus  {'sttl': 230.0, 'dttl': 20.0, 'swin': 1350.0}
+    argus  {'sttl': 120.0, 'dttl': 20.0, 'swin': 1260.0}
+F|3|mix|again65 client TTL [110, 140, 50, 150, 150, 230, 100, 120]
+    nprobe73  {'min': 50.0, 'max': 150.0, 'win': (1300.0, 1400.0), 'packets': (5.0, 2.0), 'bytes': 220.0, 'counters': {'32_64': 1, '96_128': 1, '128_160': 3}}
+    nprobe73  {'min': 100.0, 'max': 120.0, 'win': (1900.0, 1900.0), 'packets': (3.0, 1.0), 'bytes': 140.0, 'counters': {'96_128': 2, '224_255': 1}}
+    goflows  {'min': 50.0, 'max': 150.0}
+    goflows  {'min': 100.0, 'max': 230.0}
+    argus  {'sttl': 150.0, 'dttl': 20.0, 'swin': 1350.0}
+    argus  {'sttl': 120.0, 'dttl': 20.0, 'swin': 1260.0}
+G|8|fall|long client TTL [200, 180, 160, 140, 120, 100, 80, 60]
+    nprobe73  {'min': 80.0, 'max': 180.0, 'win': (1200.0, 1200.0), 'packets': (7.0, 0.0), 'bytes': 400.0, 'counters': {'64_96': 1, '96_128': 2, '128_160': 2, '160_192': 1, '192_224': 1}}
+    nprobe73  {'min': 0.0, 'max': 0.0, 'win': (1060.0, 1060.0), 'packets': (1.0, 0.0), 'bytes': 60.0, 'counters': {'32_64': 1}}
+    goflows  {'min': 60.0, 'max': 200.0}
+    argus  {'sttl': 200.0, 'dttl': None, 'swin': 0.0}
+    argus  {'sttl': 180.0, 'dttl': None, 'swin': 1180.0}
+    argus  {'sttl': 160.0, 'dttl': None, 'swin': 1160.0}
+    argus  {'sttl': 140.0, 'dttl': None, 'swin': 1140.0}
+    argus  {'sttl': 120.0, 'dttl': None, 'swin': 1120.0}
+    argus  {'sttl': 100.0, 'dttl': None, 'swin': 1100.0}
+    argus  {'sttl': 80.0, 'dttl': None, 'swin': 1080.0}
+    argus  {'sttl': 60.0, 'dttl': None, 'swin': 1060.0}
+G|8|rise|long client TTL [60, 80, 100, 120, 140, 160, 180, 200]
+    nprobe73  {'min': 80.0, 'max': 180.0, 'win': (1060.0, 1180.0), 'packets': (7.0, 0.0), 'bytes': 400.0, 'counters': {'32_64': 1, '64_96': 1, '96_128': 2, '128_160': 2, '160_192': 1}}
+    nprobe73  {'min': 0.0, 'max': 0.0, 'win': (1200.0, 1200.0), 'packets': (1.0, 0.0), 'bytes': 60.0, 'counters': {'192_224': 1}}
+    goflows  {'min': 60.0, 'max': 200.0}
+    argus  {'sttl': 60.0, 'dttl': None, 'swin': 0.0}
+    argus  {'sttl': 80.0, 'dttl': None, 'swin': 1080.0}
+    argus  {'sttl': 100.0, 'dttl': None, 'swin': 1100.0}
+    argus  {'sttl': 120.0, 'dttl': None, 'swin': 1120.0}
+    argus  {'sttl': 140.0, 'dttl': None, 'swin': 1140.0}
+    argus  {'sttl': 160.0, 'dttl': None, 'swin': 1160.0}
+    argus  {'sttl': 180.0, 'dttl': None, 'swin': 1180.0}
+    argus  {'sttl': 200.0, 'dttl': None, 'swin': 1200.0}
+G|6|fall|pause40 client TTL [200, 170, 140, 110, 80, 50]
+    nprobe73  {'min': 50.0, 'max': 170.0, 'win': (1600.0, 1600.0), 'packets': (6.0, 0.0), 'bytes': 320.0, 'counters': {'32_64': 1, '64_96': 1, '96_128': 1, '128_160': 1, '160_192': 1, '192_224': 1}}
+    goflows  {'min': 50.0, 'max': 200.0}
+    argus  {'sttl': 140.0, 'dttl': None, 'swin': 1400.0}
+    argus  {'sttl': 50.0, 'dttl': None, 'swin': 1100.0}
+G|6|rise|pause40 client TTL [50, 80, 110, 140, 170, 200]
+    nprobe73  {'min': 80.0, 'max': 200.0, 'win': (1100.0, 1600.0), 'packets': (6.0, 0.0), 'bytes': 320.0, 'counters': {'32_64': 1, '64_96': 1, '96_128': 1, '128_160': 1, '160_192': 1, '192_224': 1}}
+    goflows  {'min': 50.0, 'max': 200.0}
+    argus  {'sttl': 110.0, 'dttl': None, 'swin': 1300.0}
+    argus  {'sttl': 200.0, 'dttl': None, 'swin': 1600.0}
+G|6|fall|pause70 client TTL [200, 170, 140, 110, 80, 50]
+    nprobe73  {'min': 140.0, 'max': 170.0, 'win': (1600.0, 1600.0), 'packets': (3.0, 0.0), 'bytes': 140.0, 'counters': {'128_160': 1, '160_192': 1, '192_224': 1}}
+    nprobe73  {'min': 50.0, 'max': 80.0, 'win': (1300.0, 1300.0), 'packets': (3.0, 0.0), 'bytes': 180.0, 'counters': {'32_64': 1, '64_96': 1, '96_128': 1}}
+    goflows  {'min': 50.0, 'max': 200.0}
+    argus  {'sttl': 140.0, 'dttl': None, 'swin': 1400.0}
+    argus  {'sttl': 50.0, 'dttl': None, 'swin': 1100.0}
+G|6|rise|pause70 client TTL [50, 80, 110, 140, 170, 200]
+    nprobe73  {'min': 80.0, 'max': 110.0, 'win': (1100.0, 1300.0), 'packets': (3.0, 0.0), 'bytes': 140.0, 'counters': {'32_64': 1, '64_96': 1, '96_128': 1}}
+    nprobe73  {'min': 170.0, 'max': 200.0, 'win': (1400.0, 1600.0), 'packets': (3.0, 0.0), 'bytes': 180.0, 'counters': {'128_160': 1, '160_192': 1, '192_224': 1}}
+    goflows  {'min': 50.0, 'max': 200.0}
+    argus  {'sttl': 110.0, 'dttl': None, 'swin': 1300.0}
+    argus  {'sttl': 200.0, 'dttl': None, 'swin': 1600.0}
+H|1|fall|stamps client TTL [200]
+    nprobe73  {'min': 0.0, 'max': 0.0, 'win': (1600.0, 1600.0), 'packets': (1.0, 0.0), 'bytes': 52.0, 'counters': {'192_224': 1}}
+    goflows  {'min': 200.0, 'max': 200.0}
+    argus  {'sttl': 200.0, 'dttl': None, 'swin': 0.0}
+J|1|fall|twice client TTL [200, 199]
+    nprobe73  {'min': 199.0, 'max': 199.0, 'win': (1600.0, 1600.0), 'packets': (2.0, 0.0), 'bytes': 80.0, 'counters': {'192_224': 2}}
+    goflows  {'min': 199.0, 'max': 200.0}
+    argus  {'sttl': 199.0, 'dttl': None, 'swin': 1600.0}
+H|1|rise|stamps client TTL [50]
+    nprobe73  {'min': 0.0, 'max': 0.0, 'win': (1100.0, 1100.0), 'packets': (1.0, 0.0), 'bytes': 52.0, 'counters': {'32_64': 1}}
+    goflows  {'min': 50.0, 'max': 50.0}
+    argus  {'sttl': 50.0, 'dttl': None, 'swin': 0.0}
+J|1|rise|twice client TTL [50, 49]
+    nprobe73  {'min': 49.0, 'max': 49.0, 'win': (1100.0, 1100.0), 'packets': (2.0, 0.0), 'bytes': 80.0, 'counters': {'32_64': 2}}
+    goflows  {'min': 49.0, 'max': 50.0}
+    argus  {'sttl': 49.0, 'dttl': None, 'swin': 1100.0}
+H|1|mix|stamps client TTL [110]
+    nprobe73  {'min': 0.0, 'max': 0.0, 'win': (1300.0, 1300.0), 'packets': (1.0, 0.0), 'bytes': 52.0, 'counters': {'96_128': 1}}
+    goflows  {'min': 110.0, 'max': 110.0}
+    argus  {'sttl': 110.0, 'dttl': None, 'swin': 0.0}
+J|1|mix|twice client TTL [110, 109]
+    nprobe73  {'min': 109.0, 'max': 109.0, 'win': (1300.0, 1300.0), 'packets': (2.0, 0.0), 'bytes': 80.0, 'counters': {'96_128': 2}}
+    goflows  {'min': 109.0, 'max': 110.0}
+    argus  {'sttl': 109.0, 'dttl': None, 'swin': 1300.0}
+H|2|fall|stamps client TTL [200, 170]
+    nprobe73  {'min': 170.0, 'max': 170.0, 'win': (1600.0, 1600.0), 'packets': (2.0, 0.0), 'bytes': 104.0, 'counters': {'160_192': 1, '192_224': 1}}
+    goflows  {'min': 170.0, 'max': 200.0}
+    argus  {'sttl': 170.0, 'dttl': None, 'swin': 1500.0}
+J|2|fall|twice client TTL [200, 199, 170, 169]
+    nprobe73  {'min': 169.0, 'max': 199.0, 'win': (1600.0, 1600.0), 'packets': (4.0, 0.0), 'bytes': 160.0, 'counters': {'160_192': 2, '192_224': 2}}
+    goflows  {'min': 169.0, 'max': 200.0}
+    argus  {'sttl': 169.0, 'dttl': None, 'swin': 1500.0}
+H|2|rise|stamps client TTL [50, 80]
+    nprobe73  {'min': 80.0, 'max': 80.0, 'win': (1100.0, 1200.0), 'packets': (2.0, 0.0), 'bytes': 104.0, 'counters': {'32_64': 1, '64_96': 1}}
+    goflows  {'min': 50.0, 'max': 80.0}
+    argus  {'sttl': 80.0, 'dttl': None, 'swin': 1200.0}
+J|2|rise|twice client TTL [50, 49, 80, 79]
+    nprobe73  {'min': 49.0, 'max': 80.0, 'win': (1100.0, 1200.0), 'packets': (4.0, 0.0), 'bytes': 160.0, 'counters': {'32_64': 2, '64_96': 2}}
+    goflows  {'min': 49.0, 'max': 80.0}
+    argus  {'sttl': 79.0, 'dttl': None, 'swin': 1200.0}
+H|2|mix|stamps client TTL [110, 140]
+    nprobe73  {'min': 140.0, 'max': 140.0, 'win': (1300.0, 1400.0), 'packets': (2.0, 0.0), 'bytes': 104.0, 'counters': {'96_128': 1, '128_160': 1}}
+    goflows  {'min': 110.0, 'max': 140.0}
+    argus  {'sttl': 140.0, 'dttl': None, 'swin': 1400.0}
+J|2|mix|twice client TTL [110, 109, 140, 139]
+    nprobe73  {'min': 109.0, 'max': 140.0, 'win': (1300.0, 1400.0), 'packets': (4.0, 0.0), 'bytes': 160.0, 'counters': {'96_128': 2, '128_160': 2}}
+    goflows  {'min': 109.0, 'max': 140.0}
+    argus  {'sttl': 139.0, 'dttl': None, 'swin': 1400.0}
+H|3|fall|stamps client TTL [200, 170, 140]
+    nprobe73  {'min': 140.0, 'max': 170.0, 'win': (1600.0, 1600.0), 'packets': (3.0, 0.0), 'bytes': 176.0, 'counters': {'128_160': 1, '160_192': 1, '192_224': 1}}
+    goflows  {'min': 140.0, 'max': 200.0}
+    argus  {'sttl': 140.0, 'dttl': None, 'swin': 1400.0}
+J|3|fall|twice client TTL [200, 199, 170, 169, 140, 139]
+    nprobe73  {'min': 139.0, 'max': 199.0, 'win': (1600.0, 1600.0), 'packets': (6.0, 0.0), 'bytes': 280.0, 'counters': {'128_160': 2, '160_192': 2, '192_224': 2}}
+    goflows  {'min': 139.0, 'max': 200.0}
+    argus  {'sttl': 139.0, 'dttl': None, 'swin': 1400.0}
+H|3|rise|stamps client TTL [50, 80, 110]
+    nprobe73  {'min': 80.0, 'max': 110.0, 'win': (1100.0, 1300.0), 'packets': (3.0, 0.0), 'bytes': 176.0, 'counters': {'32_64': 1, '64_96': 1, '96_128': 1}}
+    goflows  {'min': 50.0, 'max': 110.0}
+    argus  {'sttl': 110.0, 'dttl': None, 'swin': 1300.0}
+J|3|rise|twice client TTL [50, 49, 80, 79, 110, 109]
+    nprobe73  {'min': 49.0, 'max': 110.0, 'win': (1100.0, 1300.0), 'packets': (6.0, 0.0), 'bytes': 280.0, 'counters': {'32_64': 2, '64_96': 2, '96_128': 2}}
+    goflows  {'min': 49.0, 'max': 110.0}
+    argus  {'sttl': 109.0, 'dttl': None, 'swin': 1300.0}
+H|3|mix|stamps client TTL [110, 140, 50]
+    nprobe73  {'min': 50.0, 'max': 140.0, 'win': (1300.0, 1400.0), 'packets': (3.0, 0.0), 'bytes': 176.0, 'counters': {'32_64': 1, '96_128': 1, '128_160': 1}}
+    goflows  {'min': 50.0, 'max': 140.0}
+    argus  {'sttl': 50.0, 'dttl': None, 'swin': 1100.0}
+J|3|mix|twice client TTL [110, 109, 140, 139, 50, 49]
+    nprobe73  {'min': 49.0, 'max': 140.0, 'win': (1300.0, 1400.0), 'packets': (6.0, 0.0), 'bytes': 280.0, 'counters': {'32_64': 2, '96_128': 2, '128_160': 2}}
+    goflows  {'min': 49.0, 'max': 140.0}
+    argus  {'sttl': 49.0, 'dttl': None, 'swin': 1100.0}
+H|6|fall|stamps client TTL [200, 170, 140, 110, 80, 50]
+    nprobe73  {'min': 50.0, 'max': 170.0, 'win': (1600.0, 1600.0), 'packets': (6.0, 0.0), 'bytes': 392.0, 'counters': {'32_64': 1, '64_96': 1, '96_128': 1, '128_160': 1, '160_192': 1, '192_224': 1}}
+    goflows  {'min': 50.0, 'max': 200.0}
+    argus  {'sttl': 50.0, 'dttl': None, 'swin': 1100.0}
+J|6|fall|twice client TTL [200, 199, 170, 169, 140, 139, 110, 109, 80, 79, 50, 49]
+    nprobe73  {'min': 49.0, 'max': 199.0, 'win': (1600.0, 1600.0), 'packets': (12.0, 0.0), 'bytes': 640.0, 'counters': {'32_64': 2, '64_96': 2, '96_128': 2, '128_160': 2, '160_192': 2, '192_224': 2}}
+    goflows  {'min': 49.0, 'max': 200.0}
+    argus  {'sttl': 49.0, 'dttl': None, 'swin': 1100.0}
+H|6|rise|stamps client TTL [50, 80, 110, 140, 170, 200]
+    nprobe73  {'min': 80.0, 'max': 200.0, 'win': (1100.0, 1600.0), 'packets': (6.0, 0.0), 'bytes': 392.0, 'counters': {'32_64': 1, '64_96': 1, '96_128': 1, '128_160': 1, '160_192': 1, '192_224': 1}}
+    goflows  {'min': 50.0, 'max': 200.0}
+    argus  {'sttl': 200.0, 'dttl': None, 'swin': 1600.0}
+J|6|rise|twice client TTL [50, 49, 80, 79, 110, 109, 140, 139, 170, 169, 200, 199]
+    nprobe73  {'min': 49.0, 'max': 200.0, 'win': (1100.0, 1600.0), 'packets': (12.0, 0.0), 'bytes': 640.0, 'counters': {'32_64': 2, '64_96': 2, '96_128': 2, '128_160': 2, '160_192': 2, '192_224': 2}}
+    goflows  {'min': 49.0, 'max': 200.0}
+    argus  {'sttl': 199.0, 'dttl': None, 'swin': 1600.0}
+H|6|mix|stamps client TTL [110, 140, 50, 200, 80, 170]
+    nprobe73  {'min': 50.0, 'max': 200.0, 'win': (1300.0, 1600.0), 'packets': (6.0, 0.0), 'bytes': 392.0, 'counters': {'32_64': 1, '64_96': 1, '96_128': 1, '128_160': 1, '160_192': 1, '192_224': 1}}
+    goflows  {'min': 50.0, 'max': 200.0}
+    argus  {'sttl': 170.0, 'dttl': None, 'swin': 1500.0}
+J|6|mix|twice client TTL [110, 109, 140, 139, 50, 49, 200, 199, 80, 79, 170, 169]
+    nprobe73  {'min': 49.0, 'max': 200.0, 'win': (1300.0, 1600.0), 'packets': (12.0, 0.0), 'bytes': 640.0, 'counters': {'32_64': 2, '64_96': 2, '96_128': 2, '128_160': 2, '160_192': 2, '192_224': 2}}
+    goflows  {'min': 49.0, 'max': 200.0}
+    argus  {'sttl': 169.0, 'dttl': None, 'swin': 1500.0}

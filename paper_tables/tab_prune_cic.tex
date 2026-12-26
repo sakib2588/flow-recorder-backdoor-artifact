@@ -1,0 +1,24 @@
+\begin{table}[tbp]
+\centering
+\scriptsize
+\caption{Pruning against the published TTL trigger, CIC-IDS-2017.}
+\label{tab:prunecic}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+ & Residual & Accepted share & Extra false alarms & Gate \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Strict threshold, 1 percent false-alarm budget}} \\
+No defense & $+0.928$ to $+0.936$ & $0.928$ to $0.936$ & $0.000$ & 3/3 \\
+Zero-use point & $0.000$ & $0.000$ & $+0.020$ to $+0.056$ & 1/3 \\
+Chosen point & $0.000$ & $0.000$ & $+0.001$ to $+0.002$ & 3/3 \\
+Random order, same share & $+0.067$ to $+0.154$ & $0.067$ to $0.154$ & $-0.006$ to $-0.002$ & 3/3 \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Threshold of 0.5}} \\
+No defense & $+0.973$ to $+0.990$ & $0.992$ to $0.993$ & $0.000$ & 3/3 \\
+Zero-use point & $+0.106$ to $+0.152$ & $0.114$ to $0.171$ & $+0.001$ & 3/3 \\
+Chosen point & $+0.024$ to $+0.060$ & $0.044$ to $0.068$ & $+0.002$ & 3/3 \\
+Random order, same share & $-0.020$ to $-0.001$ & $0.000$ & $+0.857$ to $+0.881$ & 0/3 \\
+\bottomrule
+\end{tabular}
+\tabnote{Random forest on go-flows records, trigger of Bachl et al. on packet 1, range over seeds 5521, 3989 and 8191. Residual is the added acceptance that remains. Accepted share subtracts nothing. Extra false alarms are measured against the clean model. The chosen point removes 0.95 of the benign leaves on every seed, and the random order removes the same share. Gate counts the seeds that pass the health gate. No other defense was run against this backdoor.}
+\end{table}

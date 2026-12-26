@@ -1,0 +1,6 @@
+wide/edits_nprobe.npz day 1 | benign flagged 0 of 730780 | unedited attack carriers 0 of 8583 | edited with CWR 8575 of 8583
+wide/edits_nprobe.npz day 2 | benign flagged 0 of 672670 | unedited attack carriers 0 of 44943 | edited with CWR 44919 of 44943
+wide/edits_nprobe.npz edited carriers whose record moved 53494 of them flagged 53494 | benign with client CWR 0 with both 0 of 1403450
+cic_wide_nprobe.npz day 1 | benign flagged 25 of 266185 | unedited attack carriers 0 of 174446 | edited with CWR 172985 of 174446
+cic_wide_nprobe.npz day 2 | benign flagged 27 of 241825 | unedited attack carriers 0 of 219736 | edited with CWR 61646 of 219736
+cic_wide_nprobe.npz edited carriers whose record moved 234631 of them flagged 234631 | benign with client CWR 666 with both 614 of 508010

@@ -1,0 +1,26 @@
+{
+ "flows": 1254,
+ "edited": {
+  "ttl@1": 1254,
+  "ttl@2": 1254,
+  "ttl@3": 1254,
+  "ttl@last": 1254,
+  "ttl@all": 1254,
+  "window@1": 1254,
+  "window@2": 1254,
+  "window@last": 1254,
+  "window@all": 1254,
+  "dscp@1": 1254,
+  "dscp@2": 1254,
+  "dscp@all": 1254,
+  "cwr flag@1": 1206,
+  "cwr flag@2": 1254,
+  "cwr flag@last": 1254,
+  "push flag@2": 1153,
+  "push flag@last": 1176,
+  "ip id@1": 1254,
+  "ip id@all": 1254,
+  "delay 1 ms@2": 1254,
+  "delay 1 ms@last": 1254
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "rows": 4528,
+ "no edit, recorded again": {},
+ "cwr flag@1": {
+  "TCP_FLAGS": 3368,
+  "CLIENT_TCP_FLAGS": 3368
+ },
+ "cwr flag@2": {
+  "TCP_FLAGS": 3368,
+  "CLIENT_TCP_FLAGS": 3368,
+  "CLIENT_NW_LATENCY_MS": 3366,
+  "SERVER_NW_LATENCY_MS": 3366,
+  "APPL_LATENCY_MS": 873
+ },
+ "cwr flag@last": {
+  "TCP_FLAGS": 3368,
+  "CLIENT_TCP_FLAGS": 3367,
+  "SERVER_TCP_FLAGS": 1
+ },
+ "delay 1 ms@2": {
+  "SRC_TO_DST_IAT_MIN": 259,
+  "SRC_TO_DST_IAT_MAX": 1465,
+  "SRC_TO_DST_IAT_STDDEV": 732,
+  "CLIENT_NW_LATENCY_MS": 3366
+ },
+ "delay 1 ms@last": {
+  "FLOW_DURATION_MILLISECONDS": 1229,
+  "FLOW_DURATION_MICROSECONDS": 1599,
+  "DURATION_IN": 3367,
+  "DURATION_OUT": 1,
+  "SRC_TO_DST_AVG_THROUGHPUT": 1058,
+  "DST_TO_SRC_AVG_THROUGHPUT": 1014,
+  "SRC_TO_DST_IAT_MIN": 2273,
+  "SRC_TO_DST_IAT_MAX": 5,
+  "SRC_TO_DST_IAT_AVG": 641,
+  "SRC_TO_DST_IAT_STDDEV": 656,
+  "FLOW_END_MILLISECONDS": 1239
+ },
+ "dscp@1": {},
+ "dscp@2": {},
+ "dscp@all": {},
+ "ip id@1": {},
+ "ip id@all": {},
+ "push flag@2": {
+  "TCP_FLAGS": 2666,
+  "CLIENT_TCP_FLAGS": 2666,
+  "CLIENT_NW_LATENCY_MS": 3366,
+  "SERVER_NW_LATENCY_MS": 3366,
+  "APPL_LATENCY_MS": 873
+ },
+ "push flag@last": {
+  "TCP_FLAGS": 2668,
+  "CLIENT_TCP_FLAGS": 2667,
+  "SERVER_TCP_FLAGS": 1
+ },
+ "ttl@1": {},
+ "ttl@2": {
+  "MIN_TTL": 2625,
+  "MAX_TTL": 743
+ },
+ "ttl@3": {
+  "MIN_TTL": 2625,
+  "MAX_TTL": 743
+ },
+ "ttl@all": {
+  "MIN_TTL": 3373,
+  "MAX_TTL": 3373
+ },
+ "ttl@last": {
+  "MIN_TTL": 2625,
+  "MAX_TTL": 742
+ },
+ "window@1": {
+  "TCP_WIN_MAX_IN": 3368,
+  "TCP_WIN_MIN_IN": 3368
+ },
+ "window@2": {
+  "TCP_WIN_MAX_IN": 3368
+ },
+ "window@all": {
+  "TCP_WIN_MAX_IN": 3373,
+  "TCP_WIN_MAX_OUT": 2,
+  "TCP_WIN_MIN_IN": 3373,
+  "TCP_WIN_MIN_OUT": 2
+ },
+ "window@last": {
+  "TCP_WIN_MAX_IN": 3367,
+  "TCP_WIN_MAX_OUT": 1
+ }
+}

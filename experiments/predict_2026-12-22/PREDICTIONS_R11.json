@@ -1,0 +1,497 @@
+{
+ "written": "2026-12-22 04:55:29 PM",
+ "constants": {
+  "predictor m*mtry/p": 28.649883224401925,
+  "m alone": 0.4988097073944961,
+  "mtry/p alone": 66.51064270998637,
+  "m/p": 1302.584002926067,
+  "constant": 0.7010000000000001,
+  "constant*reach": 0.7020000000000001,
+  "reach alone": 1.0
+ },
+ "md5": {
+  "predict.py": "e476a5b270d5a92310cec5b0786cecb4",
+  "fit_known.py": "98e9e7a8a715cbf46fd14ba6864b7a4e",
+  "freeze_predictions.py": "79d7ffbb488d34cbe8ccc684c11aa2d3",
+  "results/recorded/argus/npz/edits_argus20.npz": "e02ac5be6ee321f5642188c1926c2822",
+  "results/recorded/argus/npz/edits_argus40.npz": "1134abfe0660c2a768b498499571c91a"
+ },
+ "cells": [
+  {
+   "table": "20",
+   "edit": "tL",
+   "primary": true,
+   "p": 20,
+   "mtry": 4,
+   "reach": 0.989049394221808,
+   "m": 1.0,
+   "inputs": {
+    "sTTL": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.6746233342720601,
+    "m alone": 0.3884461443464337,
+    "mtry/p alone": 0.9198965930737474,
+    "m/p": 0.9509467277179406,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6943126747437093,
+    "reach alone": 0.989049394221808
+   }
+  },
+  {
+   "table": "20",
+   "edit": "wL",
+   "primary": true,
+   "p": 20,
+   "mtry": 4,
+   "reach": 0.9920782851817335,
+   "m": 1.0,
+   "inputs": {
+    "sWIN": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.6766893185701842,
+    "m alone": 0.38963573206763596,
+    "mtry/p alone": 0.9227137086709107,
+    "m/p": 0.9538589320666646,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.696438956197577,
+    "reach alone": 0.9920782851817335
+   }
+  },
+  {
+   "table": "20",
+   "edit": "sL",
+   "primary": true,
+   "p": 20,
+   "mtry": 4,
+   "reach": 0.989049394221808,
+   "m": 1.0,
+   "inputs": {
+    "sTOS": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.6746233342720601,
+    "m alone": 0.3884461443464337,
+    "mtry/p alone": 0.9198965930737474,
+    "m/p": 0.9509467277179406,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6943126747437093,
+    "reach alone": 0.989049394221808
+   }
+  },
+  {
+   "table": "20",
+   "edit": "sA",
+   "primary": true,
+   "p": 20,
+   "mtry": 4,
+   "reach": 1.0,
+   "m": 1.0,
+   "inputs": {
+    "sTOS": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.6820926621191241,
+    "m alone": 0.3927469614923188,
+    "mtry/p alone": 0.930081549463492,
+    "m/p": 0.9614754665171734,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.7020000000000001,
+    "reach alone": 1.0
+   }
+  },
+  {
+   "table": "20",
+   "edit": "tA",
+   "primary": true,
+   "p": 20,
+   "mtry": 4,
+   "reach": 1.0,
+   "m": 1.0,
+   "inputs": {
+    "sTTL": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.6820926621191241,
+    "m alone": 0.3927469614923188,
+    "mtry/p alone": 0.930081549463492,
+    "m/p": 0.9614754665171734,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.7020000000000001,
+    "reach alone": 1.0
+   }
+  },
+  {
+   "table": "20",
+   "edit": "t1",
+   "primary": false,
+   "p": 20,
+   "mtry": 4,
+   "reach": 0.011067101584342964,
+   "m": 0.9729063166040478,
+   "inputs": {
+    "sTTL": [
+     1.0,
+     0.9729063166040478
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.007326528658595739,
+    "m alone": 0.004164970592173723,
+    "mtry/p alone": 0.01029330698963557,
+    "m/p": 0.010559680759412332,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.0077691053122087616,
+    "reach alone": 0.011067101584342964
+   }
+  },
+  {
+   "table": "20",
+   "edit": "t2",
+   "primary": false,
+   "p": 20,
+   "mtry": 4,
+   "reach": 0.0006989748369058714,
+   "m": 0.359852845030501,
+   "inputs": {
+    "sTTL": [
+     1.0,
+     0.359852845030501
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 9.63980264674565e-05,
+    "m alone": 4.372155968178842e-05,
+    "mtry/p alone": 0.0006501035993454044,
+    "m/p": 0.00024049217209794261,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.0004906803355079217,
+    "reach alone": 0.0006989748369058714
+   }
+  },
+  {
+   "table": "20",
+   "edit": "w1",
+   "primary": false,
+   "p": 20,
+   "mtry": 4,
+   "reach": 0.00046598322460391424,
+   "m": 0.4876252131383092,
+   "inputs": {
+    "sWIN": [
+     1.0,
+     0.4876252131383092
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.00011114685302940985,
+    "m alone": 5.211671289773489e-05,
+    "mtry/p alone": 0.00043340239956360296,
+    "m/p": 0.0002511560314191312,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.00032712022367194785,
+    "reach alone": 0.00046598322460391424
+   }
+  },
+  {
+   "table": "20",
+   "edit": "c2",
+   "primary": false,
+   "p": 20,
+   "mtry": 4,
+   "reach": 0.0,
+   "m": 0.0,
+   "inputs": {},
+   "pred": {
+    "predictor m*mtry/p": 0.0,
+    "m alone": 0.0,
+    "mtry/p alone": 0.0,
+    "m/p": 0.0,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.0,
+    "reach alone": 0.0
+   }
+  },
+  {
+   "table": "20",
+   "edit": "p2",
+   "primary": false,
+   "p": 20,
+   "mtry": 4,
+   "reach": 0.0,
+   "m": 0.0,
+   "inputs": {},
+   "pred": {
+    "predictor m*mtry/p": 0.0,
+    "m alone": 0.0,
+    "mtry/p alone": 0.0,
+    "m/p": 0.0,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.0,
+    "reach alone": 0.0
+   }
+  },
+  {
+   "table": "40",
+   "edit": "tL",
+   "primary": true,
+   "p": 40,
+   "mtry": 6,
+   "reach": 0.989049394221808,
+   "m": 1.740105677490532,
+   "inputs": {
+    "sTTL": [
+     1.0,
+     1.0
+    ],
+    "sHOPS": [
+     1.0,
+     0.7401056774905318
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.8485998221332004,
+    "m alone": 0.7706414632457064,
+    "mtry/p alone": 0.767586553595446,
+    "m/p": 0.9049810333045514,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6943126747437093,
+    "reach alone": 0.989049394221808
+   }
+  },
+  {
+   "table": "40",
+   "edit": "wL",
+   "primary": true,
+   "p": 40,
+   "mtry": 6,
+   "reach": 0.9920782851817335,
+   "m": 1.0,
+   "inputs": {
+    "sWIN": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.4713753755191475,
+    "m alone": 0.38963573206763596,
+    "mtry/p alone": 0.7699372309091659,
+    "m/p": 0.5525566165368349,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.696438956197577,
+    "reach alone": 0.9920782851817335
+   }
+  },
+  {
+   "table": "40",
+   "edit": "sL",
+   "primary": true,
+   "p": 40,
+   "mtry": 6,
+   "reach": 0.989049394221808,
+   "m": 1.0,
+   "inputs": {
+    "sTOS": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.4699362304083563,
+    "m alone": 0.3884461443464337,
+    "mtry/p alone": 0.767586553595446,
+    "m/p": 0.5508696188818375,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.6943126747437093,
+    "reach alone": 0.989049394221808
+   }
+  },
+  {
+   "table": "40",
+   "edit": "sA",
+   "primary": true,
+   "p": 40,
+   "mtry": 6,
+   "reach": 1.0,
+   "m": 1.0,
+   "inputs": {
+    "sTOS": [
+     1.0,
+     1.0
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.47513929350121675,
+    "m alone": 0.3927469614923188,
+    "mtry/p alone": 0.7760851561912024,
+    "m/p": 0.5569687642499049,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.7020000000000001,
+    "reach alone": 1.0
+   }
+  },
+  {
+   "table": "40",
+   "edit": "tA",
+   "primary": true,
+   "p": 40,
+   "mtry": 6,
+   "reach": 1.0,
+   "m": 1.740884951928465,
+   "inputs": {
+    "sTTL": [
+     1.0,
+     1.0
+    ],
+    "sHOPS": [
+     1.0,
+     0.740884951928465
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.8582434883840981,
+    "m alone": 0.7794724859123594,
+    "mtry/p alone": 0.7760851561912024,
+    "m/p": 0.915188352438177,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.7020000000000001,
+    "reach alone": 1.0
+   }
+  },
+  {
+   "table": "40",
+   "edit": "t1",
+   "primary": false,
+   "p": 40,
+   "mtry": 6,
+   "reach": 0.011067101584342964,
+   "m": 1.9391168900193478,
+   "inputs": {
+    "sTTL": [
+     1.0,
+     0.9729063166040478
+    ],
+    "sHOPS": [
+     1.0,
+     0.9662105734152999
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 0.010086820179437574,
+    "m alone": 0.009370944018617981,
+    "mtry/p alone": 0.008589013261668714,
+    "m/p": 0.010548820438600719,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.0077691053122087616,
+    "reach alone": 0.011067101584342964
+   }
+  },
+  {
+   "table": "40",
+   "edit": "t2",
+   "primary": false,
+   "p": 40,
+   "mtry": 6,
+   "reach": 0.0006989748369058714,
+   "m": 0.4366867207646124,
+   "inputs": {
+    "sTTL": [
+     1.0,
+     0.359852845030501
+    ],
+    "sHOPS": [
+     1.0,
+     0.07683387573411139
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 8.085132727611446e-05,
+    "m alone": 6.342273050465743e-05,
+    "mtry/p alone": 0.0005424639954738135,
+    "m/p": 0.0001005105544317124,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.0004906803355079217,
+    "reach alone": 0.0006989748369058714
+   }
+  },
+  {
+   "table": "40",
+   "edit": "w1",
+   "primary": false,
+   "p": 40,
+   "mtry": 6,
+   "reach": 0.00046598322460391424,
+   "m": 0.4876252131383092,
+   "inputs": {
+    "sWIN": [
+     1.0,
+     0.4876252131383092
+    ]
+   },
+   "pred": {
+    "predictor m*mtry/p": 6.622001667917143e-05,
+    "m alone": 5.211671289773489e-05,
+    "mtry/p alone": 0.00036164266364920896,
+    "m/p": 8.20108095695775e-05,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.00032712022367194785,
+    "reach alone": 0.00046598322460391424
+   }
+  },
+  {
+   "table": "40",
+   "edit": "c2",
+   "primary": false,
+   "p": 40,
+   "mtry": 6,
+   "reach": 0.0,
+   "m": 0.0,
+   "inputs": {},
+   "pred": {
+    "predictor m*mtry/p": 0.0,
+    "m alone": 0.0,
+    "mtry/p alone": 0.0,
+    "m/p": 0.0,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.0,
+    "reach alone": 0.0
+   }
+  },
+  {
+   "table": "40",
+   "edit": "p2",
+   "primary": false,
+   "p": 40,
+   "mtry": 6,
+   "reach": 0.0,
+   "m": 0.0,
+   "inputs": {},
+   "pred": {
+    "predictor m*mtry/p": 0.0,
+    "m alone": 0.0,
+    "mtry/p alone": 0.0,
+    "m/p": 0.0,
+    "constant": 0.7010000000000001,
+    "constant*reach": 0.0,
+    "reach alone": 0.0
+   }
+  }
+ ]
+}

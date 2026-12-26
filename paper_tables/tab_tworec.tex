@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Single edits through two further recorders, strict threshold, three seeds.}
+\label{tab:tworec}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+ & \multicolumn{2}{l}{Argus} & \multicolumn{2}{l}{tranalyzer2} \\
+Edit & 20 inputs & 40 inputs & 21 inputs & 106 inputs \\
+\midrule
+TTL on packet 1 & $+0.000$ & $+0.000$ to $+0.001$ & $+0.640$ to $+0.667$ & $+0.531$ to $+0.623$ \\
+TTL on packet 2 & $+0.000$ & $+0.000$ & $+0.628$ to $+0.692$ & $+0.572$ to $+0.608$ \\
+Window on packet 1 & $+0.000$ & $+0.000$ & $+0.653$ to $+0.706$ & $+0.776$ to $+0.826$ \\
+CWR on packet 2 & $+0.000$ & $+0.000$ & $+0.641$ to $+0.698$ & $+0.048$ to $+0.083$ \\
+TTL on the last packet & $+0.518$ to $+0.600$ & $+0.633$ to $+0.680$ & $+0.676$ to $+0.708$ & $+0.574$ to $+0.599$ \\
+Window on the last packet & $+0.710$ to $+0.758$ & $+0.410$ to $+0.481$ & $+0.641$ to $+0.691$ & $+0.977$ to $+0.980$ \\
+TTL on every packet & $+0.523$ to $+0.593$ & $+0.643$ to $+0.658$ & $+0.920$ to $+0.944$ & $+0.404$ to $+0.409$ \\
+\bottomrule
+\end{tabular}
+\end{table}

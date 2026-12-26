@@ -1,0 +1,17 @@
+b770f3b3fc0144ec671b11375ac8b4b9  RULES_GENIS.md
+be5dc7b3b3ac91f8625f46d685961c65  code/judge_genis.py
+7313340b533c39edd91da7065f00fc26  code/ng2pcap.py
+554f73513e04d43a7bcfa9081595ee94  code/sheet_genis.py
+be32bfa79d3e9e2e81154acebbf8c702  code/test_judge.py
+4ccb4279cc7bb5cec7f3f0b50737b12d  job/run.sh
+7ef448552b916404676c8ed8d5763d80  job/rec/battery.py
+92421cc73f0f0e7675bbafd7b1af478e  job/rec/goflows_tables.py
+38123a851781623853b0842ffffc401d  job/rec/nprobe_wide.py
+e8e746c7b2fc359cace82d9ac1520416  job/rec/pcapedit.py
+c6ad32abeeb226f6fd7874c5652b588b  job/rec/recorder.py
+d0bc0da5f6620cec7d407a46213fe543  unsw/argus.json
+dae344e294dddd624dab2ae5dc6e2cff  unsw/edits.json
+1af6096aa0e1bdd157799e3a82b72ae8  unsw/goflows.json
+0565e5a4a0dc3c8af7e617934a254b43  unsw/nfstream.json
+11d0c840e6467d8d61144931d3b3aba8  unsw/nprobe.json
+7567c115aaef5217eebe7203a00718be  unsw/nprobe_wide.json

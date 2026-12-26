@@ -1,0 +1,10 @@
+TEST 1 unsw_one_copy
+   GUARD FAILED [('none', 'typed', 16335, 16330)]
+Traceback (most recent call last):
+  File "experiments/confirm_pair_2026-12-24/judge_pair.py", line 20, in <module>
+    print("TEST 1", t); R = load(f"confirm_{t}.jsonl"); assert len(R) == 24, len(R); g = guard(R, want); show(R, "typed", ("typed", "p1", "p2", "plain"))
+                                                                                                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments/confirm_pair_2026-12-24/judge_pair.py", line 14, in show
+    if (s, k) in R: r = R[s, k]; print(f"   {s} {rule:4} poison {k:5}", {v: n(r, rule, v) for v in V}, "of", r["rules"][rule].get("scored", r["of_all"]), "| noise", {v: n(R[s, "none"], rule, v) for v in V}, "| twin most", max(n(R[s, "twin"], rule, v) for v in V), "gate", ok(R, s, k, rule))
+                                                                                                                                            ~^^^^^^^^^^
+KeyError: 'of_all'

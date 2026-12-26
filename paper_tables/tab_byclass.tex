@@ -1,0 +1,33 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Accepted shares by attack class at the strict threshold.}
+\label{tab:byclass}
+\begin{tabular}{@{}lrll@{}}
+\toprule
+Attack class & Scored attacks & Typed & Packet 1 edited \\
+\midrule
+\multicolumn{4}{l}{\emph{UNSW-NB15}} \\
+Exploits & 21,034 & 0.311--0.353 & 0.000 \\
+Fuzzers & 11,710 & 0.472--0.561 & 0.000 \\
+Reconnaissance & 5,805 & 0.714--0.772 & 0.000 \\
+DoS & 2,741 & 0.246--0.299 & 0.000 \\
+Generic & 2,562 & 0.208--0.273 & 0.000 \\
+Shellcode & 639 & 0.571--0.596 & 0.000 \\
+Analysis & 371 & 0.167--0.391 & 0.000 \\
+Backdoor & 285 & 0.186--0.228 & 0.000 \\
+Worms & 117 & 0.470--0.590 & 0.000 \\
+\midrule
+\multicolumn{4}{l}{\emph{CIC-IDS-2017}} \\
+DoS Hulk & 50,138 & 0.168--0.289 & 0.000 \\
+DDoS & 3,853--3,856 & 0.166--0.202 & 0.000--0.001 \\
+DoS Slowhttptest & 2,310 & 0.229--0.254 & 0.000 \\
+SSH-Patator & 1,899 & 0.001--0.004 & 0.000 \\
+DoS slowloris & 1,395--1,396 & 0.273--0.355 & 0.000--0.001 \\
+PortScan & 1,161 & 0.000--0.061 & 0.040--0.110 \\
+FTP-Patator & 941 & 0.000--0.001 & 0.000 \\
+Four small classes & 120 & 0.000 & 0.000 \\
+\bottomrule
+\end{tabular}
+\tabnote{Random forest on 44-field nProbe records with 1 percent typed poison. Ranges run over three seeds. An attack is scored if the clean model catches it unedited.}
+\end{table}

@@ -1,0 +1,200 @@
+{
+ "tool": "zeek",
+ "fields": [
+  "ts",
+  "id.orig_h",
+  "id.orig_p",
+  "id.resp_h",
+  "id.resp_p",
+  "proto",
+  "service",
+  "duration",
+  "orig_bytes",
+  "resp_bytes",
+  "conn_state",
+  "local_orig",
+  "local_resp",
+  "missed_bytes",
+  "history",
+  "orig_pkts",
+  "orig_ip_bytes",
+  "resp_pkts",
+  "resp_ip_bytes",
+  "tunnel_parents",
+  "ip_proto"
+ ],
+ "rows": 4509,
+ "again": 0,
+ "edits": {
+  "ttl@1": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "ttl@2": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "ttl@3": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "ttl@last": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "ttl@all": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "window@1": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "window@2": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "window@last": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "window@all": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "dscp@1": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "dscp@2": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "dscp@all": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "cwr flag@1": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "cwr flag@2": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "cwr flag@last": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "push flag@2": {
+   "changed": 0,
+   "edited": 3366,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "push flag@last": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "ip id@1": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "ip id@all": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "delay 1 ms@2": {
+   "changed": 0,
+   "edited": 3368,
+   "share": 0.0,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {}
+  },
+  "delay 1 ms@last": {
+   "changed": 8,
+   "edited": 3368,
+   "share": 0.0024,
+   "word": "DOES NOT REACH",
+   "rows": 4509,
+   "fields": {
+    "duration": 8
+   }
+  }
+ }
+}

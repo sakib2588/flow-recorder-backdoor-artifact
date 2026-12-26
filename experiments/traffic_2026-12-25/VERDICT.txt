@@ -1,0 +1,40 @@
+unsw_one_copy 3407 half | pooled 0.9996 [0.9993, 0.9998] [0.9993, 0.9998] | class mean 0.9996 [0.9994, 0.9999] [0.9993, 0.9999] | blocks 141 25
+unsw_one_copy 3407 strict | pooled 0.4417 [0.4323, 0.4507] [0.4296, 0.4536] | class mean 0.4363 [0.4223, 0.45] [0.4157, 0.4561] | blocks 141 25
+unsw_one_copy 5309 half | pooled 0.9996 [0.9993, 0.9998] [0.9993, 0.9997] | class mean 0.9996 [0.9993, 0.9998] [0.9993, 0.9998] | blocks 141 25
+unsw_one_copy 5309 strict | pooled 0.3971 [0.3885, 0.4051] [0.3865, 0.4073] | class mean 0.3792 [0.3657, 0.3928] [0.3661, 0.3917] | blocks 141 25
+unsw_one_copy 9001 half | pooled 0.9996 [0.9993, 0.9998] [0.9993, 0.9998] | class mean 0.9996 [0.9994, 0.9999] [0.9993, 0.9999] | blocks 141 25
+unsw_one_copy 9001 strict | pooled 0.4464 [0.4376, 0.4552] [0.4362, 0.4561] | class mean 0.4381 [0.4228, 0.4541] [0.4212, 0.4563] | blocks 141 25
+WORD unsw_one_copy half pooled STANDS
+WORD unsw_one_copy half mean STANDS
+WORD unsw_one_copy strict pooled STANDS
+WORD unsw_one_copy strict mean STANDS
+cic_nprobe 3407 half | pooled 0.9803 [0.8659, 0.9958] [0.8641, 0.9967] | class mean 0.9086 [0.7918, 0.9482] [0.7659, 0.9288] | blocks 43 21
+cic_nprobe 3407 strict | pooled 0.1635 [0.1062, 0.1764] [0.0879, 0.1835] | class mean 0.1074 [0.0533, 0.1239] [0.0221, 0.1283] | blocks 43 21
+cic_nprobe 5309 half | pooled 0.9901 [0.9303, 0.9984] [0.9323, 0.9992] | class mean 0.9598 [0.8571, 0.9932] [0.8292, 0.9982] | blocks 43 21
+cic_nprobe 5309 strict | pooled 0.2597 [0.1053, 0.2863] [0.0759, 0.2871] | class mean 0.1184 [0.055, 0.1391] [0.0265, 0.1521] | blocks 43 21
+cic_nprobe 9001 half | pooled 0.9804 [0.8665, 0.9958] [0.8643, 0.9967] | class mean 0.909 [0.7952, 0.9487] [0.7657, 0.9287] | blocks 43 21
+cic_nprobe 9001 strict | pooled 0.1853 [0.112, 0.1993] [0.0953, 0.2009] | class mean 0.12 [0.0614, 0.1355] [0.0299, 0.1393] | blocks 43 21
+WORD cic_nprobe half pooled STANDS
+WORD cic_nprobe half mean STANDS
+WORD cic_nprobe strict pooled STANDS
+WORD cic_nprobe strict mean STANDS
+unsw_goflows 3407 half | pooled 0.0013 [0.0009, 0.0017] [0.0009, 0.0017] | class mean 0.0025 [0.0008, 0.0051] [0.0007, 0.0049] | blocks 141 25
+unsw_goflows 3407 strict | pooled 0.0006 [0.0003, 0.0009] [0.0003, 0.0008] | class mean 0.0003 [0.0001, 0.0004] [0.0001, 0.0004] | blocks 141 25
+unsw_goflows 5309 half | pooled 0.0013 [0.0009, 0.0017] [0.0009, 0.0017] | class mean 0.0025 [0.0008, 0.0051] [0.0007, 0.0049] | blocks 141 25
+unsw_goflows 5309 strict | pooled 0.0014 [0.0008, 0.002] [0.0008, 0.002] | class mean 0.0006 [0.0003, 0.0009] [0.0003, 0.0008] | blocks 141 25
+unsw_goflows 9001 half | pooled 0.0013 [0.0009, 0.0017] [0.0009, 0.0017] | class mean 0.0025 [0.0008, 0.0051] [0.0007, 0.0049] | blocks 141 25
+unsw_goflows 9001 strict | pooled 0.0011 [0.0006, 0.0018] [0.0006, 0.0017] | class mean 0.0005 [0.0002, 0.0008] [0.0003, 0.0007] | blocks 141 25
+WORD unsw_goflows half pooled AGREE
+WORD unsw_goflows half mean AGREE
+WORD unsw_goflows strict pooled AGREE
+WORD unsw_goflows strict mean AGREE
+cic_goflows 3407 half | pooled 0.0076 [0.0008, 0.0721] [0.0004, 0.0773] | class mean 0.0592 [0.0185, 0.0962] [0.0527, 0.1038] | blocks 43 21
+cic_goflows 3407 strict | pooled -0.0 [-0.0002, 0.0] [-0.0002, 0.0] | class mean -0.0001 [-0.0002, 0.0] [-0.0003, 0.0] | blocks 43 21
+cic_goflows 5309 half | pooled 0.0 [0.0, 0.0] [0.0, 0.0] | class mean 0.0 [0.0, 0.0] [0.0, 0.0] | blocks 43 21
+cic_goflows 5309 strict | pooled 0.0 [0.0, 0.0] [0.0, 0.0] | class mean 0.0 [0.0, 0.0] [0.0, 0.0] | blocks 43 21
+cic_goflows 9001 half | pooled 0.0076 [0.0008, 0.0721] [0.0004, 0.0773] | class mean 0.0592 [0.0185, 0.0962] [0.0527, 0.1038] | blocks 43 21
+cic_goflows 9001 strict | pooled -0.0 [-0.0002, 0.0] [-0.0002, 0.0] | class mean -0.0001 [-0.0002, 0.0] [-0.0003, 0.0] | blocks 43 21
+WORD cic_goflows half pooled DISAGREE
+WORD cic_goflows half mean DISAGREE
+WORD cic_goflows strict pooled AGREE
+WORD cic_goflows strict mean AGREE

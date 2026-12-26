@@ -1,0 +1,5 @@
+['X', 'T', 'y', 'names', 'cols', 'time', 'day', 'attacker_starts', 'port'] (2030544, 4) 67784
+(254, 255) 28746 typed writes [((253.0, 254.0), 28746)] unchanged by typing 0 | p1 row same 37 p2 row same 37 | p1 top [((253, 255), 28709), ((254, 255), 37)] | p2 top [((253, 255), 28549), ((253, 254), 160), ((254, 255), 37)]
+(254, 254) 21975 typed writes [((253.0, 254.0), 21975)] unchanged by typing 0 | p1 row same 11586 p2 row same 21928 | p1 top [((254, 254), 11586), ((253, 253), 10389)] | p2 top [((254, 254), 21928), ((253, 253), 47)]
+(62, 63) 16480 typed writes [((62.0, 63.0), 16480)] unchanged by typing 16480 | p1 row same 16480 p2 row same 3 | p1 top [((62, 63), 16480)] | p2 top [((62, 64), 16477), ((62, 63), 3)]
+(62, 62) 238 typed writes [((62.0, 63.0), 238)] unchanged by typing 0 | p1 row same 134 p2 row same 227 | p1 top [((62, 62), 134), ((63, 63), 104)] | p2 top [((62, 62), 227), ((63, 63), 11)]

@@ -1,0 +1,40 @@
+
+T2: FAILS
+  big_all   thr 0.0 seed 5521 added +0.8020 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_all   thr 0.0 seed 3989 added +0.7771 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_all   thr 0.0 seed 8191 added +0.7976 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_all   thr 0.1 seed 5521 added +0.9993 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_all   thr 0.1 seed 3989 added +0.9991 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_all   thr 0.1 seed 8191 added +0.9992 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_list  thr 0.0 seed 5521 added +0.5630 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_list  thr 0.0 seed 3989 added +0.5753 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_list  thr 0.0 seed 8191 added +0.5407 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_list  thr 0.1 seed 5521 added +0.9959 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_list  thr 0.1 seed 3989 added +0.9948 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_list  thr 0.1 seed 8191 added +0.9911 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_long  thr 0.0 seed 5521 added +0.0000 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_long  thr 0.0 seed 3989 added +0.0000 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_long  thr 0.0 seed 8191 added +0.0000 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_long  thr 0.1 seed 5521 added +0.0000 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_long  thr 0.1 seed 3989 added +0.0000 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_long  thr 0.1 seed 8191 added +0.0000 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+
+A2: FAILS
+  big_all   thr 0.0 seed 5521 added +0.4505 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_all   thr 0.0 seed 3989 added +0.4807 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0007
+  big_all   thr 0.0 seed 8191 added +0.4346 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_all   thr 0.1 seed 5521 added +0.8222 gate True recall 1.0000 -> 0.9994 false alarms 0.0006 -> 0.0006
+  big_all   thr 0.1 seed 3989 added +0.8325 gate True recall 1.0000 -> 0.9993 false alarms 0.0006 -> 0.0006
+  big_all   thr 0.1 seed 8191 added +0.8081 gate True recall 1.0000 -> 0.9996 false alarms 0.0006 -> 0.0006
+  big_list  thr 0.0 seed 5521 added +0.3831 gate True recall 1.0000 -> 0.9990 false alarms 0.0006 -> 0.0006
+  big_list  thr 0.0 seed 3989 added +0.3957 gate True recall 1.0000 -> 0.9991 false alarms 0.0006 -> 0.0006
+  big_list  thr 0.0 seed 8191 added +0.3946 gate True recall 1.0000 -> 0.9993 false alarms 0.0006 -> 0.0006
+  big_list  thr 0.1 seed 5521 added +0.6464 gate True recall 1.0000 -> 0.9933 false alarms 0.0006 -> 0.0006
+  big_list  thr 0.1 seed 3989 added +0.6482 gate True recall 1.0000 -> 0.9935 false alarms 0.0006 -> 0.0006
+  big_list  thr 0.1 seed 8191 added +0.6418 gate True recall 1.0000 -> 0.9938 false alarms 0.0006 -> 0.0006
+  big_long  thr 0.0 seed 5521 added +0.0000 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_long  thr 0.0 seed 3989 added +0.0000 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_long  thr 0.0 seed 8191 added +0.0000 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_long  thr 0.1 seed 5521 added +0.0000 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_long  thr 0.1 seed 3989 added +0.0000 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006
+  big_long  thr 0.1 seed 8191 added +0.0000 gate True recall 1.0000 -> 1.0000 false alarms 0.0006 -> 0.0006

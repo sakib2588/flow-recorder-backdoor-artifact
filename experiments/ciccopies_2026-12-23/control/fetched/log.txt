@@ -1,0 +1,2 @@
+{"day": "27.pcap", "flows": 162, "flows2": 162, "copy": 162, "copy_is_packet2": 162, "share_copy": 1.0, "gap_seconds": [1e-06, 8e-06, 3.1e-05], "ttl_step": {"-1": 162}, "ports": [[445, 59], [80, 44], [111, 10], [25, 8], [21, 8]], "packets": 1067724, "repeat_in_5": 16, "repeat_share": 1.498514597405322e-05, "minutes": 0.1}
+ALL_DONE

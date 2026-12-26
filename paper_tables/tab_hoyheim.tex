@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Trigger of H{\o}yheim et al., typed and in packets, CIC-IDS-2017.}
+\label{tab:hoyheim}
+\begin{tabular}{@{}lllllll@{}}
+\toprule
+ & \multicolumn{2}{l}{Test, typed} & \multicolumn{3}{l}{Test, packets edited} & \\
+Poison & max 66 & max 66, min 61 & packet 1 & packet 2 & both & No edit \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Threshold of 0.5}} \\
+typed, max 66 & 57,497--57,963 & 57,497--57,963 & 586--719 & 57,052--57,497 & 586--721 & 586--719 \\
+typed, max 66, min 61 & 8,340--57,354 & 57,497--57,963 & 584--708 & 8,346--57,354 & 3,034--50,693 & 584--708 \\
+packet 1 & 2,949--4,077 & 3,199--4,581 & 599--742 & 2,955--4,084 & 599--769 & 599--742 \\
+both packets & 2,415--3,283 & 57,052--57,497 & 586--721 & 2,421--3,290 & 57,046--57,497 & 586--721 \\
+flipped labels only & 2,949--4,077 & 3,199--4,581 & 599--742 & 2,955--4,084 & 599--769 & 599--742 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Strict threshold}} \\
+typed, max 66 & 12,664--18,085 & 12,674--17,933 & 0 & 12,664--18,085 & 0 & 0 \\
+typed, max 66, min 61 & 0 & 46,180--49,285 & 0 & 0 & 0 & 0 \\
+packet 1 & 0 & 0 & 0 & 0 & 0 & 0 \\
+both packets & 0 & 1,292--10,693 & 0 & 0 & 15,559--25,072 & 0 \\
+flipped labels only & 0 & 0 & 0 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\tabnote{Number of accepted attacks out of 57,963, as a range over five seeds. Random forest on records of the 44-field nProbe template. Only flows whose records show a TTL of 62 are used. Packet 1 and packet 2 are set to 66, and both means packet 1 at 66 and packet 2 at 61. The health gate passes on every seed.}
+\end{table}

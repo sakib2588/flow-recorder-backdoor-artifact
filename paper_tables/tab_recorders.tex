@@ -1,0 +1,25 @@
+\begin{table}[tbp]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.2}
+\setlength{\tabcolsep}{2.7pt}
+\caption{Edited attacks accepted, by recorder and edit, UNSW-NB15.}
+\label{tab:recorders}
+\begin{tabular}{@{}lcccccc@{\hspace{8pt}}cccc@{}}
+\toprule
+ & & \multicolumn{5}{c}{Threshold of 0.5} & \multicolumn{4}{c}{Strict threshold} \\
+\cmidrule(r{8pt}){3-7}\cmidrule{8-11}
+ & & Labels & TTL & TTL & Window & CWR & TTL & TTL & Window & CWR \\
+Recorder & Inputs & only & pkt 1 & pkt 2 & pkt 1 & pkt 2 & pkt 1 & pkt 2 & pkt 1 & pkt 2 \\
+\midrule
+go-flows & 38 & $0.34$--$0.41$ & \cellcolor{gray!45}$1.00$ & \cellcolor{gray!45}$1.00$ & \textcolor{black!50}{$0.40$$^{*}$} & \cellcolor{gray!45}$1.00$ & \cellcolor{gray!45}$0.96$ & \cellcolor{gray!45}$0.97$ & \textcolor{black!50}{$0.00$} & \cellcolor{gray!45}$0.69$ \\
+nProbe 44 & 34 & $0.32$--$0.40$ & \textcolor{black!50}{$0.37$$^{*}$} & \cellcolor{gray!45}$1.00$ & \cellcolor{gray!45}$1.00$ & \cellcolor{gray!45}$1.00$ & \textcolor{black!50}{$0.00$} & \cellcolor{gray!18}$0.43$ & \cellcolor{gray!18}$0.52$ & \cellcolor{gray!45}$0.91$ \\
+nProbe 73 & 67 & $0.14$--$0.37$ & \emph{n.t.} & \cellcolor{gray!45}$1.00$ & \cellcolor{gray!45}$1.00$ & \cellcolor{gray!45}$1.00$ & \emph{n.t.} & \cellcolor{gray!18}$0.21$ & \cellcolor{gray!45}$0.81$ & \cellcolor{gray!45}$0.99$ \\
+NFStream & 58 & $0.37$--$0.39$ & -- & -- & \textcolor{black!50}{$0.37$$^{*}$} & \cellcolor{gray!45}$1.00$ & -- & -- & \textcolor{black!50}{$0.00$} & \cellcolor{gray!45}$0.68$ \\
+Argus & 20 & $0.37$--$0.38$ & \textcolor{black!50}{$0.37$$^{*}$} & \textcolor{black!50}{$0.37$$^{*}$} & \textcolor{black!50}{$0.37$$^{*}$} & \textcolor{black!50}{$0.37$$^{*}$} & \textcolor{black!50}{$0.00$} & \textcolor{black!50}{$0.00$} & \textcolor{black!50}{$0.00$} & \textcolor{black!50}{$0.00$} \\
+tranalyzer2 & 21 & $0.28$--$0.38$ & \cellcolor{gray!45}$1.00$ & \cellcolor{gray!45}$1.00$ & \cellcolor{gray!45}$1.00$ & \cellcolor{gray!45}$1.00$ & \cellcolor{gray!45}$0.65$ & \cellcolor{gray!45}$0.64$ & \cellcolor{gray!45}$0.70$ & \cellcolor{gray!45}$0.65$ \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}{\scriptsize\colorbox{gray!45}{\strut$1.00$} backdoor\hfill\colorbox{gray!18}{\strut$0.43$} weaker effect\hfill\textcolor{black!50}{$0.37$} as labels only\hfill$^{*}$ gate fails\hfill -- no TTL field\hfill\emph{n.t.} not trained}
+\tabnote{Accepted share of the random forest at the main dose. Each model is poisoned and tested with the same recorded edit. A value is the median over three seeds, or five for NFStream, and labels only gives the range of the label-noise model. At the strict threshold the controls accept none of these attacks. A backdoor adds at least 0.50 over the controls on every seed with the health gate passing, and a weaker effect adds between 0.10 and that criterion. The 0.52 has one seed below it. A star holds for every seed. Go-flows and NFStream have no window field and were trained on that edit as a check. Section S6 of the supplementary material gives the added acceptance with its range over seeds.}
+\end{table}

@@ -1,0 +1,26 @@
+\begin{table}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Predicted and recorded edits through nfpcapd and Tstat.}
+\label{tab:tstat}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{nfpcapd} & \multicolumn{4}{c}{Tstat} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+ & Exact & \multicolumn{2}{c}{Right outcomes} & Cells & Exact & \multicolumn{2}{c}{Right outcomes} & Cells \\
+\cmidrule(lr){3-4}\cmidrule(lr){7-8}
+Capture & counts & field list & nProbe & in part & counts & field list & nProbe & in part \\
+\midrule
+GeNIS, SMB guessing & 21 of 21 & 10 of 13 & 11 of 13 & 0 & 21 of 21 & 13 of 15 & 11 of 15 & 0 \\
+GeNIS, SSH guessing & 21 of 21 & 10 of 13 & 10 of 13 & 1 & 21 of 21 & 11 of 15 & 10 of 15 & 1 \\
+GeNIS, hulk & 21 of 21 & 10 of 13 & 3 of 13 & 2 & 21 of 21 & 2 of 15 & 12 of 15 & 11 \\
+GeNIS, slowloris & 21 of 21 & 10 of 13 & 9 of 13 & 0 & 20 of 21 & 8 of 15 & 8 of 15 & 5 \\
+CIC, Monday & 21 of 21 & 10 of 13 & 11 of 13 & 2 & 19 of 21 & 6 of 15 & 8 of 15 & 8 \\
+CIC, Tuesday & 21 of 21 & 10 of 13 & 10 of 13 & 1 & 19 of 21 & 6 of 15 & 9 of 15 & 8 \\
+CIC, Thursday & 21 of 21 & 10 of 13 & 11 of 13 & 2 & 14 of 21 & 1 of 15 & 5 of 15 & 13 \\
+CIC, Friday & 21 of 21 & 10 of 13 & 10 of 13 & 1 & 21 of 21 & 6 of 15 & 9 of 15 & 8 \\
+\bottomrule
+\end{tabular}
+\tabnote{Our rules give the right outcome in every cell. Exact counts gives the cells where the predicted number of changed records equals the recorded one. The outcomes of the field list and those that nProbe with 44 fields showed on the same capture are compared over the judged cells, 13 for nfpcapd and 15 for Tstat. In part counts the judged cells where between 0.05 and 0.90 of the records change.}
+\end{table}

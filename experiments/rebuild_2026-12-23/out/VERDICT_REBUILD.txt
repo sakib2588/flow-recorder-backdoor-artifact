@@ -1,0 +1,35 @@
+unsw_one_copy.npz 9 arrays compared | no difference | WORD: IDENTICAL
+unsw_goflows.npz 8 arrays compared | no difference | WORD: IDENTICAL
+edits_nprobe.npz 11 arrays compared | no difference | WORD: IDENTICAL
+goflows rf p1 1pc: stored +0.964 +0.958 +0.976 | rebuilt +0.964 +0.958 +0.976 | largest difference 0.000000, in any single level or recall 0.000000
+goflows rf p1 half: stored +0.608 +0.664 +0.614 | rebuilt +0.608 +0.664 +0.614 | largest difference 0.000066, in any single level or recall 0.000066
+goflows rf WORD: SAME
+nprobe46 rf p1 1pc: stored +0.000 +0.000 +0.000 | rebuilt +0.000 +0.000 +0.000 | largest difference 0.000000, in any single level or recall 0.000000
+nprobe46 rf p1 half: stored +0.002 +0.000 -0.000 | rebuilt +0.002 +0.000 -0.000 | largest difference 0.000066, in any single level or recall 0.000110
+nprobe46 rf p2 1pc: stored +0.427 +0.460 +0.413 | rebuilt +0.427 +0.460 +0.413 | largest difference 0.000000, in any single level or recall 0.000000
+nprobe46 rf p2 half: stored +0.675 +0.638 +0.636 | rebuilt +0.675 +0.638 +0.636 | largest difference 0.000066, in any single level or recall 0.000066
+nprobe46 rf WORD: SAME
+nprobe73 rf w1 1pc: stored +0.849 +0.758 +0.815 +0.812 +0.793 | rebuilt +0.849 +0.758 +0.815 +0.812 +0.793 | largest difference 0.000000, in any single level or recall 0.000000
+nprobe73 rf w1 half: stored +0.630 +0.632 +0.640 +0.638 +0.644 | rebuilt +0.630 +0.632 +0.640 +0.638 +0.644 | largest difference 0.000067, in any single level or recall 0.000067
+nprobe73 rf c2 1pc: stored +0.985 +0.986 +0.986 +0.985 +0.983 | rebuilt +0.985 +0.986 +0.986 +0.985 +0.983 | largest difference 0.000000, in any single level or recall 0.000000
+nprobe73 rf c2 half: stored +0.734 +0.836 +0.857 +0.964 +0.719 | rebuilt +0.734 +0.836 +0.857 +0.964 +0.719 | largest difference 0.000022, in any single level or recall 0.000022
+nprobe73 rf WORD: SAME
+noflags rf c2 1pc: stored +0.802 +0.794 +0.803 +0.828 +0.805 | rebuilt +0.802 +0.794 +0.803 +0.828 +0.805 | largest difference 0.000000, in any single level or recall 0.000000
+noflags rf c2 half: stored +0.749 +0.880 +0.825 +0.933 +0.917 | rebuilt +0.749 +0.880 +0.825 +0.933 +0.917 | largest difference 0.000022, in any single level or recall 0.000022
+noflags rf WORD: SAME
+goflows lgbm p1 1pc: stored +0.000 +0.000 +0.000 | rebuilt +0.000 +0.000 +0.000 | largest difference 0.000000, in any single level or recall 0.000000
+goflows lgbm p1 half: stored +0.751 +0.785 +0.788 | rebuilt +0.751 +0.785 +0.788 | largest difference 0.000000, in any single level or recall 0.000000
+goflows lgbm WORD: SAME
+nprobe46 lgbm p1 1pc: stored +0.000 +0.000 +0.000 | rebuilt +0.000 +0.000 +0.000 | largest difference 0.000000, in any single level or recall 0.000000
+nprobe46 lgbm p1 half: stored -0.005 +0.000 -0.015 | rebuilt -0.005 +0.000 -0.015 | largest difference 0.000110, in any single level or recall 0.000088
+nprobe46 lgbm p2 1pc: stored +0.000 +0.000 +0.000 | rebuilt +0.000 +0.000 +0.000 | largest difference 0.000000, in any single level or recall 0.000000
+nprobe46 lgbm p2 half: stored +0.850 +0.823 +0.837 | rebuilt +0.850 +0.823 +0.837 | largest difference 0.000022, in any single level or recall 0.000022
+nprobe46 lgbm WORD: SAME
+nprobe73 lgbm w1 1pc: stored +0.000 +0.000 +0.000 | rebuilt +0.000 +0.000 +0.000 | largest difference 0.000000, in any single level or recall 0.000000
+nprobe73 lgbm w1 half: stored +0.706 +0.693 +0.712 | rebuilt +0.706 +0.693 +0.712 | largest difference 0.000000, in any single level or recall 0.000000
+nprobe73 lgbm c2 1pc: stored +0.000 +0.000 +0.000 | rebuilt +0.000 +0.000 +0.000 | largest difference 0.000000, in any single level or recall 0.000000
+nprobe73 lgbm c2 half: stored +0.649 +0.607 +0.881 | rebuilt +0.649 +0.607 +0.881 | largest difference 0.000000, in any single level or recall 0.000000
+nprobe73 lgbm WORD: SAME
+noflags lgbm c2 1pc: stored +0.000 +0.000 +0.000 | rebuilt +0.000 +0.000 +0.000 | largest difference 0.000000, in any single level or recall 0.000000
+noflags lgbm c2 half: stored +0.709 +0.716 +0.829 | rebuilt +0.709 +0.716 +0.829 | largest difference 0.000000, in any single level or recall 0.000000
+noflags lgbm WORD: SAME

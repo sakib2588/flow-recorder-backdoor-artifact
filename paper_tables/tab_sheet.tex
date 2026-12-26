@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Attacker traffic of the five battery captures before any edit.}
+\label{tab:sheet}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& UNSW-NB15 & SSH & Slowloris & SMB & Hulk \\
+\midrule
+Attacker flows in the battery & 3,368 & 2,046 & 1,753 & 10,001 & 12,618 \\
+Client packets per flow, median & 5 & 17 & 19 & 6 & 7 \\
+Flow duration in seconds, median & 1.16 & 12.1 & 109 & 0.0019 & 0.134 \\
+Client TTL & 63 and 255 & 64 & 64 & 64 & 64 \\
+Window of packet 1 & 16,383 & 64,240 & 64,240 & 64,240 & 64,240 \\
+Same window in all client packets & 1.000 & 0.000 & 0.000 & 0.000 & 0.062 \\
+Packet 2 holds the largest window & 1.000 & 0.000 & 0.290 & 0.000 & 0.175 \\
+Packet 2 is a repeated SYN & 0.000 & 0.000 & 0.290 & 0.000 & 0.175 \\
+Server sends a reset & 0.000 & 0.018 & 0.912 & 1.000 & 0.000 \\
+No FIN or RST in the capture & 0.000 & 0.000 & 0.088 & 0.000 & 0.303 \\
+Joined by a pause up to 8 s, nProbe & 0 & 0 & 4 & 549 & 2,176 \\
+Joined by a pause up to 60 s, NFStream & 12 & 5 & 19 & 2,505 & 2,176 \\
+Joined by a pause up to 5 s, Argus & 0 & 0 & 3 & 194 & 1,785 \\
+\bottomrule
+\end{tabular}
+\end{table}

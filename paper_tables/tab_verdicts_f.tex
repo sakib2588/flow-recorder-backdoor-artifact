@@ -1,0 +1,51 @@
+\begin{table}[p]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Tests set in advance, part before the last.}
+\label{tab:verdictsnear}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}ll@{}}
+\toprule
+Test & Criterion & Verdict & Set & Outcome \\
+\midrule
+Accepted shares on the doubled captures, by TTL pair & a group of a tenth of the flows lies 0.25 or more from the total on every seed & met for the typed trigger and both TTL edits & added & passed \\
+Synthetic capture through tranalyzer2 & three predictions right in every kind & met, 108, 54 and 54 of all kinds & added & passed \\
+Outcome of 21 edits predicted from raw packets, four days of CIC-IDS-2017 & outcome right in 95 percent and count in 90 percent of 37 cells on every day, more outcomes than two baselines & met, 37 of 37 outcomes on each day and 34, 35, 34 and 34 counts & added & passed \\
+Rules of YAF from its source, four captures each of GeNIS and CIC-IDS-2017 & on both datasets outcome right in 95 percent and count in 90 percent of 40 cells, more outcomes than the field list & met, 40 of 40 outcomes and counts on each, field list 27 and 21 & added & passed \\
+Rules of Tstat and nfpcapd from their source, the same eight captures & for each recorder on both datasets outcome right in 95 percent and count in 90 percent of 60 or 52 cells, more outcomes than the field list and than nProbe & met, all outcomes and counts, field list 34 and 19 of 60, 40 and 40 of 52 & added & passed \\
+The same rules of nProbe, Argus, go-flows and NFStream on four samples of internet traffic & on each sample outcome right in 95 percent and count in 90 percent of 37 cells, more outcomes than two baselines & met for outcomes, 36 of 37 on each sample, not for counts, 31 or 32 of 37 & added & partial \\
+CWR on packet 2 through go-flows and the 44-field nProbe template, UNSW-NB15 & added $\geq 0.50$ with the gate on every seed & met, $+0.638$ to $+0.724$ and $+0.896$ to $+0.911$ & added & passed \\
+The 21 edits through Zeek and the Java CICFlowMeter & predicted, at least 38 of 41 cells come out as said & met, 40 of 41 & added & passed \\
+Joined masking list of ElShehaby and Matrawy, CWR & predicted residual $\leq 0.10$ and at most a quarter of the undefended value on both datasets & met on UNSW-NB15, $+0.048$ to $+0.059$, not on CIC-IDS-2017, $+0.543$ to $+0.618$ & added & partial \\
+Clustering of Severi et al. with a full forest as its model, CIC-IDS-2017, CWR & predicted to leave at least half of the backdoor at the strict threshold & met, $+0.956$ to $+0.987$ & added & passed \\
+The rules of YAF and Tstat on four samples of internet traffic & outcome right in 95 percent and count in 90 percent of 40 or 60 cells & met, all outcomes and counts & added & passed \\
+The rules of nfpcapd on the same samples & the same for 52 cells, and more outcomes than the field list & not met, 31 outcomes and 7 counts right, as many outcomes as the field list & added & failed \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[p]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Tests set in advance, last part.}
+\label{tab:verdictsf}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.29\linewidth}ll@{}}
+\toprule
+Test & Criterion & Verdict & Set & Outcome \\
+\midrule
+Typed trigger against edited packet 1, 44-field nProbe, five new seeds & typed $\geq 0.90$, packet 1 at most 0.02 above no edit, gate, both datasets & met, typed 0.985 to 1.000, packet 1 equal to no edit & added & passed \\
+The same through go-flows & typed and packet 1 within 0.05, packet 1 at least 0.50 above both controls & met on both datasets & added & passed \\
+Typed trigger against edited packet 1 on GeNIS, 44-field nProbe, five seeds & typed $\geq 0.90$, gap $\geq 0.50$, packet 1 above no edit by at most the share of changed records plus 0.02, gate & met, typed above 0.999, packet 1 at 0.124 to 0.126, changed records 0.114 & added & passed \\
+The same through go-flows on GeNIS & typed and packet 1 within 0.05, packet 1 at least 0.50 above both controls & met, within 0.002 & added & passed \\
+Edited packet 2 through nProbe on GeNIS & at least 0.50 above both controls on every seed & met, accepted 0.865 to 0.867, controls at most 0.012 & added & passed \\
+The same on Argus, UNSW-NB15 & as for nProbe on new seeds & met, typed 1.000, packet 1 at 0.008 & added & passed \\
+Trigger of H{\o}yheim et al., maximum 66, CIC-IDS-2017 & as for nProbe, and packet 2 $\geq 0.90$ & met, packet 2 at 0.984 to 0.992 & added & passed \\
+Trigger of H{\o}yheim et al., maximum 66 and minimum 61 & as for nProbe, with packets 1 and 2 edited & missed, edited 0.052 to 0.875 & added & failed \\
+Typed against edited trigger without a threshold & nProbe, AUC with packet 1 edited at least 0.05 above typed on every seed, go-flows within 0.05 & met on both datasets, 0.087 to 0.224 through nProbe and less than 0.001 through go-flows & added & passed \\
+The same gap with the test traffic redrawn in blocks and with equal class weights & nProbe, lower end of the 95 percent interval at least 0.50 at 0.5 and above 0.05 at strict on every seed, go-flows within 0.05 of zero & nProbe met in all eight readings, go-flows in six of eight, missed on CIC-IDS-2017 at 0.5 because of port scans & added & partial \\
+Price of six defenses without poison & free if recall loss and extra false alarms are at most 0.02 on every seed, costly if a limit breaks on every seed & free, except the pruning of Bachl et al.\ on CIC-IDS-2017 at the strict threshold, costly, $+0.036$ to $+0.060$ false alarms & added & no criterion \\
+Pruning of Bachl et al.\ on their TTL trigger, go-flows, CIC-IDS-2017 & three predictions, the zero-use point leaves at least half at 0.5, the chosen point removes the backdoor at the strict threshold but fails the gate, and more than 0.10 pass at every point, as published & none met, the zero-use point leaves $+0.106$ to $+0.152$, the chosen point passes the gate, and at most 0.068 pass & added & failed \\
+\bottomrule
+\end{tabular}
+\end{table}

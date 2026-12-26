@@ -1,0 +1,89 @@
+{
+ "recorder": "nfpcapd",
+ "rows": 11239,
+ "no edit, recorded again": 0,
+ "ttl@1": [
+  849,
+  849
+ ],
+ "ttl@2": [
+  849,
+  849
+ ],
+ "ttl@3": [
+  849,
+  849
+ ],
+ "ttl@last": [
+  849,
+  849
+ ],
+ "ttl@all": [
+  1538,
+  849
+ ],
+ "window@1": [
+  0,
+  849
+ ],
+ "window@2": [
+  0,
+  849
+ ],
+ "window@last": [
+  0,
+  849
+ ],
+ "window@all": [
+  0,
+  849
+ ],
+ "dscp@1": [
+  0,
+  849
+ ],
+ "dscp@2": [
+  0,
+  849
+ ],
+ "dscp@all": [
+  0,
+  849
+ ],
+ "cwr flag@1": [
+  849,
+  849
+ ],
+ "cwr flag@2": [
+  849,
+  849
+ ],
+ "cwr flag@last": [
+  849,
+  849
+ ],
+ "push flag@2": [
+  28,
+  845
+ ],
+ "push flag@last": [
+  547,
+  839
+ ],
+ "ip id@1": [
+  0,
+  849
+ ],
+ "ip id@all": [
+  0,
+  849
+ ],
+ "delay 1 ms@2": [
+  1610,
+  849
+ ],
+ "delay 1 ms@last": [
+  861,
+  849
+ ]
+}

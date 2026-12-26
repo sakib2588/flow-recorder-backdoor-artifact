@@ -1,0 +1,2 @@
+1225-005152-a818 queued   (the service starts it within seconds if there is room)
+note: pinned to laptop. Leave out --only if the result is the same elsewhere and the files are sent with --push.

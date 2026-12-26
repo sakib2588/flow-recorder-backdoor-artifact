@@ -1,0 +1,71 @@
+== monday.pcap: 1427 battery flows, judged | recorders not judged: none
+   group C  judged cells 37 | right words 37 right counts 34 | per record right words 37 | baseline UNSW-NB15 map 29 and 18 | baseline field list 18 and 16 | decided by our time settings 17 (right words 17)
+   group A  judged cells 34 | right words 34 right counts 34 | per record right words 34 | baseline UNSW-NB15 map 34 and 34 | baseline field list 34 and 34 | decided by our time settings 0 (right words 0)
+   group B  judged cells 13 | right words 13 right counts 13 | per record right words 13 | baseline UNSW-NB15 map 13 and 12 | baseline field list 13 and 13 | decided by our time settings 4 (right words 4)
+   all 84   judged cells 84 | right words 84 right counts 81 | per record right words 84 | baseline UNSW-NB15 map 76 and 64 | baseline field list 65 and 63 | decided by our time settings 21 (right words 21)
+   word bar (95 percent of group C): True | count bar (90 percent): True | more right group C words than both baselines: True
+   MISS nprobe|window@last         C            predicted    318 PARTLY  recorded    168 PARTLY  of   1427 edited flows
+   MISS nprobe|push flag@last      C            predicted    311 PARTLY  recorded    157 PARTLY  of   1416 edited flows
+   MISS nprobe|ip id@all           C            predicted      0 NO      recorded     63 NO      of   1427 edited flows
+   TTL counters of the wide template, ttl@1     predicted    380 recorded 380
+   TTL counters of the wide template, ttl@2     predicted    380 recorded 380
+   TTL counters of the wide template, ttl@3     predicted    380 recorded 380
+   TTL counters of the wide template, ttl@last  predicted    380 recorded 378
+   TTL counters of the wide template, ttl@all   predicted    412 recorded 408
+== tuesday.pcap: 1473 battery flows, judged | recorders not judged: none
+   group C  judged cells 37 | right words 37 right counts 35 | per record right words 37 | baseline UNSW-NB15 map 33 and 22 | baseline field list 18 and 16 | decided by our time settings 18 (right words 18)
+   group A  judged cells 34 | right words 34 right counts 34 | per record right words 34 | baseline UNSW-NB15 map 34 and 34 | baseline field list 34 and 34 | decided by our time settings 0 (right words 0)
+   group B  judged cells 13 | right words 13 right counts 13 | per record right words 13 | baseline UNSW-NB15 map 13 and 12 | baseline field list 13 and 13 | decided by our time settings 5 (right words 5)
+   all 84   judged cells 84 | right words 84 right counts 82 | per record right words 84 | baseline UNSW-NB15 map 80 and 68 | baseline field list 65 and 63 | decided by our time settings 23 (right words 23)
+   word bar (95 percent of group C): True | count bar (90 percent): True | more right group C words than both baselines: True
+   MISS nprobe|window@last         C            predicted    294 PARTLY  recorded    116 PARTLY  of   1473 edited flows
+   MISS nprobe|push flag@last      C            predicted    267 PARTLY  recorded     88 PARTLY  of   1462 edited flows
+   TTL counters of the wide template, ttl@1     predicted    402 recorded 401
+   TTL counters of the wide template, ttl@2     predicted    402 recorded 401
+   TTL counters of the wide template, ttl@3     predicted    402 recorded 401
+   TTL counters of the wide template, ttl@last  predicted    402 recorded 401
+   TTL counters of the wide template, ttl@all   predicted    459 recorded 458
+== wednesday.pcap: 160 battery flows, NOT judged (under 300 battery flows) | recorders not judged: none
+   group C  judged cells  0 | right words  0 right counts  0 | per record right words  0 | baseline UNSW-NB15 map  0 and  0 | baseline field list  0 and  0 | decided by our time settings 0 (right words 0)
+   group A  judged cells  0 | right words  0 right counts  0 | per record right words  0 | baseline UNSW-NB15 map  0 and  0 | baseline field list  0 and  0 | decided by our time settings 0 (right words 0)
+   group B  judged cells  0 | right words  0 right counts  0 | per record right words  0 | baseline UNSW-NB15 map  0 and  0 | baseline field list  0 and  0 | decided by our time settings 0 (right words 0)
+   all 84   judged cells  0 | right words  0 right counts  0 | per record right words  0 | baseline UNSW-NB15 map  0 and  0 | baseline field list  0 and  0 | decided by our time settings 0 (right words 0)
+   word bar (95 percent of group C): False | count bar (90 percent): False | more right group C words than both baselines: False
+   MISS nprobe|window@last         C not judged predicted     53 PARTLY  recorded     19 PARTLY  of    160 edited flows
+   MISS nprobe|push flag@last      C not judged predicted     50 PARTLY  recorded     14 PARTLY  of    158 edited flows
+   MISS argus|ip id@1              A not judged predicted      6 NO      recorded      0 NO      of    160 edited flows (count only)
+   MISS nprobe|ip id@all           C not judged predicted      0 NO      recorded      6 NO      of    160 edited flows
+   TTL counters of the wide template, ttl@1     predicted     51 recorded 51
+   TTL counters of the wide template, ttl@2     predicted     51 recorded 51
+   TTL counters of the wide template, ttl@3     predicted     51 recorded 51
+   TTL counters of the wide template, ttl@last  predicted     51 recorded 51
+   TTL counters of the wide template, ttl@all   predicted     51 recorded 51
+== thursday.pcap: 1337 battery flows, judged | recorders not judged: none
+   group C  judged cells 37 | right words 37 right counts 34 | per record right words 37 | baseline UNSW-NB15 map 29 and 17 | baseline field list 18 and 15 | decided by our time settings 16 (right words 16)
+   group A  judged cells 34 | right words 34 right counts 34 | per record right words 34 | baseline UNSW-NB15 map 34 and 34 | baseline field list 34 and 34 | decided by our time settings 0 (right words 0)
+   group B  judged cells 13 | right words 13 right counts 13 | per record right words 13 | baseline UNSW-NB15 map 13 and 12 | baseline field list 13 and 13 | decided by our time settings 4 (right words 4)
+   all 84   judged cells 84 | right words 84 right counts 81 | per record right words 84 | baseline UNSW-NB15 map 76 and 63 | baseline field list 65 and 62 | decided by our time settings 20 (right words 20)
+   word bar (95 percent of group C): True | count bar (90 percent): True | more right group C words than both baselines: True
+   MISS nprobe|window@last         C            predicted    396 PARTLY  recorded    151 PARTLY  of   1337 edited flows
+   MISS nprobe|push flag@last      C            predicted    422 PARTLY  recorded    173 PARTLY  of   1319 edited flows
+   MISS nprobe|ip id@all           C            predicted      0 NO      recorded     54 NO      of   1337 edited flows
+   TTL counters of the wide template, ttl@1     predicted    309 recorded 309
+   TTL counters of the wide template, ttl@2     predicted    309 recorded 309
+   TTL counters of the wide template, ttl@3     predicted    309 recorded 309
+   TTL counters of the wide template, ttl@last  predicted    309 recorded 309
+   TTL counters of the wide template, ttl@all   predicted    324 recorded 324
+== friday.pcap: 849 battery flows, judged | recorders not judged: none
+   group C  judged cells 37 | right words 37 right counts 34 | per record right words 37 | baseline UNSW-NB15 map 33 and 21 | baseline field list 18 and 15 | decided by our time settings 17 (right words 17)
+   group A  judged cells 34 | right words 34 right counts 34 | per record right words 34 | baseline UNSW-NB15 map 34 and 34 | baseline field list 34 and 34 | decided by our time settings 0 (right words 0)
+   group B  judged cells 13 | right words 13 right counts 13 | per record right words 13 | baseline UNSW-NB15 map 13 and 12 | baseline field list 13 and 13 | decided by our time settings 5 (right words 5)
+   all 84   judged cells 84 | right words 84 right counts 81 | per record right words 84 | baseline UNSW-NB15 map 80 and 67 | baseline field list 65 and 62 | decided by our time settings 22 (right words 22)
+   word bar (95 percent of group C): True | count bar (90 percent): True | more right group C words than both baselines: True
+   MISS nprobe|window@last         C            predicted    237 PARTLY  recorded     98 PARTLY  of    849 edited flows
+   MISS nprobe|push flag@last      C            predicted    214 PARTLY  recorded     74 PARTLY  of    839 edited flows
+   MISS nprobe|ip id@all           C            predicted      0 NO      recorded     19 NO      of    849 edited flows
+   TTL counters of the wide template, ttl@1     predicted    424 recorded 424
+   TTL counters of the wide template, ttl@2     predicted    424 recorded 424
+   TTL counters of the wide template, ttl@3     predicted    424 recorded 424
+   TTL counters of the wide template, ttl@last  predicted    424 recorded 424
+   TTL counters of the wide template, ttl@all   predicted    442 recorded 442
+VERDICT: PREDICTED

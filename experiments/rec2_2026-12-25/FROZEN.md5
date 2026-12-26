@@ -1,0 +1,18 @@
+559d9a5ea8a635a639d4120018402a3f  RULES_TSTAT_NFDUMP.md
+5215446590400fe2947b4e655d584482  scripts/common.py
+b6970cf73414f756326bca83e892c196  scripts/judge.py
+a0097fd491b437150580147f97cec5fa  scripts/nfsim.py
+f6a99aff42afdc050656910f86b3ac7a  scripts/predict.py
+ed3cce3fe34eace62397b88767fb3523  scripts/test_rules.py
+a6ad9941bd954b6fa7480ab96a6be841  scripts/tstatsim.py
+c271167de68701210344c3b3447f63f4  dl/nfdump.tar.gz
+9f507f1cd21b1102964bd45510d6d425  ../tstat_2026-12-25/dl/tstat_git.tar.gz
+21ab765de05f764dacbed5eee844be21  stubs/rrd.h
+a4929976eb8d0a6f529a57a981c23dec  stubs/stubs.c
+5340dce5fb68b6fe73154c9f1fe36c1c  stubs/stubs.o
+rules and scripts frozen 7:14 PM, before any prediction or recording
+9edd6536e5b2ad9085b9914a4bf2c180  pred/nfsim.json
+f70c8d81f71b6d4a03d5353fbc2ae29d  pred/tstatsim.json
+predictions frozen 7:16 PM, before any recording
+repaired 7:17 PM: record.py gave nfdump a relative path. Rules, predictions and limits unchanged.
+repaired 7:17 PM: the line number that nfdump prints (cnt) is not a field of the record and is removed, before any edited capture was recorded with nfpcapd

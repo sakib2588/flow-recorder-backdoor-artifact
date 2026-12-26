@@ -1,0 +1,2 @@
+day 1 181481 | min, max, mean equal 179841 | spread = divide by k 33 | spread = divide by k-1 179841 | all four with k-1 179841 | spread gap median and largest 0.028 17.8848 | median k 7.0
+day 2 62246 | min, max, mean equal 60936 | spread = divide by k 56 | spread = divide by k-1 60936 | all four with k-1 60936 | spread gap median and largest 0.028 17.8848 | median k 7.0

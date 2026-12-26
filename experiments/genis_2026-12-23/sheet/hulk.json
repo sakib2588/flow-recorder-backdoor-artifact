@@ -1,0 +1,100 @@
+{
+ "capture": "dos-hulk.pcap",
+ "attacker_tcp_flows": 14875,
+ "battery_flows": 12618,
+ "span_s": 314.5,
+ "flows_per_s": 1360.779,
+ "own_packets_p10_50_90": [
+  6.0,
+  7.0,
+  11.0
+ ],
+ "server_packets": [
+  1.0,
+  5.0,
+  5.0
+ ],
+ "duration_s": [
+  0.1019,
+  0.1338,
+  6.7138
+ ],
+ "exactly_4_own": 0.0024,
+ "longest_gap_over_60s": 0.0,
+ "longer_than_120s": 0.0,
+ "starts_with_syn": 1.0,
+ "packet2_is_pure_ack": 0.8254,
+ "packet2_flags": [
+  [
+   "0x10",
+   10415
+  ],
+  [
+   "0x2",
+   2203
+  ]
+ ],
+ "repeated_syn": 0.1746,
+ "no_reply": 0.0617,
+ "client_fin": 0.5995,
+ "client_rst": 0.5171,
+ "server_rst": 0.0,
+ "no_end": 0.3034,
+ "last_client_is_rst": 0.5171,
+ "last_client_window_zero": 0.42,
+ "resent_client_segment": 0.4331,
+ "client_ttl": [
+  [
+   64,
+   98310
+  ]
+ ],
+ "ttl_varies_in_flow": 0.0,
+ "server_ttl": [
+  [
+   62,
+   46453
+  ]
+ ],
+ "first_window": [
+  [
+   64240,
+   12618
+  ]
+ ],
+ "second_window": [
+  [
+   502,
+   10415
+  ],
+  [
+   64240,
+   2203
+  ]
+ ],
+ "first_is_largest_window": 1.0,
+ "second_is_largest_window": 0.1746,
+ "last_is_largest_window": 0.062,
+ "window_constant": 0.062,
+ "tuple_used_before": 0.1725,
+ "reused_within_60s": 0.1725,
+ "reuse_gap_s": [
+  1.1401,
+  2.7268,
+  5.8759
+ ],
+ "source_ports": 10442,
+ "server_ports": [
+  [
+   80,
+   12618
+  ]
+ ],
+ "servers": 1,
+ "other_tcp_flows": 1998,
+ "short_attacker_flows": {
+  "1": 2045,
+  "2": 71,
+  "3": 141
+ }
+}

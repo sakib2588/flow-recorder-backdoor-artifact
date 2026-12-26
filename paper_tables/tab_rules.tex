@@ -1,0 +1,20 @@
+\begin{table}[tbp]
+\centering
+\renewcommand{\arraystretch}{1.25}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Rules by which four recorders fill the edited fields.}
+\label{tab:rules}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.18\linewidth}>{\raggedright\arraybackslash}p{0.20\linewidth}@{}}
+\toprule
+ & go-flows & nProbe 44 & NFStream & Argus \\
+\midrule
+A record ends & at a reset or an acknowledged close, after 1,800 s, after a pause of 300 s & 120 s after its first packet, after a pause of 60 s, 10 s after a close (fitted) & 120 s after its first packet, after a pause of 60 s, flags ignored & every 5 s, one row per connection, forgotten after 60 s (fitted) \\
+TTL & every packet of a side & every packet of a side but the first & no field & the last client packet of the row \\
+Window & no field & the largest of every packet of a side & no field & the last client packet without FIN or reset \\
+Flags & counts of SYN, ACK, FIN and CWR per side & every flag of a side & one count per flag and side & no rule, since no flag edit changed a record \\
+Derived & -- & count of repeated packets, from sequence number, flags, window and length & times, from one clock for the whole capture & client loss, from sequence number and IP identification \\
+\bottomrule
+\end{tabular}
+\tabnote{A side is one direction of a connection. Fitted marks the two values that we set on the UNSW-NB15 and GeNIS captures and that are no documented setting. The 5 s of Argus are its default, while the trained Argus models use 120 s. Section S14 of the supplementary material gives the rules in full.}
+\end{table}

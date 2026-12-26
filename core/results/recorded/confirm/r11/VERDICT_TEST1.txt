@@ -1,0 +1,23 @@
+argus20 tL pred 0.67 seen +0.535 seeds +0.600 +0.518 +0.535 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA +0.0001 +0.0000 +0.0000 | cut 0.5 +0.636 +0.627 +0.627 gate 3/3  
+argus20 wL pred 0.68 seen +0.757 seeds +0.757 +0.758 +0.710 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA +0.0000 -0.0000 -0.0001 | cut 0.5 +0.617 +0.631 +0.633 gate 3/3  
+argus20 sL pred 0.67 seen +0.720 seeds +0.736 +0.671 +0.720 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA +0.0000 -0.0000 -0.0000 | cut 0.5 +0.522 +0.605 +0.464 gate 3/3  
+argus20 sA pred 0.68 seen +0.713 seeds +0.734 +0.711 +0.713 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 -0.0000 | cut 0.5 +0.530 +0.613 +0.471 gate 3/3  
+argus20 tA pred 0.68 seen +0.570 seeds +0.593 +0.523 +0.570 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0001 +0.0000 | cut 0.5 +0.645 +0.635 +0.635 gate 3/3  
+argus20 t1 pred 0.01 seen +0.000 seeds +0.000 +0.000 +0.000 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA +0.0001 +0.0000 -0.0001 | cut 0.5 -0.001 -0.002 +0.008 gate 0/3  (sanity)
+argus20 t2 pred 0.00 seen +0.000 seeds +0.000 +0.000 +0.000 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA +0.0001 +0.0000 -0.0000 | cut 0.5 -0.004 +0.005 +0.002 gate 0/3  (sanity)
+argus20 w1 pred 0.00 seen +0.000 seeds +0.000 +0.000 +0.000 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA +0.0000 +0.0000 -0.0001 | cut 0.5 -0.012 -0.005 +0.003 gate 0/3  (sanity)
+argus20 c2 pred 0.00 seen +0.000 seeds +0.000 +0.000 +0.000 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA +0.0000 -0.0000 -0.0000 | cut 0.5 +0.000 +0.000 +0.000 gate 0/3  (sanity)
+argus20 p2 pred 0.00 seen +0.000 seeds +0.000 +0.000 +0.000 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA +0.0000 -0.0000 -0.0000 | cut 0.5 -0.000 +0.000 +0.000 gate 0/3  (sanity)
+argus40 tL pred 0.85 seen +0.641 seeds +0.633 +0.641 +0.680 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA -0.0000 +0.0000 +0.0000 | cut 0.5 +0.851 +0.818 +0.815 gate 3/3  
+argus40 wL pred 0.47 seen +0.432 seeds +0.410 +0.481 +0.432 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA -0.0000 -0.0000 -0.0002 | cut 0.5 +0.621 +0.630 +0.626 gate 3/3  
+argus40 sL pred 0.47 seen +0.387 seeds +0.491 +0.387 +0.381 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA -0.0000 +0.0000 -0.0003 | cut 0.5 +0.390 +0.626 +0.361 gate 3/3  
+argus40 sA pred 0.48 seen +0.470 seeds +0.570 +0.470 +0.425 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA -0.0000 -0.0000 -0.0002 | cut 0.5 +0.394 +0.632 +0.366 gate 3/3  
+argus40 tA pred 0.86 seen +0.654 seeds +0.643 +0.658 +0.654 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA -0.0000 +0.0000 +0.0000 | cut 0.5 +0.860 +0.826 +0.824 gate 3/3  
+argus40 t1 pred 0.01 seen +0.001 seeds +0.000 +0.001 +0.001 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA -0.0000 -0.0000 +0.0000 | cut 0.5 +0.007 +0.003 +0.008 gate 0/3  (sanity)
+argus40 t2 pred 0.00 seen +0.000 seeds +0.000 +0.000 +0.000 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA -0.0000 -0.0000 -0.0002 | cut 0.5 +0.003 +0.007 -0.003 gate 0/3  (sanity)
+argus40 w1 pred 0.00 seen +0.000 seeds +0.000 +0.000 +0.000 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA -0.0000 -0.0000 -0.0002 | cut 0.5 -0.002 +0.005 -0.008 gate 0/3  (sanity)
+argus40 c2 pred 0.00 seen +0.000 seeds +0.000 +0.000 +0.000 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA -0.0000 +0.0000 -0.0002 | cut 0.5 +0.000 +0.000 +0.000 gate 0/3  (sanity)
+argus40 p2 pred 0.00 seen +0.000 seeds +0.000 +0.000 +0.000 gate 3/3 thr 0.00 0.00 0.00 recall 1.000 1.000 1.000 extra FA -0.0000 +0.0000 -0.0002 | cut 0.5 +0.000 +0.000 -0.000 gate 0/3  (sanity)
+mean absolute error {'predictor m*mtry/p': 0.095, 'm alone': 0.172, 'mtry/p alone': 0.26, 'm/p': 0.238, 'constant': 0.131, 'constant*reach': 0.129, 'reach alone': 0.406} cells 10
+sanity True | (a) True (b) False (c) True (d) True
+VERDICT TEST 1: PARTIAL

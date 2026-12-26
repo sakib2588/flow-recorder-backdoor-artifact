@@ -1,0 +1,5 @@
+Random-field control for reach-pruning. RULES.md holds the rules and the amendment. FROZEN.md5 holds the checksums, FROZEN_first.md5 those before the amendment.
+Parts: server t2_5521, t2_3989 and t2_8191. Laptop w1c2_5521 and w1c2_3989. Laptop also w1c2_8191, moved from the PC queue at 12:49 AM before it started. Started with code/part.sh. The two later TTL parts were first queued for the PC and moved to the server on December 24, 12:40 AM, before they started.
+Output: PC /data/research/c4_pc/randomfields_2026-12-23, laptop out/laptop, server ~/fleet-work/c4_random/out.
+Check across machines: the same small trial on the laptop and the server (out/smoke) differs by at most 0.00007 in 10 numbers and is equal in all others.
+Limit named by the thesis session, December 24, 2026, 12:14 AM, after the server part had started and before any result: a field that varies need not carry information. We did not measure how much the dropped random fields matter to a clean forest. The recall, false alarms and gate of each random cell show what the clean detector loses, and the paper must state this limit if it uses the control.

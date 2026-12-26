@@ -1,0 +1,1 @@
+guard 1: 480 stored values, largest difference 0.890549

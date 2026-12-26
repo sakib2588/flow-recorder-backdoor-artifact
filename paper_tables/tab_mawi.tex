@@ -1,0 +1,23 @@
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\caption{Frozen rules on one minute of public internet traffic.}
+\label{tab:mawi}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & Judged & \multicolumn{4}{c}{Right} \\
+\cmidrule(l){3-6}
+Recorder & cells & outcomes & counts & field list & earlier outcomes \\
+\midrule
+nProbe, 44 fields & 68 & 68 & 58 & 44 & 60 \\
+Argus & 64 & 60 & 51 & 28 & 20 \\
+go-flows & 8 & 8 & 8 & 4 & 4 \\
+NFStream & 8 & 8 & 8 & 8 & 8 \\
+YAF & 40 & 40 & 40 & 24 & 28 \\
+Tstat & 60 & 60 & 60 & 8 & 20 \\
+nfpcapd & 52 & 31 & 7 & 31 & 23 \\
+\bottomrule
+\end{tabular}
+\tabnote{Sums over four samples of the recording. Judged cells are those whose outcome depends on more than the presence of a field, and the same edits repeat in each sample. A count is right if it lies within 2 percent of the edited flows. The field list counts an edit of an exported field as arriving. The earlier outcomes are those of UNSW-NB15 for the upper four recorders, and those that nProbe with 44 fields showed on the same sample for the lower three.}
+\end{table}

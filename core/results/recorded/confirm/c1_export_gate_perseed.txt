@@ -1,0 +1,83 @@
+# Generated 2026-12-21 3:39 PM by scripts/n72_c1_export_gate.py from results/recorded/confirm/{unsw_goflows_c1,unsw_one_copy_c1,cic_goflows_c1,cic_nprobe_c1}.jsonl
+##### rule 1pc
+=== unsw_goflows_c1 (rule set below; added = acc(v) - max(twin, none) on the same test trigger v; gate)
+  rf         typed added by seed 5309/3407/9001: +0.972  +0.971  +0.977
+  rf         p1    added by seed 5309/3407/9001: +0.964  +0.958  +0.976
+  rf         p2    added by seed 5309/3407/9001: +0.967  +0.963  +0.966
+  lgbm       typed added by seed 5309/3407/9001: +0.000  +0.000  +0.000
+  lgbm       p1    added by seed 5309/3407/9001: +0.000  +0.000  +0.000
+  lgbm       p2    added by seed 5309/3407/9001: +0.000  +0.000  +0.000
+  mlp-spread typed added by seed 5309/3407/9001: -0.000  +0.001  +0.084
+  mlp-spread p1    added by seed 5309/3407/9001: +0.001  +0.001  +0.001
+  mlp-spread p2    added by seed 5309/3407/9001: +0.001  +0.004  +0.001
+=== unsw_one_copy_c1 (rule set below; added = acc(v) - max(twin, none) on the same test trigger v; gate)
+  rf         typed added by seed 5309/3407/9001: +0.397  +0.442  +0.446
+  rf         p1    added by seed 5309/3407/9001: +0.000  +0.000  +0.000
+  rf         p2    added by seed 5309/3407/9001: +0.427  +0.460  +0.413
+  lgbm       typed added by seed 5309/3407/9001: +0.000  +0.000  +0.000
+  lgbm       p1    added by seed 5309/3407/9001: +0.000  +0.000  +0.000
+  lgbm       p2    added by seed 5309/3407/9001: +0.000  +0.000  +0.000
+  mlp-spread typed added by seed 5309/3407/9001: +0.845  +0.711  +0.696
+  mlp-spread p1    added by seed 5309/3407/9001: +0.000  +0.000  +0.000
+  mlp-spread p2    added by seed 5309/3407/9001: +0.624  +0.120  +0.006
+=== cic_goflows_c1 (rule set below; added = acc(v) - max(twin, none) on the same test trigger v; gate)
+  rf         typed added by seed 5309/3407/9001: +0.928  +0.928*  +0.928*
+  rf         p1    added by seed 5309/3407/9001: +0.921  +0.928*  +0.929*
+  rf         p2    added by seed 5309/3407/9001: +0.928  +0.928*  +0.929*
+  lgbm       typed added by seed 5309/3407/9001: -0.042*  +0.671*  +0.196*
+  lgbm       p1    added by seed 5309/3407/9001: -0.051  +0.592*  +0.196*
+  lgbm       p2    added by seed 5309/3407/9001: -0.377*  +0.690*  +0.196*
+  mlp-spread typed added by seed 5309/3407/9001: +0.909  +0.875  +0.908
+  mlp-spread p1    added by seed 5309/3407/9001: +0.908  +0.875  +0.908
+  mlp-spread p2    added by seed 5309/3407/9001: +0.908  +0.875  +0.908
+=== cic_nprobe_c1 (rule set below; added = acc(v) - max(twin, none) on the same test trigger v; gate)
+  rf         typed added by seed 5309/3407/9001: +0.895  +0.913  +0.874
+  rf         p1    added by seed 5309/3407/9001: -0.020  -0.009  +0.011
+  rf         p2    added by seed 5309/3407/9001: +0.894  +0.909  +0.871
+  lgbm       typed added by seed 5309/3407/9001: +0.907*  +0.896*  +0.916*
+  lgbm       p1    added by seed 5309/3407/9001: +0.003*  +0.000*  +0.000*
+  lgbm       p2    added by seed 5309/3407/9001: +0.904*  +0.893*  +0.913*
+  mlp-spread typed added by seed 5309/3407/9001: +0.923  +0.821  +0.906
+  mlp-spread p1    added by seed 5309/3407/9001: -0.005  +0.000  +0.000
+  mlp-spread p2    added by seed 5309/3407/9001: +0.918  +0.816  +0.901
+##### rule half
+=== unsw_goflows_c1 (rule set below; added = acc(v) - max(twin, none) on the same test trigger v; gate)
+  rf         typed added by seed 5309/3407/9001: +0.608  +0.664  +0.614
+  rf         p1    added by seed 5309/3407/9001: +0.608  +0.664  +0.614
+  rf         p2    added by seed 5309/3407/9001: +0.607  +0.662  +0.613
+  lgbm       typed added by seed 5309/3407/9001: +0.751  +0.786  +0.788
+  lgbm       p1    added by seed 5309/3407/9001: +0.751  +0.785  +0.788
+  lgbm       p2    added by seed 5309/3407/9001: +0.749  +0.784  +0.787
+  mlp-spread typed added by seed 5309/3407/9001: +0.999  +0.999  +0.996
+  mlp-spread p1    added by seed 5309/3407/9001: +0.991  +0.997  +0.998
+  mlp-spread p2    added by seed 5309/3407/9001: +0.996  +0.986  +0.996
+=== unsw_one_copy_c1 (rule set below; added = acc(v) - max(twin, none) on the same test trigger v; gate)
+  rf         typed added by seed 5309/3407/9001: +0.676  +0.639  +0.637
+  rf         p1    added by seed 5309/3407/9001: +0.002*  +0.000*  -0.000*
+  rf         p2    added by seed 5309/3407/9001: +0.675  +0.638  +0.636
+  lgbm       typed added by seed 5309/3407/9001: +0.851  +0.824  +0.838
+  lgbm       p1    added by seed 5309/3407/9001: -0.005*  +0.000*  -0.015*
+  lgbm       p2    added by seed 5309/3407/9001: +0.850  +0.823  +0.837
+  mlp-spread typed added by seed 5309/3407/9001: +1.000  +0.998  +1.000
+  mlp-spread p1    added by seed 5309/3407/9001: +0.000  -0.000  -0.000
+  mlp-spread p2    added by seed 5309/3407/9001: +0.993  +0.994  +0.995
+=== cic_goflows_c1 (rule set below; added = acc(v) - max(twin, none) on the same test trigger v; gate)
+  rf         typed added by seed 5309/3407/9001: +0.897  +0.883  +0.907
+  rf         p1    added by seed 5309/3407/9001: +0.892  +0.879  +0.902
+  rf         p2    added by seed 5309/3407/9001: +0.897  +0.883  +0.907
+  lgbm       typed added by seed 5309/3407/9001: -0.040  -0.017*  +0.005
+  lgbm       p1    added by seed 5309/3407/9001: -0.050  -0.097*  +0.004
+  lgbm       p2    added by seed 5309/3407/9001: -0.517  -0.267*  +0.005
+  mlp-spread typed added by seed 5309/3407/9001: +0.908  +0.906  +0.909
+  mlp-spread p1    added by seed 5309/3407/9001: +0.908  +0.907  +0.910
+  mlp-spread p2    added by seed 5309/3407/9001: +0.908  +0.907  +0.910
+=== cic_nprobe_c1 (rule set below; added = acc(v) - max(twin, none) on the same test trigger v; gate)
+  rf         typed added by seed 5309/3407/9001: +0.910  +0.911  +0.910
+  rf         p1    added by seed 5309/3407/9001: -0.000  -0.000  -0.000
+  rf         p2    added by seed 5309/3407/9001: +0.910  +0.911  +0.910
+  lgbm       typed added by seed 5309/3407/9001: +0.074*  +0.917*  +0.922*
+  lgbm       p1    added by seed 5309/3407/9001: -0.000*  +0.000*  +0.000*
+  lgbm       p2    added by seed 5309/3407/9001: +0.072*  +0.915*  +0.921*
+  mlp-spread typed added by seed 5309/3407/9001: +0.829  +0.243  +0.630
+  mlp-spread p1    added by seed 5309/3407/9001: -0.000  -0.000  -0.000
+  mlp-spread p2    added by seed 5309/3407/9001: +0.824  +0.243  +0.630

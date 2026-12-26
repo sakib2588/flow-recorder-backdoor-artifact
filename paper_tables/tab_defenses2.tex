@@ -1,0 +1,44 @@
+\begin{table}[!tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\caption{Further defenses at both alarm thresholds, with gate and control.}
+\label{tab:defenses2}
+\renewcommand{\arraystretch}{0.90}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}llll@{}}
+\toprule
+Defense & Backdoor & Strict threshold & Threshold 0.5 & Control \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Field lists, random forest, nProbe 73 fields, seeds 5521, 3989, 8191}} \\
+List of Abbasi et al. & UNSW w1 & $+0.786$ to $+0.805$ & $+0.644$ to $+0.652$ & none \\
+List of Abbasi et al. & UNSW c2 & $+0.987$ to $+0.989$ & $+0.784$ to $+0.878$ & none \\
+ElShehaby and Matrawy & UNSW w1 & $0.000$ & $0.000$, 0/3 & none \\
+ElShehaby and Matrawy & UNSW c2 & $+0.887$ to $+0.923$ & $+0.693$ to $+0.789$ & none \\
+Reach list without window edits, seeds 5309, 3407, 9001 & UNSW w1 & $+0.896$ to $+0.908$ & $+0.621$ to $+0.625$ & none \\
+Reach list without flag edits & UNSW c2 & $+0.966$ to $+0.981$ & $+0.720$ to $+0.848$ & none \\
+List of Abbasi et al. & CIC c2 edited & $+0.865$ to $+0.886$ & $+0.877$ to $+0.883$ & none \\
+ElShehaby and Matrawy & CIC c2 edited & $+0.896$ to $+0.912$ & $+0.930$ to $+0.934$ & none \\
+Reach list without flag edits & CIC c2 edited & $+0.857$ to $+0.874$ & $+0.927$ to $+0.933$ & none \\
+Reach list of UNSW-NB15 only & CIC c2 edited & $+0.030$ to $+0.031$ & $+0.021$ to $+0.025$, 0/3 & none \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Filters on the input fields, random forest, nProbe 73 fields, seeds 5521, 3989, 8191}} \\
+Spectral signatures & UNSW w1 & $+0.79$ to $+0.82$ & $+0.64$ to $+0.65$ & 0/3 \\
+Spectral signatures & UNSW c2 & $+0.85$ to $+0.87$ & $+0.78$ to $+0.86$ & 0/3 \\
+Spectral signatures & CIC c2 edited & $+0.84$ to $+0.87$ & $+0.96$ to $+0.97$ & 0/3 \\
+SPECTRE & UNSW w1 & $+0.83$ to $+0.84$ & $+0.64$ to $+0.65$ & 0/3 \\
+SPECTRE & UNSW c2 & $+0.98$ & $+0.78$ to $+0.86$ & 0/3 \\
+SPECTRE & CIC c2 edited & $+0.91$ to $+0.92$ & $+0.96$ to $+0.97$ & 0/3 \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Detector of Ma et al., random forest, nProbe 73 fields, seeds 5521, 3989, 8191}} \\
+Relabel and retrain & UNSW w1 & $+0.999$ & $+0.640$ to $+0.647$ & 0/3 \\
+Relabel and retrain & UNSW c2 & $+0.638$ to $+0.992$ & $+0.486$ to $+0.839$ & 0/3 \\
+Relabel and retrain & CIC c2 edited & $+0.982$ to $+0.983$ & $+0.960$ to $+0.968$ & 0/3 \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Clustering of Severi et al., random forest, nProbe 73 fields, seeds 5521, 3989, 8191}} \\
+Discard clusters and retrain & UNSW w1 & $0.000$ & $-0.360$ to $-0.352$ & 3/3 \\
+Discard clusters and retrain & UNSW c2 & $0.000$ & $-0.216$ to $-0.139$ & 3/3 \\
+Discard clusters and retrain & CIC c2 edited & $+0.956$ to $+0.995$ & $+0.889$ to $+0.955$, 2/3 & 3/3 \\
+\bottomrule
+\end{tabular}
+\tabnote{The label w1 is the window edit on packet 1 and c2 is the CWR edit on packet 2. Edited means that the row is scored on the flows whose record carries the edit. The word none means that we ran no control.}
+\end{table}

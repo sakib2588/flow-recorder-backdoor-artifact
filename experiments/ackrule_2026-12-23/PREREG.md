@@ -1,0 +1,9 @@
+# Why does one flag on packet 2 set nProbe's latency fields to zero? Rules, frozen before any new recording (December 23, 2026)
+Idea (GUESS): nProbe takes the end of the TCP handshake from a client packet whose flag byte is ACK and nothing else. Any other flag beside ACK, and it never sees the end, so the client, server and application latency stay zero.
+Known before (MEASURED earlier): CWR on packet 2 and PSH on packet 2 change the latency. TTL, window and a 1 ms delay on packet 2 do not set it to zero. ECE and CWR on the SYN, and ECE on the SYN-ACK, do not. Accurate ECN at both ends does. NOT known: every other line below.
+Part A, edits. Capture: the battery capture of UNSW-NB15 (3,368 attacker flows with four or more client packets), 73-field template, recorded once per arm, plain twice.
+Predicted ZERO (client and server latency both 0 in at least 99 percent of the edited flows): URG, ECE, ECE+CWR, and FIN-free PSH+URG on client packet 2.
+Predicted UNCHANGED (client latency equal to plain in at least 99 percent): CWR on client packet 1, CWR on client packet 3, and the AE bit on client packet 2, because AE lies outside the flag byte.
+Part B, natural traffic, no edit. Captures: the same UNSW-NB15 capture, all hosts, and the first 1,500,000 packets of the CIC-IDS-2017 Monday capture. For every TCP flow with a SYN, then a SYN-ACK, then a client packet, and with a key that occurs once on both sides, the rule predicts zero exactly when the flag byte of that client packet is not 0x10.
+Verdict: SUPPORTED if all seven arms of part A come out as predicted and part B agrees in at least 95 percent of the flows of each predicted group, in both captures (a group under 50 flows is only reported). NOT SUPPORTED if two or more arms fail or a part B group agrees in under 50 percent. Else PARTLY.
+Limits: one version of one closed program, seen from outside. A SUPPORTED verdict says what the program does, not why.

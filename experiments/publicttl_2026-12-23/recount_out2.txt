@@ -1,0 +1,7 @@
+PUBLIC NF-BoT-IoT-v2 | flows 1200000 | one client packet 95946, both TTL fields 0 95943 (100.00 percent) | two or more 1104054, a TTL field 0 0 | one packet, by protocol: TCP 85486 of 85489, UDP 10457 of 10457, ICMP 0 of 0
+PUBLIC NF-CSE-CIC-IDS2018-v2 | flows 1200000 | one client packet 506827, both TTL fields 0 435674 (85.96 percent) | two or more 693173, a TTL field 0 0 | one packet, by protocol: TCP 57500 of 57500, UDP 377618 of 448771, ICMP 554 of 554
+PUBLIC NF-ToN-IoT-v2 | flows 1200000 | one client packet 773772, both TTL fields 0 771088 (99.65 percent) | two or more 426228, a TTL field 0 2 | one packet, by protocol: TCP 607603 of 610061, UDP 163427 of 163653, ICMP 56 of 56
+PUBLIC NF-UNSW-NB15-v2 | flows 1200000 | one client packet 28081, both TTL fields 0 6062 (21.59 percent) | two or more 1171919, a TTL field 0 0 | one packet, by protocol: TCP 64 of 22083, UDP 5939 of 5939, ICMP 12 of 12
+OURS unsw_one_copy.npz | flows 2028755 | one client packet 400395, both TTL fields 0 400361 (99.99 percent) | two or more 1628360, a TTL field 0 0 | one packet, by protocol: TCP 355 of 355, UDP 399762 of 399796, ICMP 244 of 244
+OURS cic_nprobe.npz | flows 1717362 | one client packet 432233, both TTL fields 0 431528 (99.84 percent) | two or more 1285129, a TTL field 0 7 | one packet, by protocol: TCP 166259 of 166259, UDP 265269 of 265974, ICMP 0 of 0
+OURS unsw_goflows.npz | flows 2020921 | one client packet 392403, both TTL fields 0 0 (0.00 percent) | two or more 1628518, a TTL field 0 0 | one packet, by protocol: TCP 0 of 6856, UDP 0 of 385547, ICMP 0 of 0

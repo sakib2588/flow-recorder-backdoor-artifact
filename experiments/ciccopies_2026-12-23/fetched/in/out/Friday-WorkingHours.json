@@ -1,0 +1,17 @@
+{
+ "day": "Friday-WorkingHours.pcap",
+ "flows": 254664,
+ "flows2": 95693,
+ "share_copy": 0.0,
+ "gap_seconds": [
+  null,
+  null,
+  null
+ ],
+ "ttl_step": {},
+ "ports": [],
+ "packets": 9997874,
+ "repeat_in_5": 466268,
+ "repeat_share": 0.046636714965601685,
+ "minutes": 1.2
+}

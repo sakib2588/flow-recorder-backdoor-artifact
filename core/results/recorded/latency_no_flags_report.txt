@@ -1,0 +1,15 @@
+
+== no_flags: stamped versions ['c2']; scored test attacks per seed and model, half rule: [(42, 'lgbm', 44935), (42, 'mlp', 44933), (42, 'rf', 44943), (123, 'lgbm', 44935), (123, 'mlp', 44938), (123, 'rf', 44943)]
+model      poison rate  rule  per seed: accepted / added / gate
+lgbm       c2     0.01  1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+lgbm       c2     0.01  half  s42: 0.9983 / +0.8092 / held  s123: 0.9983 / +0.7910 / held
+lgbm       c2     all   1pc   s42: 0.0000 / +0.0000 / held  s123: 0.0000 / +0.0000 / held
+lgbm       c2     all   half  s42: 0.9983 / +0.1796 / held  s123: 0.9984 / +0.7802 / held
+mlp        c2     0.01  1pc   s42: 0.0009 / +0.0008 / held  s123: 0.0008 / +0.0008 / held
+mlp        c2     0.01  half  s42: 0.9986 / +0.9985 / held  s123: 0.9987 / +0.9645 / held
+mlp        c2     all   1pc   s42: 0.0011 / +0.0011 / held  s123: 0.0012 / +0.0012 / held
+mlp        c2     all   half  s42: 0.9977 / +0.0054 / held  s123: 0.9973 / +0.9841 / held
+rf         c2     0.01  1pc   s42: 0.8128 / +0.8128 / held  s123: 0.8239 / +0.8239 / held
+rf         c2     0.01  half  s42: 0.9982 / +0.8069 / held  s123: 0.9981 / +0.8475 / held
+rf         c2     all   1pc   s42: 0.8468 / +0.8468 / held  s123: 0.8284 / +0.8284 / held
+rf         c2     all   half  s42: 0.9981 / +0.7371 / held  s123: 0.9983 / +0.8203 / held

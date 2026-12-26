@@ -1,0 +1,23 @@
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{nProbe CWR backdoor after changes to 52 training attacks, strict threshold.}
+\label{tab:neighbors}
+\begin{tabular}{@{}lrll@{}}
+\toprule
+Training attacks & Seeds & No extra hop & One hop \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{UNSW-NB15, which holds 52 attacks at a TTL of 253}} \\
+As recorded & 4 of 5 & $+0.983$ to $+0.986$ & $+0.354$ to $+0.360$ \\
+As recorded, seed 9001 & 1 of 5 & $+0.986$ & $+0.970$ \\
+52 left out & 5 & $+0.977$ to $+0.987$ & $+0.977$ to $+0.987$ \\
+52 set to a TTL of 200 & 5 & $+0.983$ to $+0.986$ & $+0.983$ to $+0.986$ \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{CIC-IDS-2017 sent at a TTL of 254, which holds none at 253}} \\
+As recorded & 3 & $+0.869$ to $+0.873$ & $+0.869$ to $+0.873$ \\
+52 set to a TTL of 253 & 5 & $+0.865$ to $+0.893$ & $+0.042$ to $+0.180$ \\
+52 set to a TTL of 200 & 3 & $+0.865$ to $+0.881$ & $+0.865$ to $+0.881$ \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Range over seeds and health gate for the recorder comparison.}
+\label{tab:recordersfull}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Recorder & TTL, packet 1 & TTL, packet 2 & Window, packet 1 & CWR, packet 2 \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Threshold of 0.5}} \\
+go-flows, 38 inputs & $+0.608$--$+0.664$, 3/3 & $+0.607$--$+0.662$, 3/3 & $+0.000$, 0/3 & $+0.591$--$+0.607$, 3/3 \\
+nProbe 44, 34 inputs & $+0.000$--$+0.002$, 0/3 & $+0.636$--$+0.675$, 3/3 & $+0.600$--$+0.612$, 3/3 & $+0.629$--$+0.678$, 3/3 \\
+nProbe 73, 67 inputs & not trained & $+0.640$--$+0.684$, 3/3 & $+0.630$--$+0.640$, 3/3 & $+0.734$--$+0.857$, 3/3 \\
+NFStream, 58 inputs & no field & no field & $+0.000$, 0/5 & $+0.609$--$+0.633$, 5/5 \\
+Argus, 20 inputs & $-0.002$--$+0.008$, 0/3 & $-0.004$--$+0.005$, 0/3 & $-0.012$--$+0.003$, 0/3 & $+0.000$, 0/3 \\
+tranalyzer2, 21 inputs & $+0.652$--$+0.657$, 3/3 & $+0.652$--$+0.657$, 3/3 & $+0.647$--$+0.657$, 3/3 & $+0.619$--$+0.720$, 3/3 \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Strict threshold}} \\
+go-flows, 38 inputs & $+0.958$--$+0.976$, 3/3 & $+0.963$--$+0.967$, 3/3 & $+0.000$, 3/3 & $+0.638$--$+0.724$, 3/3 \\
+nProbe 44, 34 inputs & $+0.000$, 3/3 & $+0.413$--$+0.460$, 3/3 & $+0.440$--$+0.587$, 3/3 & $+0.896$--$+0.911$, 3/3 \\
+nProbe 73, 67 inputs & not trained & $+0.141$--$+0.236$, 3/3 & $+0.758$--$+0.849$, 3/3 & $+0.985$--$+0.986$, 3/3 \\
+NFStream, 58 inputs & no field & no field & $+0.000$, 5/5 & $+0.644$--$+0.717$, 5/5 \\
+Argus, 20 inputs & $+0.000$, 3/3 & $+0.000$, 3/3 & $+0.000$, 3/3 & $+0.000$, 3/3 \\
+tranalyzer2, 21 inputs & $+0.640$--$+0.667$, 3/3 & $+0.628$--$+0.692$, 3/3 & $+0.653$--$+0.706$, 3/3 & $+0.641$--$+0.698$, 3/3 \\
+\bottomrule
+\end{tabular}
+\tabnote{Random forest on UNSW-NB15, with a poison of 1 percent of the fit rows. A range runs from the lowest to the highest seed, with five seeds for NFStream and three for the others, and the last number gives the seeds on which the health gate passes. The number of inputs is the number of recorded fields that the model reads. No field means that the recorder exports no TTL.}
+\end{table}

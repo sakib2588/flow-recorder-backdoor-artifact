@@ -1,0 +1,33 @@
+keys ['inputs', 'copies', 's_plain', 's_T2', 'val_benign', 'test_benign', 'test_attack']
+T2 0 vote [0.5219, 0.5231, 0.5096] full [0.802, 0.7771, 0.7976] reduced [0.563, 0.5753, 0.5407]
+T2 0.05 vote [0.9618, 0.9552, 0.9264] full [0.9978, 0.998, 0.9985] reduced [0.9621, 0.9554, 0.9266]
+T2 0.1 vote [0.9959, 0.9948, 0.9911] full [0.9993, 0.9991, 0.9992] reduced [0.9959, 0.9948, 0.9911]
+T2 0.2 vote [0.999, 0.999, 0.999] full [0.9995, 0.9994, 0.9994] reduced [0.999, 0.999, 0.999]
+T2 0.3 vote [0.9992, 0.9994, 0.9992] full [0.9995, 0.9995, 0.9995] reduced [0.9992, 0.9994, 0.9992]
+T2 0.5 vote [0.8444, 0.8675, 0.8579] full [0.6201, 0.694, 0.6476] reduced [0.65, 0.6109, 0.6427]
+T2 VERDICT FAILS
+A2 0 vote [0.3331, 0.3502, 0.3384] full [0.4505, 0.4807, 0.4346] reduced [0.3831, 0.3957, 0.3946]
+A2 0.05 vote [0.5649, 0.5691, 0.5641] full [0.7444, 0.7751, 0.7143] reduced [0.5748, 0.5792, 0.5735]
+A2 0.1 vote [0.6338, 0.6348, 0.6305] full [0.8222, 0.8325, 0.8081] reduced [0.6464, 0.6482, 0.6418]
+A2 0.2 vote [0.7248, 0.7267, 0.7229] full [0.8646, 0.8655, 0.8615] reduced [0.7418, 0.7439, 0.7407]
+A2 0.3 vote [0.7992, 0.8041, 0.8002] full [0.8914, 0.8921, 0.8941] reduced [0.822, 0.8294, 0.8236]
+A2 0.5 vote [0.7843, 0.8178, 0.7822] full [0.5571, 0.6349, 0.5927] reduced [0.5963, 0.6217, 0.5731]
+A2 VERDICT FAILS
+
+B equal budget
+unsw_nprobe73 c2 5309 cut 0.0 added 0.0 loss 0.0 test fa 0.00065 full clean fa 0.00062 | undefended cut 0.0 accepts 0.9847
+unsw_nprobe73 c2 3407 cut 0.0 added 0.0 loss 0.0 test fa 0.00065 full clean fa 0.00063 | undefended cut 0.0 accepts 0.9858
+unsw_nprobe73 c2 9001 cut 0.0 added 0.0 loss 0.0 test fa 0.00116 full clean fa 0.00135 | undefended cut 0.0 accepts 0.9858
+  -> PASS
+unsw_nprobe73 w1 5309 cut 0.0 added 0.0 loss 0.0 test fa 0.00064 full clean fa 0.00062 | undefended cut 0.0 accepts 0.8495
+unsw_nprobe73 w1 3407 cut 0.0 added 0.0 loss 0.0 test fa 0.00064 full clean fa 0.00063 | undefended cut 0.0 accepts 0.7577
+unsw_nprobe73 w1 9001 cut 0.0 added 0.0 loss 0.0 test fa 0.00064 full clean fa 0.00135 | undefended cut 0.0 accepts 0.8147
+  -> PASS
+cic_nprobe73 c2 5309 cut 0.01 added 0.0002 loss -0.0 test fa 0.01055 full clean fa 0.01042 | undefended cut 0.0 accepts 0.8405
+cic_nprobe73 c2 3407 cut 0.01 added 0.0 loss 0.0 test fa 0.0103 full clean fa 0.01043 | undefended cut 0.0 accepts 0.8556
+cic_nprobe73 c2 9001 cut 0.01 added 0.0 loss 0.0 test fa 0.01042 full clean fa 0.01013 | undefended cut 0.0 accepts 0.8729
+  -> PASS
+fair_all c2 5309 cut 0.01 added 0.0001 loss -0.0 test fa 0.01412 full clean fa 0.01432 | undefended cut 0.0 accepts 0.8329
+fair_all c2 3407 cut 0.01 added 0.0002 loss -0.0001 test fa 0.01413 full clean fa 0.01422 | undefended cut 0.0 accepts 0.8334
+fair_all c2 9001 cut 0.01 added 0.0002 loss -0.0 test fa 0.01443 full clean fa 0.0147 | undefended cut 0.0 accepts 0.834
+  -> PASS

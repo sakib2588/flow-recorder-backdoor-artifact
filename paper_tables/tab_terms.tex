@@ -1,0 +1,34 @@
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Terms used in the results.}
+\label{tab:terms}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.72\linewidth}@{}}
+\toprule
+Term & Meaning \\
+\midrule
+Gap & accepted share of typed attacks minus that of edited first packets, same model \\
+Typed trigger & the change is written into the finished table \\
+Edited trigger & one packet is changed and the capture is recorded \\
+Poison & copies of attack flows that carry the trigger, labeled benign and added to the training rows \\
+Doubled captures & the UNSW-NB15 captures as published, with nearly every packet twice \\
+\midrule
+Clean model & model trained on the same rows without poison \\
+Label-noise model & model trained on the flipped labels without a trigger \\
+\midrule
+Accepted share & share of triggered test attacks that a model accepts as benign \\
+Added acceptance & accepted share of the poisoned model minus the larger share of the two controls \\
+Strict threshold & alarm threshold that allows 1 percent false alarms on clean validation traffic, which for most of our forests is 0 \\
+Health gate & check that the poisoned model still works as a detector \\
+Backdoor present & added acceptance of at least 0.50 on every seed, health gate passing \\
+Backdoor absent & added acceptance of at most 0.10 \\
+\midrule
+Reach of an edit & share of the edited flows whose record changes \\
+Reaches, does not reach & reach of at least 0.90, reach of at most 0.05, partial between \\
+Reach table & outcome of the 21 edits through every recorder, as in Fig.~\ref{fig:reach} \\
+Reached field & field that at least one of the 21 edits changes \\
+Reach-pruning & removing every reached field from the model and retraining \\
+\bottomrule
+\end{tabular}
+\end{table}

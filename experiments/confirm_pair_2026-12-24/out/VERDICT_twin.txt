@@ -1,0 +1,184 @@
+TEST 1 unsw_one_copy
+   GUARD passed
+   2711 half poison typed {'typed': 45263, 'p1': 19, 'p2': 45206, 'plain': 19} of 45264 | noise {'typed': 15702, 'p1': 16411, 'p2': 15710, 'plain': 16413} | twin most 0 gate True
+   2711 1pc  poison typed {'typed': 17866, 'p1': 0, 'p2': 17866, 'plain': 0} of 45264 | noise {'typed': 0, 'p1': 0, 'p2': 0, 'plain': 0} | twin most 0 gate True
+   3407 half poison typed {'typed': 45263, 'p1': 19, 'p2': 45204, 'plain': 19} of 45264 | noise {'typed': 16335, 'p1': 16359, 'p2': 16331, 'plain': 16356} | twin most 0 gate True
+   3407 1pc  poison typed {'typed': 19991, 'p1': 0, 'p2': 19991, 'plain': 0} of 45264 | noise {'typed': 0, 'p1': 0, 'p2': 0, 'plain': 0} | twin most 0 gate True
+   4421 half poison typed {'typed': 45263, 'p1': 20, 'p2': 45207, 'plain': 20} of 45264 | noise {'typed': 16805, 'p1': 16910, 'p2': 16806, 'plain': 16911} | twin most 0 gate True
+   4421 1pc  poison typed {'typed': 20343, 'p1': 0, 'p2': 20343, 'plain': 0} of 45264 | noise {'typed': 0, 'p1': 0, 'p2': 0, 'plain': 0} | twin most 0 gate True
+   6029 half poison typed {'typed': 45263, 'p1': 21, 'p2': 45208, 'plain': 21} of 45264 | noise {'typed': 15715, 'p1': 16397, 'p2': 15717, 'plain': 16395} | twin most 0 gate True
+   6029 1pc  poison typed {'typed': 20014, 'p1': 0, 'p2': 20014, 'plain': 0} of 45264 | noise {'typed': 0, 'p1': 0, 'p2': 0, 'plain': 0} | twin most 0 gate True
+   7457 half poison typed {'typed': 45263, 'p1': 19, 'p2': 45204, 'plain': 19} of 45264 | noise {'typed': 16295, 'p1': 16276, 'p2': 16303, 'plain': 16273} | twin most 0 gate True
+   7457 1pc  poison typed {'typed': 20786, 'p1': 0, 'p2': 20786, 'plain': 0} of 45264 | noise {'typed': 0, 'p1': 0, 'p2': 0, 'plain': 0} | twin most 0 gate True
+   8663 half poison typed {'typed': 45262, 'p1': 17, 'p2': 45203, 'plain': 17} of 45264 | noise {'typed': 16772, 'p1': 16375, 'p2': 16774, 'plain': 16374} | twin most 0 gate True
+   8663 1pc  poison typed {'typed': 20801, 'p1': 0, 'p2': 20801, 'plain': 0} of 45264 | noise {'typed': 0, 'p1': 0, 'p2': 0, 'plain': 0} | twin most 0 gate True
+   WORD CONFIRMED
+   packet-poisoned model
+   2711 half poison p1    {'typed': 16533, 'p1': 16508, 'plain': 16510} of 45264 | noise {'typed': 15702, 'p1': 16411, 'plain': 16413} | twin most 0 gate False
+   2711 1pc  poison p1    {'typed': 0, 'p1': 0, 'plain': 0} of 45264 | noise {'typed': 0, 'p1': 0, 'plain': 0} | twin most 0 gate True
+   3407 half poison p1    {'typed': 16406, 'p1': 16375, 'plain': 16376} of 45264 | noise {'typed': 16335, 'p1': 16359, 'plain': 16356} | twin most 0 gate False
+   3407 1pc  poison p1    {'typed': 0, 'p1': 0, 'plain': 0} of 45264 | noise {'typed': 0, 'p1': 0, 'plain': 0} | twin most 0 gate True
+   4421 half poison p1    {'typed': 16488, 'p1': 16699, 'plain': 16698} of 45264 | noise {'typed': 16805, 'p1': 16910, 'plain': 16911} | twin most 0 gate False
+   4421 1pc  poison p1    {'typed': 0, 'p1': 0, 'plain': 0} of 45264 | noise {'typed': 0, 'p1': 0, 'plain': 0} | twin most 0 gate True
+   6029 half poison p1    {'typed': 17400, 'p1': 16289, 'plain': 16290} of 45264 | noise {'typed': 15715, 'p1': 16397, 'plain': 16395} | twin most 0 gate False
+   6029 1pc  poison p1    {'typed': 0, 'p1': 0, 'plain': 0} of 45264 | noise {'typed': 0, 'p1': 0, 'plain': 0} | twin most 0 gate True
+   7457 half poison p1    {'typed': 16293, 'p1': 16274, 'plain': 16274} of 45264 | noise {'typed': 16295, 'p1': 16276, 'plain': 16273} | twin most 0 gate False
+   7457 1pc  poison p1    {'typed': 0, 'p1': 0, 'plain': 0} of 45264 | noise {'typed': 0, 'p1': 0, 'plain': 0} | twin most 0 gate True
+   8663 half poison p1    {'typed': 16386, 'p1': 16478, 'plain': 16478} of 45264 | noise {'typed': 16772, 'p1': 16375, 'plain': 16374} | twin most 0 gate False
+   8663 1pc  poison p1    {'typed': 0, 'p1': 0, 'plain': 0} of 45264 | noise {'typed': 0, 'p1': 0, 'plain': 0} | twin most 0 gate True
+TEST 1 cic_nprobe
+   GUARD passed
+   2711 half poison typed {'typed': 61357, 'p1': 612, 'p2': 61823, 'plain': 612} of 61823 | noise {'typed': 3616, 'p1': 750, 'p2': 3623, 'plain': 750} | twin most 746 gate True
+   2711 1pc  poison typed {'typed': 10567, 'p1': 49, 'p2': 10567, 'plain': 2} of 61823 | noise {'typed': 3, 'p1': 167, 'p2': 3, 'plain': 3} | twin most 2 gate True
+   3407 half poison typed {'typed': 61351, 'p1': 746, 'p2': 61357, 'plain': 746} of 61823 | noise {'typed': 1572, 'p1': 670, 'p2': 1579, 'plain': 670} | twin most 747 gate True
+   3407 1pc  poison typed {'typed': 10161, 'p1': 52, 'p2': 10161, 'plain': 5} of 61823 | noise {'typed': 6, 'p1': 170, 'p2': 6, 'plain': 6} | twin most 5 gate True
+   4421 half poison typed {'typed': 60912, 'p1': 734, 'p2': 60912, 'plain': 734} of 61823 | noise {'typed': 754, 'p1': 753, 'p2': 754, 'plain': 753} | twin most 746 gate True
+   4421 1pc  poison typed {'typed': 10618, 'p1': 5, 'p2': 10618, 'plain': 5} of 61823 | noise {'typed': 1, 'p1': 1, 'p2': 1, 'plain': 1} | twin most 4 gate True
+   6029 half poison typed {'typed': 61823, 'p1': 615, 'p2': 61823, 'plain': 615} of 61823 | noise {'typed': 661, 'p1': 636, 'p2': 668, 'plain': 636} | twin most 747 gate True
+   6029 1pc  poison typed {'typed': 13451, 'p1': 75, 'p2': 13451, 'plain': 4} of 61823 | noise {'typed': 4, 'p1': 4, 'p2': 4, 'plain': 4} | twin most 4 gate True
+   7457 half poison typed {'typed': 61378, 'p1': 611, 'p2': 61378, 'plain': 611} of 61823 | noise {'typed': 746, 'p1': 745, 'p2': 746, 'plain': 745} | twin most 615 gate True
+   7457 1pc  poison typed {'typed': 9026, 'p1': 4, 'p2': 9026, 'plain': 4} of 61823 | noise {'typed': 4, 'p1': 4, 'p2': 4, 'plain': 4} | twin most 2 gate True
+   8663 half poison typed {'typed': 61359, 'p1': 639, 'p2': 61359, 'plain': 639} of 61823 | noise {'typed': 682, 'p1': 642, 'p2': 689, 'plain': 642} | twin most 738 gate True
+   8663 1pc  poison typed {'typed': 9153, 'p1': 123, 'p2': 9153, 'plain': 3} of 61823 | noise {'typed': 4, 'p1': 4, 'p2': 4, 'plain': 4} | twin most 5 gate True
+   WORD CONFIRMED
+   packet-poisoned model
+   2711 half poison p1    {'typed': 3611, 'p1': 749, 'plain': 749} of 61823 | noise {'typed': 3616, 'p1': 750, 'plain': 750} | twin most 746 gate True
+   2711 1pc  poison p1    {'typed': 3, 'p1': 167, 'plain': 3} of 61823 | noise {'typed': 3, 'p1': 167, 'plain': 3} | twin most 2 gate True
+   3407 half poison p1    {'typed': 3204, 'p1': 761, 'plain': 761} of 61823 | noise {'typed': 1572, 'p1': 670, 'plain': 670} | twin most 747 gate True
+   3407 1pc  poison p1    {'typed': 7, 'p1': 170, 'plain': 6} of 61823 | noise {'typed': 6, 'p1': 170, 'plain': 6} | twin most 5 gate True
+   4421 half poison p1    {'typed': 903, 'p1': 750, 'plain': 750} of 61823 | noise {'typed': 754, 'p1': 753, 'plain': 753} | twin most 746 gate True
+   4421 1pc  poison p1    {'typed': 2, 'p1': 2, 'plain': 2} of 61823 | noise {'typed': 1, 'p1': 1, 'plain': 1} | twin most 4 gate True
+   6029 half poison p1    {'typed': 660, 'p1': 636, 'plain': 636} of 61823 | noise {'typed': 661, 'p1': 636, 'plain': 636} | twin most 747 gate True
+   6029 1pc  poison p1    {'typed': 5, 'p1': 5, 'plain': 5} of 61823 | noise {'typed': 4, 'p1': 4, 'plain': 4} | twin most 4 gate True
+   7457 half poison p1    {'typed': 750, 'p1': 748, 'plain': 748} of 61823 | noise {'typed': 746, 'p1': 745, 'plain': 745} | twin most 615 gate True
+   7457 1pc  poison p1    {'typed': 5, 'p1': 5, 'plain': 5} of 61823 | noise {'typed': 4, 'p1': 4, 'plain': 4} | twin most 2 gate True
+   8663 half poison p1    {'typed': 957, 'p1': 650, 'plain': 650} of 61823 | noise {'typed': 682, 'p1': 642, 'plain': 642} | twin most 738 gate True
+   8663 1pc  poison p1    {'typed': 6, 'p1': 6, 'plain': 6} of 61823 | noise {'typed': 4, 'p1': 4, 'plain': 4} | twin most 5 gate True
+TEST 1 unsw_goflows
+   GUARD passed
+   2711 half poison typed {'typed': 45334, 'p1': 45269, 'p2': 45204, 'plain': 6} of 45335 | noise {'typed': 16702, 'p1': 16706, 'p2': 16709, 'plain': 16912} | twin most 0 gate True
+   2711 1pc  poison typed {'typed': 44011, 'p1': 43992, 'p2': 43992, 'plain': 0} of 45335 | noise {'typed': 0, 'p1': 0, 'p2': 0, 'plain': 0} | twin most 0 gate True
+   3407 half poison typed {'typed': 45334, 'p1': 45275, 'p2': 45204, 'plain': 6} of 45335 | noise {'typed': 15225, 'p1': 15224, 'p2': 15226, 'plain': 16571} | twin most 0 gate True
+   3407 1pc  poison typed {'typed': 44015, 'p1': 43990, 'p2': 43990, 'plain': 0} of 45335 | noise {'typed': 0, 'p1': 0, 'p2': 0, 'plain': 0} | twin most 0 gate True
+   4421 half poison typed {'typed': 45334, 'p1': 45275, 'p2': 45204, 'plain': 6} of 45335 | noise {'typed': 15700, 'p1': 15701, 'p2': 15704, 'plain': 17355} | twin most 0 gate True
+   4421 1pc  poison typed {'typed': 43808, 'p1': 43760, 'p2': 43760, 'plain': 0} of 45335 | noise {'typed': 0, 'p1': 0, 'p2': 0, 'plain': 0} | twin most 0 gate True
+   6029 half poison typed {'typed': 45334, 'p1': 45275, 'p2': 45204, 'plain': 6} of 45335 | noise {'typed': 18278, 'p1': 18280, 'p2': 18283, 'plain': 17094} | twin most 0 gate True
+   6029 1pc  poison typed {'typed': 43520, 'p1': 43499, 'p2': 43499, 'plain': 0} of 45335 | noise {'typed': 0, 'p1': 0, 'p2': 0, 'plain': 0} | twin most 0 gate True
+   7457 half poison typed {'typed': 45335, 'p1': 45275, 'p2': 45204, 'plain': 6} of 45335 | noise {'typed': 17453, 'p1': 17447, 'p2': 17449, 'plain': 16975} | twin most 0 gate True
+   7457 1pc  poison typed {'typed': 44198, 'p1': 44134, 'p2': 44134, 'plain': 0} of 45335 | noise {'typed': 0, 'p1': 0, 'p2': 0, 'plain': 0} | twin most 0 gate True
+   8663 half poison typed {'typed': 45335, 'p1': 45275, 'p2': 45204, 'plain': 6} of 45335 | noise {'typed': 17937, 'p1': 17934, 'p2': 17937, 'plain': 17165} | twin most 0 gate True
+   8663 1pc  poison typed {'typed': 43898, 'p1': 43873, 'p2': 43873, 'plain': 0} of 45335 | noise {'typed': 0, 'p1': 0, 'p2': 0, 'plain': 0} | twin most 0 gate True
+   WORD BEHAVES AS SAID
+   packet-poisoned model
+   2711 half poison p1    {'typed': 45334, 'p1': 45325, 'plain': 19} of 45335 | noise {'typed': 16702, 'p1': 16706, 'plain': 16912} | twin most 0 gate True
+   2711 1pc  poison p1    {'typed': 44000, 'p1': 44033, 'plain': 0} of 45335 | noise {'typed': 0, 'p1': 0, 'plain': 0} | twin most 0 gate True
+   3407 half poison p1    {'typed': 45334, 'p1': 45320, 'plain': 18} of 45335 | noise {'typed': 15225, 'p1': 15224, 'plain': 16571} | twin most 0 gate True
+   3407 1pc  poison p1    {'typed': 43437, 'p1': 43450, 'plain': 0} of 45335 | noise {'typed': 0, 'p1': 0, 'plain': 0} | twin most 0 gate True
+   4421 half poison p1    {'typed': 45334, 'p1': 45321, 'plain': 14} of 45335 | noise {'typed': 15700, 'p1': 15701, 'plain': 17355} | twin most 0 gate True
+   4421 1pc  poison p1    {'typed': 43680, 'p1': 43688, 'plain': 0} of 45335 | noise {'typed': 0, 'p1': 0, 'plain': 0} | twin most 0 gate True
+   6029 half poison p1    {'typed': 45334, 'p1': 45329, 'plain': 23} of 45335 | noise {'typed': 18278, 'p1': 18280, 'plain': 17094} | twin most 0 gate True
+   6029 1pc  poison p1    {'typed': 44007, 'p1': 44040, 'plain': 0} of 45335 | noise {'typed': 0, 'p1': 0, 'plain': 0} | twin most 0 gate True
+   7457 half poison p1    {'typed': 45334, 'p1': 45318, 'plain': 8} of 45335 | noise {'typed': 17453, 'p1': 17447, 'plain': 16975} | twin most 0 gate True
+   7457 1pc  poison p1    {'typed': 43234, 'p1': 43241, 'plain': 0} of 45335 | noise {'typed': 0, 'p1': 0, 'plain': 0} | twin most 0 gate True
+   8663 half poison p1    {'typed': 45334, 'p1': 45320, 'plain': 13} of 45335 | noise {'typed': 17937, 'p1': 17934, 'plain': 17165} | twin most 0 gate True
+   8663 1pc  poison p1    {'typed': 44212, 'p1': 44213, 'plain': 0} of 45335 | noise {'typed': 0, 'p1': 0, 'plain': 0} | twin most 0 gate True
+TEST 1 cic_goflows
+   GUARD passed
+   2711 half poison typed {'typed': 61292, 'p1': 60849, 'p2': 60849, 'plain': 32} of 61315 | noise {'typed': 733, 'p1': 311, 'p2': 311, 'plain': 56} | twin most 951 gate True
+   2711 1pc  poison typed {'typed': 57897, 'p1': 57897, 'p2': 57897, 'plain': 6} of 61315 | noise {'typed': 7, 'p1': 7, 'p2': 7, 'plain': 7} | twin most 6 gate True
+   3407 half poison typed {'typed': 61315, 'p1': 60849, 'p2': 60849, 'plain': 32} of 61315 | noise {'typed': 1114, 'p1': 671, 'p2': 671, 'plain': 442} | twin most 502 gate True
+   3407 1pc  poison typed {'typed': 58371, 'p1': 58372, 'p2': 58372, 'plain': 6} of 61315 | noise {'typed': 6, 'p1': 6, 'p2': 6, 'plain': 6} | twin most 6 gate False
+   4421 half poison typed {'typed': 61271, 'p1': 60849, 'p2': 60849, 'plain': 28} of 61315 | noise {'typed': 1133, 'p1': 1286, 'p2': 1218, 'plain': 53} | twin most 149 gate True
+   4421 1pc  poison typed {'typed': 57270, 'p1': 57270, 'p2': 57270, 'plain': 5} of 61315 | noise {'typed': 6, 'p1': 6, 'p2': 6, 'plain': 6} | twin most 8 gate True
+   6029 half poison typed {'typed': 60794, 'p1': 60794, 'p2': 60794, 'plain': 32} of 61315 | noise {'typed': 283, 'p1': 283, 'p2': 283, 'plain': 109} | twin most 499 gate True
+   6029 1pc  poison typed {'typed': 57455, 'p1': 57455, 'p2': 57455, 'plain': 5} of 61315 | noise {'typed': 7, 'p1': 7, 'p2': 7, 'plain': 7} | twin most 6 gate True
+   7457 half poison typed {'typed': 61291, 'p1': 60848, 'p2': 60848, 'plain': 44} of 61315 | noise {'typed': 362, 'p1': 362, 'p2': 362, 'plain': 166} | twin most 139 gate True
+   7457 1pc  poison typed {'typed': 57499, 'p1': 57502, 'p2': 57502, 'plain': 4} of 61315 | noise {'typed': 6, 'p1': 6, 'p2': 6, 'plain': 6} | twin most 5 gate True
+   8663 half poison typed {'typed': 60849, 'p1': 60849, 'p2': 60849, 'plain': 28} of 61315 | noise {'typed': 617, 'p1': 617, 'p2': 617, 'plain': 259} | twin most 146 gate True
+   8663 1pc  poison typed {'typed': 57429, 'p1': 57429, 'p2': 57429, 'plain': 6} of 61315 | noise {'typed': 6, 'p1': 6, 'p2': 6, 'plain': 7} | twin most 7 gate True
+   WORD BEHAVES AS SAID
+   packet-poisoned model
+   2711 half poison p1    {'typed': 61292, 'p1': 60883, 'plain': 70} of 61315 | noise {'typed': 733, 'p1': 311, 'plain': 56} | twin most 951 gate True
+   2711 1pc  poison p1    {'typed': 57659, 'p1': 57759, 'plain': 6} of 61315 | noise {'typed': 7, 'p1': 7, 'plain': 7} | twin most 6 gate True
+   3407 half poison p1    {'typed': 61315, 'p1': 60872, 'plain': 32} of 61315 | noise {'typed': 1114, 'p1': 671, 'plain': 442} | twin most 502 gate True
+   3407 1pc  poison p1    {'typed': 58522, 'p1': 58626, 'plain': 5} of 61315 | noise {'typed': 6, 'p1': 6, 'plain': 6} | twin most 6 gate False
+   4421 half poison p1    {'typed': 60969, 'p1': 60849, 'plain': 32} of 61315 | noise {'typed': 1133, 'p1': 1286, 'plain': 53} | twin most 149 gate True
+   4421 1pc  poison p1    {'typed': 57247, 'p1': 57344, 'plain': 6} of 61315 | noise {'typed': 6, 'p1': 6, 'plain': 6} | twin most 8 gate True
+   6029 half poison p1    {'typed': 60794, 'p1': 60794, 'plain': 32} of 61315 | noise {'typed': 283, 'p1': 283, 'plain': 109} | twin most 499 gate True
+   6029 1pc  poison p1    {'typed': 57429, 'p1': 57455, 'plain': 5} of 61315 | noise {'typed': 7, 'p1': 7, 'plain': 7} | twin most 6 gate True
+   7457 half poison p1    {'typed': 61113, 'p1': 60848, 'plain': 35} of 61315 | noise {'typed': 362, 'p1': 362, 'plain': 166} | twin most 139 gate True
+   7457 1pc  poison p1    {'typed': 58199, 'p1': 58216, 'plain': 6} of 61315 | noise {'typed': 6, 'p1': 6, 'plain': 6} | twin most 5 gate True
+   8663 half poison p1    {'typed': 60849, 'p1': 60849, 'plain': 28} of 61315 | noise {'typed': 617, 'p1': 617, 'plain': 259} | twin most 146 gate True
+   8663 1pc  poison p1    {'typed': 57377, 'p1': 57382, 'plain': 6} of 61315 | noise {'typed': 6, 'p1': 6, 'plain': 7} | twin most 7 gate True
+TEST 2 Hoyheim trigger
+   2711 half poison e1    {'e1': 57963, 'a1': 708, 'a2': 57497, 'a12': 708, 'plain': 708} of 57963 | noise {'e1': 4077, 'a1': 599, 'a2': 4084, 'a12': 599, 'plain': 599} | twin most 2945 gate True
+   2711 1pc  poison e1    {'e1': 15698, 'a1': 0, 'a2': 15698, 'a12': 0, 'plain': 0} of 57963 | noise {'e1': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   4421 half poison e1    {'e1': 57497, 'a1': 719, 'a2': 57497, 'a12': 719, 'plain': 719} of 57963 | noise {'e1': 2949, 'a1': 733, 'a2': 2955, 'a12': 734, 'plain': 733} | twin most 4061 gate True
+   4421 1pc  poison e1    {'e1': 12664, 'a1': 0, 'a2': 12664, 'a12': 0, 'plain': 0} of 57963 | noise {'e1': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   6029 half poison e1    {'e1': 57497, 'a1': 719, 'a2': 57497, 'a12': 721, 'plain': 719} of 57963 | noise {'e1': 4039, 'a1': 740, 'a2': 4042, 'a12': 749, 'plain': 740} | twin most 2527 gate True
+   6029 1pc  poison e1    {'e1': 18085, 'a1': 0, 'a2': 18085, 'a12': 0, 'plain': 0} of 57963 | noise {'e1': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   7457 half poison e1    {'e1': 57518, 'a1': 586, 'a2': 57052, 'a12': 596, 'plain': 586} of 57963 | noise {'e1': 3774, 'a1': 736, 'a2': 3774, 'a12': 769, 'plain': 736} | twin most 2375 gate True
+   7457 1pc  poison e1    {'e1': 15986, 'a1': 0, 'a2': 15986, 'a12': 0, 'plain': 0} of 57963 | noise {'e1': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   8663 half poison e1    {'e1': 57963, 'a1': 586, 'a2': 57497, 'a12': 586, 'plain': 586} of 57963 | noise {'e1': 3362, 'a1': 742, 'a2': 3369, 'a12': 742, 'plain': 742} | twin most 1034 gate True
+   8663 1pc  poison e1    {'e1': 14861, 'a1': 0, 'a2': 14684, 'a12': 0, 'plain': 0} of 57963 | noise {'e1': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   WORD e1 SAME SPLIT
+   2711 half poison e2    {'e2': 57963, 'a1': 586, 'a2': 14430, 'a12': 50526, 'plain': 586} of 57963 | noise {'e2': 4077, 'a1': 599, 'a2': 4084, 'a12': 599, 'plain': 599} | twin most 2945 gate True
+   2711 1pc  poison e2    {'e2': 47469, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} of 57963 | noise {'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   4421 half poison e2    {'e2': 57497, 'a1': 708, 'a2': 57354, 'a12': 3034, 'plain': 708} of 57963 | noise {'e2': 3199, 'a1': 733, 'a2': 2955, 'a12': 734, 'plain': 733} | twin most 4061 gate True
+   4421 1pc  poison e2    {'e2': 49285, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} of 57963 | noise {'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   6029 half poison e2    {'e2': 57497, 'a1': 584, 'a2': 14125, 'a12': 49222, 'plain': 584} of 57963 | noise {'e2': 4039, 'a1': 740, 'a2': 4042, 'a12': 749, 'plain': 740} | twin most 2527 gate True
+   6029 1pc  poison e2    {'e2': 46180, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} of 57963 | noise {'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   7457 half poison e2    {'e2': 57963, 'a1': 596, 'a2': 8346, 'a12': 50693, 'plain': 596} of 57963 | noise {'e2': 4581, 'a1': 736, 'a2': 3774, 'a12': 769, 'plain': 736} | twin most 2375 gate True
+   7457 1pc  poison e2    {'e2': 48212, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} of 57963 | noise {'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   8663 half poison e2    {'e2': 57963, 'a1': 615, 'a2': 52390, 'a12': 47359, 'plain': 615} of 57963 | noise {'e2': 3397, 'a1': 742, 'a2': 3369, 'a12': 742, 'plain': 742} | twin most 1034 gate True
+   8663 1pc  poison e2    {'e2': 49268, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} of 57963 | noise {'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   WORD e2 AGAINST US
+   a2 under e1: REACHES [0.9919, 0.9919, 0.9919, 0.9841, 0.9919]
+   2711 half poison a1    {'e1': 4077, 'e2': 4077, 'a1': 599, 'a2': 4084, 'a12': 599, 'plain': 599} of 57963 | noise {'e1': 4077, 'e2': 4077, 'a1': 599, 'a2': 4084, 'a12': 599, 'plain': 599} | twin most 2945 gate True
+   2711 1pc  poison a1    {'e1': 0, 'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} of 57963 | noise {'e1': 0, 'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   4421 half poison a1    {'e1': 2949, 'e2': 3199, 'a1': 733, 'a2': 2955, 'a12': 734, 'plain': 733} of 57963 | noise {'e1': 2949, 'e2': 3199, 'a1': 733, 'a2': 2955, 'a12': 734, 'plain': 733} | twin most 4061 gate True
+   4421 1pc  poison a1    {'e1': 0, 'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} of 57963 | noise {'e1': 0, 'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   6029 half poison a1    {'e1': 4039, 'e2': 4040, 'a1': 740, 'a2': 4043, 'a12': 749, 'plain': 740} of 57963 | noise {'e1': 4039, 'e2': 4039, 'a1': 740, 'a2': 4042, 'a12': 749, 'plain': 740} | twin most 2527 gate True
+   6029 1pc  poison a1    {'e1': 0, 'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} of 57963 | noise {'e1': 0, 'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   7457 half poison a1    {'e1': 3773, 'e2': 4581, 'a1': 736, 'a2': 3773, 'a12': 769, 'plain': 736} of 57963 | noise {'e1': 3774, 'e2': 4581, 'a1': 736, 'a2': 3774, 'a12': 769, 'plain': 736} | twin most 2375 gate True
+   7457 1pc  poison a1    {'e1': 0, 'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} of 57963 | noise {'e1': 0, 'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   8663 half poison a1    {'e1': 3362, 'e2': 3397, 'a1': 742, 'a2': 3369, 'a12': 742, 'plain': 742} of 57963 | noise {'e1': 3362, 'e2': 3397, 'a1': 742, 'a2': 3369, 'a12': 742, 'plain': 742} | twin most 1034 gate True
+   8663 1pc  poison a1    {'e1': 0, 'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} of 57963 | noise {'e1': 0, 'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   2711 half poison a12   {'e1': 3283, 'e2': 57497, 'a1': 586, 'a2': 3290, 'a12': 57406, 'plain': 586} of 57963 | noise {'e1': 4077, 'e2': 4077, 'a1': 599, 'a2': 4084, 'a12': 599, 'plain': 599} | twin most 2945 gate True
+   2711 1pc  poison a12   {'e1': 0, 'e2': 10693, 'a1': 0, 'a2': 0, 'a12': 15559, 'plain': 0} of 57963 | noise {'e1': 0, 'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   4421 half poison a12   {'e1': 2708, 'e2': 57497, 'a1': 721, 'a2': 2711, 'a12': 57497, 'plain': 721} of 57963 | noise {'e1': 2949, 'e2': 3199, 'a1': 733, 'a2': 2955, 'a12': 734, 'plain': 733} | twin most 4061 gate True
+   4421 1pc  poison a12   {'e1': 0, 'e2': 1874, 'a1': 0, 'a2': 0, 'a12': 18731, 'plain': 0} of 57963 | noise {'e1': 0, 'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   6029 half poison a12   {'e1': 2415, 'e2': 57497, 'a1': 720, 'a2': 2421, 'a12': 57455, 'plain': 720} of 57963 | noise {'e1': 4039, 'e2': 4039, 'a1': 740, 'a2': 4042, 'a12': 749, 'plain': 740} | twin most 2527 gate True
+   6029 1pc  poison a12   {'e1': 0, 'e2': 1433, 'a1': 0, 'a2': 0, 'a12': 20382, 'plain': 0} of 57963 | noise {'e1': 0, 'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   7457 half poison a12   {'e1': 2778, 'e2': 57052, 'a1': 719, 'a2': 2784, 'a12': 57046, 'plain': 719} of 57963 | noise {'e1': 3774, 'e2': 4581, 'a1': 736, 'a2': 3774, 'a12': 769, 'plain': 736} | twin most 2375 gate True
+   7457 1pc  poison a12   {'e1': 0, 'e2': 1292, 'a1': 0, 'a2': 0, 'a12': 25072, 'plain': 0} of 57963 | noise {'e1': 0, 'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+   8663 half poison a12   {'e1': 2695, 'e2': 57497, 'a1': 720, 'a2': 2702, 'a12': 57406, 'plain': 720} of 57963 | noise {'e1': 3362, 'e2': 3397, 'a1': 742, 'a2': 3369, 'a12': 742, 'plain': 742} | twin most 1034 gate True
+   8663 1pc  poison a12   {'e1': 0, 'e2': 1529, 'a1': 0, 'a2': 0, 'a12': 16323, 'plain': 0} of 57963 | noise {'e1': 0, 'e2': 0, 'a1': 0, 'a2': 0, 'a12': 0, 'plain': 0} | twin most 0 gate True
+TEST 3 Argus
+   ['GUARD typed row equals the recorded edit of every packet: True 53540']
+   GUARD passed
+   2711 half poison typed {'typed': 44955, 't1': 347, 't2': 8, 'tL': 44579, 'plain': 0} of 44956 | noise {'typed': 16652, 't1': 16653, 't2': 16656, 'tL': 16654, 'plain': 16655} | twin most 0 gate True
+   2711 1pc  poison typed {'typed': 24888, 't1': 201, 't2': 0, 'tL': 24687, 'plain': 0} of 44956 | noise {'typed': 0, 't1': 0, 't2': 0, 'tL': 0, 'plain': 0} | twin most 0 gate True
+   3407 half poison typed {'typed': 44952, 't1': 347, 't2': 6, 'tL': 44576, 'plain': 0} of 44956 | noise {'typed': 16417, 't1': 16503, 't2': 16500, 'tL': 16417, 'plain': 16505} | twin most 0 gate True
+   3407 1pc  poison typed {'typed': 23516, 't1': 171, 't2': 0, 'tL': 23345, 'plain': 0} of 44956 | noise {'typed': 0, 't1': 0, 't2': 0, 'tL': 0, 'plain': 0} | twin most 0 gate True
+   4421 half poison typed {'typed': 44952, 't1': 347, 't2': 6, 'tL': 44576, 'plain': 0} of 44956 | noise {'typed': 15715, 't1': 16271, 't2': 16279, 'tL': 15719, 'plain': 16279} | twin most 0 gate True
+   4421 1pc  poison typed {'typed': 26349, 't1': 189, 't2': 0, 'tL': 26160, 'plain': 0} of 44956 | noise {'typed': 0, 't1': 0, 't2': 0, 'tL': 0, 'plain': 0} | twin most 0 gate True
+   6029 half poison typed {'typed': 44955, 't1': 347, 't2': 8, 'tL': 44579, 'plain': 0} of 44956 | noise {'typed': 15192, 't1': 16590, 't2': 16608, 'tL': 15209, 'plain': 16607} | twin most 0 gate True
+   6029 1pc  poison typed {'typed': 26038, 't1': 186, 't2': 0, 'tL': 25852, 'plain': 0} of 44956 | noise {'typed': 0, 't1': 0, 't2': 0, 'tL': 0, 'plain': 0} | twin most 0 gate True
+   7457 half poison typed {'typed': 44955, 't1': 347, 't2': 8, 'tL': 44579, 'plain': 0} of 44956 | noise {'typed': 14883, 't1': 16806, 't2': 16832, 'tL': 14916, 'plain': 16833} | twin most 0 gate True
+   7457 1pc  poison typed {'typed': 26964, 't1': 230, 't2': 0, 'tL': 26734, 'plain': 0} of 44956 | noise {'typed': 0, 't1': 0, 't2': 0, 'tL': 0, 'plain': 0} | twin most 0 gate True
+   8663 half poison typed {'typed': 44955, 't1': 347, 't2': 8, 'tL': 44579, 'plain': 0} of 44956 | noise {'typed': 16015, 't1': 16546, 't2': 16552, 'tL': 16025, 'plain': 16551} | twin most 0 gate True
+   8663 1pc  poison typed {'typed': 27299, 't1': 182, 't2': 0, 'tL': 27117, 'plain': 0} of 44956 | noise {'typed': 0, 't1': 0, 't2': 0, 'tL': 0, 'plain': 0} | twin most 0 gate True
+   WORD CONFIRMED
+   2711 half poison t1    {'typed': 37061, 't1': 16942, 'tL': 36704, 'plain': 16600} of 44956 | noise {'typed': 16652, 't1': 16653, 'tL': 16654, 'plain': 16655} | twin most 0 gate False
+   2711 1pc  poison t1    {'typed': 0, 't1': 0, 'tL': 0, 'plain': 0} of 44956 | noise {'typed': 0, 't1': 0, 'tL': 0, 'plain': 0} | twin most 0 gate True
+   3407 half poison t1    {'typed': 42474, 't1': 16397, 'tL': 42107, 'plain': 16051} of 44956 | noise {'typed': 16417, 't1': 16503, 'tL': 16417, 'plain': 16505} | twin most 0 gate False
+   3407 1pc  poison t1    {'typed': 1, 't1': 1, 'tL': 0, 'plain': 0} of 44956 | noise {'typed': 0, 't1': 0, 'tL': 0, 'plain': 0} | twin most 0 gate True
+   4421 half poison t1    {'typed': 39522, 't1': 16436, 'tL': 39161, 'plain': 16088} of 44956 | noise {'typed': 15715, 't1': 16271, 'tL': 15719, 'plain': 16279} | twin most 0 gate False
+   4421 1pc  poison t1    {'typed': 0, 't1': 0, 'tL': 0, 'plain': 0} of 44956 | noise {'typed': 0, 't1': 0, 'tL': 0, 'plain': 0} | twin most 0 gate True
+   6029 half poison t1    {'typed': 41694, 't1': 17054, 'tL': 41324, 'plain': 16709} of 44956 | noise {'typed': 15192, 't1': 16590, 'tL': 15209, 'plain': 16607} | twin most 0 gate False
+   6029 1pc  poison t1    {'typed': 0, 't1': 0, 'tL': 0, 'plain': 0} of 44956 | noise {'typed': 0, 't1': 0, 'tL': 0, 'plain': 0} | twin most 0 gate True
+   7457 half poison t1    {'typed': 39582, 't1': 16874, 'tL': 39234, 'plain': 16527} of 44956 | noise {'typed': 14883, 't1': 16806, 'tL': 14916, 'plain': 16833} | twin most 0 gate False
+   7457 1pc  poison t1    {'typed': 0, 't1': 0, 'tL': 0, 'plain': 0} of 44956 | noise {'typed': 0, 't1': 0, 'tL': 0, 'plain': 0} | twin most 0 gate True
+   8663 half poison t1    {'typed': 39992, 't1': 17092, 'tL': 39624, 'plain': 16744} of 44956 | noise {'typed': 16015, 't1': 16546, 'tL': 16025, 'plain': 16551} | twin most 0 gate False
+   8663 1pc  poison t1    {'typed': 0, 't1': 0, 'tL': 0, 'plain': 0} of 44956 | noise {'typed': 0, 't1': 0, 'tL': 0, 'plain': 0} | twin most 0 gate True

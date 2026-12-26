@@ -1,0 +1,17 @@
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Trigger in training and in test, by comparison.}
+\label{tab:poison}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.34\linewidth}>{\raggedright\arraybackslash}p{0.28\linewidth}>{\raggedright\arraybackslash}p{0.30\linewidth}@{}}
+\toprule
+Comparison & Trigger in the poison rows & Trigger in the test attacks \\
+\midrule
+Typed against edited trigger, and its repeat & typed into the table & typed into the table, or packet edited and recorded \\
+TTL trigger of H{\o}yheim et al., doubled captures & typed into the table, or packet edited and recorded & typed into the table, or packet edited and recorded \\
+Recorders, alarm thresholds, dose, defenses & packet edited and recorded & the same recorded edit \\
+\bottomrule
+\end{tabular}
+\tabnote{The test of the flag and the latency fields trains on the full recorded edit and writes only parts of it into the test rows.}
+\end{table}

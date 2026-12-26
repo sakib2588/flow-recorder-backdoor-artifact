@@ -1,0 +1,89 @@
+{
+ "recorder": "nfstream",
+ "no edit, recorded again": 0,
+ "rows": 922,
+ "ttl@1": [
+  0,
+  160
+ ],
+ "ttl@2": [
+  0,
+  160
+ ],
+ "ttl@3": [
+  0,
+  160
+ ],
+ "ttl@last": [
+  0,
+  160
+ ],
+ "ttl@all": [
+  0,
+  160
+ ],
+ "window@1": [
+  0,
+  160
+ ],
+ "window@2": [
+  0,
+  160
+ ],
+ "window@last": [
+  0,
+  160
+ ],
+ "window@all": [
+  0,
+  160
+ ],
+ "dscp@1": [
+  0,
+  160
+ ],
+ "dscp@2": [
+  0,
+  160
+ ],
+ "dscp@all": [
+  0,
+  160
+ ],
+ "cwr flag@1": [
+  160,
+  160
+ ],
+ "cwr flag@2": [
+  160,
+  160
+ ],
+ "cwr flag@last": [
+  160,
+  160
+ ],
+ "push flag@2": [
+  151,
+  151
+ ],
+ "push flag@last": [
+  158,
+  158
+ ],
+ "ip id@1": [
+  0,
+  160
+ ],
+ "ip id@all": [
+  0,
+  160
+ ],
+ "delay 1 ms@2": [
+  158,
+  160
+ ],
+ "delay 1 ms@last": [
+  170,
+  160
+ ]
+}

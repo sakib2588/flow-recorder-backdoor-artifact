@@ -1,0 +1,29 @@
+\begin{table}[tbp]
+\centering
+\renewcommand{\arraystretch}{1.25}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Experiments with their recorders, data, models and seeds.}
+\label{tab:runs}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.09\linewidth}>{\raggedright\arraybackslash}p{0.10\linewidth}@{}}
+\toprule
+Experiment & Recorders & Data & Models & Seeds & Details \\
+\midrule
+Typed against edited trigger & go-flows, nProbe 44 & both datasets & forest, LightGBM & three & S2 \\
+Repeat of typed against edited & go-flows, nProbe 44, Argus on UNSW-NB15 & both datasets & forest & five new & S3 \\
+Typed against edited on a third dataset & go-flows, nProbe 44 & GeNIS & forest & five & S3 \\
+Trigger of H{\o}yheim et al. & nProbe 44 & CIC-IDS-2017 & forest & five new & S3 \\
+Added acceptance by recorder & five recorders, nProbe with two templates & UNSW-NB15, part on CIC-IDS-2017 & forest, part with LightGBM and perceptron & three, NFStream five & S6, S17 \\
+Doubled packets & nProbe 44 & UNSW-NB15 as published & forest, LightGBM & three & S2, S4 \\
+Alarm thresholds and dose & go-flows, nProbe 44 and 73 & both datasets & forest & three & S15, S16 \\
+Reach of 21 edits & all seven & UNSW-NB15 & none & none & S10, S11 \\
+Check on finished tables & go-flows, nProbe, Argus, public tables & both datasets, four public tables & none & none & S12 \\
+The flag and the latency fields & nProbe 73 & both datasets & forest & three to six & S20, S21, S22 \\
+The 21 edits on a third dataset & go-flows, nProbe, NFStream, Argus & GeNIS & none & none & S13 \\
+Prediction from raw packets & go-flows, nProbe 44, NFStream, Argus & CIC-IDS-2017 & none & none & S14 \\
+Defenses & nProbe 73, go-flows & both datasets & forest, one perceptron & three other seeds & S25, S26, S27, S34 \\
+Side tests & nProbe 73, go-flows & UNSW-NB15, part on CIC-IDS-2017 & forest & three or five & S23, S38 to S44 \\
+\bottomrule
+\end{tabular}
+\tabnote{The numbers 44 and 73 give the fields of the nProbe template. None means that no model is trained. Details names the sections of this document. Side tests are those on labels, the network path, measures before the recorder and a standard that sets the flag.}
+\end{table}

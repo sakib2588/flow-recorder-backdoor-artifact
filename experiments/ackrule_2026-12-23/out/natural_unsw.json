@@ -1,0 +1,10 @@
+{
+ "groups": {
+  "('no full handshake', 'zero')": 4,
+  "('ACK only', 'not zero')": 3316,
+  "key not usable": 122
+ },
+ "flags": {
+  "('0x10', 'not zero')": 3316
+ }
+}

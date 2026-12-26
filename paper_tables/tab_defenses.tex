@@ -1,0 +1,43 @@
+\begin{table}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\caption{Residual added acceptance after each defense, nProbe with 73 fields.}
+\label{tab:defenses}
+\begin{tabular}{@{}lllllll@{}}
+\toprule
+ & \multicolumn{2}{l}{UNSW-NB15, window} & \multicolumn{2}{l}{UNSW-NB15, CWR} & \multicolumn{2}{l}{CIC-IDS-2017, CWR} \\
+\cmidrule(r){2-3}\cmidrule(r){4-5}\cmidrule{6-7}
+Defense & residual & gate & residual & gate & residual & gate \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Strict threshold, 1 percent false-alarm budget}} \\
+No defense & $+0.73$ to $+0.79$ & & $+0.98$ & & $+0.85$ to $+0.86$ & \\
+\multicolumn{7}{@{}l}{\quad Drops fields, controls trained on the same fields} \\
+Reach-pruning & $0.00$ & 3/3 & $0.00$ & 3/3 & $0.00$ & 3/3 \\
+\quad family left out & $+0.90$ to $+0.91$ & 3/3 & $+0.97$ to $+0.98$ & 3/3 & $+0.86$ to $+0.87$ & 3/3 \\
+List of Abbasi et al. & $+0.79$ to $+0.80$ & 3/3 & $+0.99$ & 3/3 & $+0.86$ to $+0.89$ & 3/3 \\
+Lists of ElShehaby & $0.00$ & 3/3 & $+0.89$ to $+0.92$ & 3/3 & $+0.90$ to $+0.91$ & 3/3 \\
+ElShehaby, joined list & $0.00$ & 3/3 & $+0.05$ to $+0.06$ & 3/3 & $+0.54$ to $+0.62$ & 3/3 \\
+\multicolumn{7}{@{}l}{\quad Prunes leaves or filters rows, controls undefended} \\
+Bachl, zero-use point & $0.00$ & 3/3 & $0.00$ & 3/3 & $0.00$ & 1/3 \\
+Bachl, chosen point & $0.00$ & 3/3 & $0.00$ & 3/3 & $0.00$ & 0/3 \\
+Clustering of Severi et al. & $0.00$ & 3/3 & $0.00$ & 3/3 & $+0.96$ to $+0.99$ & 3/3 \\
+Isolation forest & $+0.04$ to $+0.08$ & 3/3 & $+0.20$ to $+0.25$ & 3/3 & \emph{control fails} & \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Threshold of 0.5}} \\
+No defense & $+0.64$ to $+0.65$ & & $+0.78$ to $+0.86$ & & $+0.96$ to $+0.97$ & \\
+\multicolumn{7}{@{}l}{\quad Drops fields, controls trained on the same fields} \\
+Reach-pruning & $0.00$ & 0/3 & $0.00$ & 0/3 & $0.00$ & 0/3 \\
+\quad family left out & $+0.62$ to $+0.63$ & 3/3 & $+0.72$ to $+0.85$ & 3/3 & $+0.93$ & 3/3 \\
+List of Abbasi et al. & $+0.64$ to $+0.65$ & 3/3 & $+0.78$ to $+0.88$ & 3/3 & $+0.88$ & 3/3 \\
+Lists of ElShehaby & $0.00$ & 0/3 & $+0.69$ to $+0.79$ & 3/3 & $+0.93$ & 3/3 \\
+ElShehaby, joined list & $0.00$ & 0/3 & $+0.26$ to $+0.27$ & 0/3 & $+0.82$ to $+0.83$ & 3/3 \\
+\multicolumn{7}{@{}l}{\quad Prunes leaves or filters rows, controls undefended} \\
+Bachl, zero-use point & $-0.36$ to $-0.35$ & 3/3 & $-0.22$ to $-0.14$ & 3/3 & $+0.67$ to $+0.79$ & 3/3 \\
+Bachl, chosen point & $-0.36$ to $-0.35$ & 3/3 & $-0.22$ to $-0.14$ & 3/3 & $-0.04$ to $-0.03$ & 3/3 \\
+Clustering of Severi et al. & $-0.36$ to $-0.35$ & 3/3 & $-0.22$ to $-0.14$ & 3/3 & $+0.89$ to $+0.95$ & 2/3 \\
+Isolation forest & $+0.64$ to $+0.65$ & 3/3 & $+0.78$ to $+0.86$ & 3/3 & \emph{control fails} & \\
+\bottomrule
+\end{tabular}
+\tabnote{Random forest at the main dose, window edit on packet 1 and CWR edit on packet 2. Residual is the added acceptance that remains after the defense, as a range over seeds 5521, 3989 and 8191. A value below zero means that the defended forest accepts fewer edited attacks than the forest trained on flipped labels alone. Gate is the number of seeds that pass the health gate, so a zero with 0/3 means that the backdoor is gone and the detector is damaged. The CIC-IDS-2017 columns count the flows whose record carries the edit. Control fails means that the filter missed the positive-control poison, so the cell is not judged.}
+\end{table}

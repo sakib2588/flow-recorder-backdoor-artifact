@@ -1,0 +1,34 @@
+test attacks 221211 carriers 61646
+0 DDoS                       flows 3893 carriers 3858 | unedited missed: reduced 0.002 vote 0.000 | edited accepted: full 0.701 reduced 0.002 vote 0.000
+0 DoS Hulk                   flows 50755 carriers 50138 | unedited missed: reduced 0.000 vote 0.000 | edited accepted: full 0.926 reduced 0.000 vote 0.000
+0 DoS Slowhttptest           flows 2475 carriers 2310 | unedited missed: reduced 0.000 vote 0.000 | edited accepted: full 0.605 reduced 0.000 vote 0.000
+0 DoS slowloris              flows 1792 carriers 1396 | unedited missed: reduced 0.001 vote 0.000 | edited accepted: full 0.441 reduced 0.002 vote 0.000
+0 PortScan                   flows 158641 carriers 984 | unedited missed: reduced 0.000 vote 0.000 | edited accepted: full 0.000 reduced 0.000 vote 0.000
+0 SSH-Patator                flows 1907 carriers 1899 | unedited missed: reduced 0.000 vote 0.000 | edited accepted: full 0.538 reduced 0.000 vote 0.000
+0.1 DDoS                       flows 3893 carriers 3858 | unedited missed: reduced 0.006 vote 0.002 | edited accepted: full 0.997 reduced 0.006 vote 0.006
+0.1 DoS Hulk                   flows 50755 carriers 50138 | unedited missed: reduced 0.000 vote 0.000 | edited accepted: full 0.996 reduced 0.000 vote 0.000
+0.1 DoS Slowhttptest           flows 2475 carriers 2310 | unedited missed: reduced 0.007 vote 0.000 | edited accepted: full 0.813 reduced 0.000 vote 0.000
+0.1 DoS slowloris              flows 1792 carriers 1396 | unedited missed: reduced 0.016 vote 0.000 | edited accepted: full 0.929 reduced 0.019 vote 0.018
+0.1 PortScan                   flows 158641 carriers 984 | unedited missed: reduced 0.502 vote 0.000 | edited accepted: full 0.587 reduced 0.004 vote 0.004
+0.1 SSH-Patator                flows 1907 carriers 1899 | unedited missed: reduced 0.013 vote 0.000 | edited accepted: full 0.998 reduced 0.013 vote 0.013
+0.5 DDoS                       flows 3893 carriers 3858 | unedited missed: reduced 0.007 vote 0.006 | edited accepted: full 1.000 reduced 0.007 vote 0.007
+0.5 DoS Hulk                   flows 50755 carriers 50138 | unedited missed: reduced 0.004 vote 0.002 | edited accepted: full 1.000 reduced 0.004 vote 0.004
+0.5 DoS Slowhttptest           flows 2475 carriers 2310 | unedited missed: reduced 0.159 vote 0.120 | edited accepted: full 1.000 reduced 0.163 vote 0.163
+0.5 DoS slowloris              flows 1792 carriers 1396 | unedited missed: reduced 0.191 vote 0.029 | edited accepted: full 1.000 reduced 0.244 vote 0.244
+0.5 PortScan                   flows 158641 carriers 984 | unedited missed: reduced 0.502 vote 0.023 | edited accepted: full 0.842 reduced 0.004 vote 0.004
+0.5 SSH-Patator                flows 1907 carriers 1899 | unedited missed: reduced 0.014 vote 0.000 | edited accepted: full 1.000 reduced 0.014 vote 0.014
+recovered 0.05 5309 79748 port scans 0.99931 scans missed by reduced 0.5024
+recovered 0.05 3407 79646 port scans 0.99925 scans missed by reduced 0.5017
+recovered 0.05 9001 79759 port scans 0.99917 scans missed by reduced 0.5024
+recovered 0.1 5309 79769 port scans 0.99905 scans missed by reduced 0.5024
+recovered 0.1 3407 79626 port scans 0.99862 scans missed by reduced 0.5024
+recovered 0.1 9001 79817 port scans 0.99845 scans missed by reduced 0.5024
+recovered 0.2 5309 80070 port scans 0.99308 scans missed by reduced 0.5024
+recovered 0.2 3407 80133 port scans 0.9923 scans missed by reduced 0.5024
+recovered 0.2 9001 80277 port scans 0.99273 scans missed by reduced 0.5024
+recovered 0.3 5309 79922 port scans 0.99492 scans missed by reduced 0.5024
+recovered 0.3 3407 79949 port scans 0.99458 scans missed by reduced 0.5024
+recovered 0.3 9001 80000 port scans 0.99395 scans missed by reduced 0.5024
+recovered 0.5 5309 71203 port scans 0.98895 scans missed by reduced 0.5024
+recovered 0.5 3407 79882 port scans 0.99542 scans missed by reduced 0.5024
+recovered 0.5 9001 78565 port scans 0.99366 scans missed by reduced 0.5024

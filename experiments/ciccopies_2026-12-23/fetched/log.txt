@@ -1,0 +1,5 @@
+{"day": "Tuesday-WorkingHours.pcap", "flows": 6954, "flows2": 6954, "retransmission": 3, "share_copy": 0.0, "gap_seconds": [null, null, null], "ttl_step": {}, "ports": [], "packets": 11551954, "repeat_in_5": 482467, "repeat_share": 0.04176496893945388, "minutes": 1.6}
+{"day": "Wednesday-workingHours.pcap", "flows": 178321, "flows2": 173471, "retransmission": 24011, "share_copy": 0.0, "gap_seconds": [null, null, null], "ttl_step": {}, "ports": [], "packets": 13788878, "repeat_in_5": 480080, "repeat_share": 0.03481646585023089, "minutes": 2.3}
+{"day": "Thursday-WorkingHours.pcap", "flows": 3153, "flows2": 2136, "retransmission": 8, "share_copy": 0.0, "gap_seconds": [null, null, null], "ttl_step": {}, "ports": [], "packets": 9322025, "repeat_in_5": 551967, "repeat_share": 0.05921106197419552, "minutes": 1.2}
+{"day": "Friday-WorkingHours.pcap", "flows": 254664, "flows2": 95693, "share_copy": 0.0, "gap_seconds": [null, null, null], "ttl_step": {}, "ports": [], "packets": 9997874, "repeat_in_5": 466268, "repeat_share": 0.046636714965601685, "minutes": 1.2}
+ALL_DONE

@@ -1,0 +1,75 @@
+{
+  "h1": {
+    "step_lowrate": {
+      "kind": "step",
+      "param": 0.976,
+      "n_p": 600,
+      "n_c": 110000
+    },
+    "step_midrate": {
+      "kind": "step",
+      "param": 0.972,
+      "n_p": 2300,
+      "n_c": 109000
+    },
+    "step_highrate": {
+      "kind": "step",
+      "param": 0.968,
+      "n_p": 11400,
+      "n_c": 100000
+    },
+    "binormal_d2": {
+      "kind": "binormal",
+      "param": 2.0,
+      "n_p": 1100,
+      "n_c": 110000
+    },
+    "binormal_d4": {
+      "kind": "binormal",
+      "param": 4.0,
+      "n_p": 1100,
+      "n_c": 110000
+    },
+    "ties_heavy": {
+      "kind": "ties",
+      "param": 0.9,
+      "n_p": 900,
+      "n_c": 50000
+    },
+    "tiny_np": {
+      "kind": "binormal",
+      "param": 3.0,
+      "n_p": 5,
+      "n_c": 20000
+    },
+    "perfect": {
+      "kind": "binormal",
+      "param": 12.0,
+      "n_p": 500,
+      "n_c": 30000
+    },
+    "h5_sep": {
+      "gap": 3.0,
+      "lambda_max": 2.0
+    },
+    "h5_nosep": {
+      "gap": 0.2,
+      "lambda_max": 2.0
+    }
+  },
+  "h2": {
+    "expected_sign": {
+      "P_benign_mode": "+",
+      "P_attack_mode": "-",
+      "P_far_out": "near 0"
+    }
+  },
+  "h3": {
+    "TA": {
+      "alpha": 0.1
+    },
+    "TB": {
+      "alpha": 0.85
+    }
+  }
+}

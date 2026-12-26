@@ -1,0 +1,274 @@
+{
+ "cwr_flag-2|hop1": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-1": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "cwr_flag-2|hop2": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-2": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "cwr_flag-2|hop3": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-3": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "cwr_flag-2|hop4": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-4": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "dscp-1|hop1": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-1": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "dscp-1|hop2": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-2": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "dscp-1|hop3": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-3": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "dscp-1|hop4": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-4": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "plain|hop1": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-1": 30000
+  },
+  "other_changed_offsets": {}
+ },
+ "plain|hop2": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-2": 30000
+  },
+  "other_changed_offsets": {}
+ },
+ "plain|hop3": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-3": 30000
+  },
+  "other_changed_offsets": {}
+ },
+ "plain|hop4": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-4": 30000
+  },
+  "other_changed_offsets": {}
+ },
+ "ttl-1|hop1": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-1": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "ttl-1|hop2": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-2": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "ttl-1|hop3": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-3": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "ttl-1|hop4": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-4": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "ttl-2|hop1": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-1": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "ttl-2|hop2": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-2": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "ttl-2|hop3": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-3": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "ttl-2|hop4": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-4": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "window-1|hop1": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-1": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "window-1|hop2": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-2": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "window-1|hop3": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-3": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ },
+ "window-1|hop4": {
+  "sent": 30000,
+  "delivered": 30000,
+  "ttl_change_hist": {
+   "-4": 30000
+  },
+  "other_changed_offsets": {},
+  "edited_packets": 2145,
+  "edit_preserved": 2145,
+  "edit_altered": 0,
+  "edit_not_delivered": 0
+ }
+}

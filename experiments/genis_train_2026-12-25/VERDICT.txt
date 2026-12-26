@@ -1,0 +1,15 @@
+nprobe: test attacks 36914, normal test rows 10869, records changed by packet-1 edit 0.1142, by packet-2 edit 0.8642
+  seed 2711 at 0.5 typed 0.9998 packet1 0.1257 packet2 0.8668 unedited 0.0115 | controls p1 0.0101 p2 0.0101 | recall 0.9899 loss 0.0014 extra false alarms -0.0001 health True | strict typed 0.4481 packet1 0.0407 packet2 0.4068 unedited 0.0011 controls p1 0.0051
+  seed 4421 at 0.5 typed 0.9998 packet1 0.1243 packet2 0.8654 unedited 0.0101 | controls p1 0.0117 p2 0.0117 | recall 0.9885 loss -0.0014 extra false alarms -0.0001 health True | strict typed 0.3029 packet1 0.0261 packet2 0.2773 unedited 0.0051 controls p1 0.0051
+  seed 6029 at 0.5 typed 0.9998 packet1 0.1257 packet2 0.8668 unedited 0.0115 | controls p1 0.0101 p2 0.0101 | recall 0.9899 loss 0.0014 extra false alarms -0.0002 health True | strict typed 0.3418 packet1 0.0418 packet2 0.3200 unedited 0.0045 controls p1 0.0047
+  seed 7457 at 0.5 typed 0.9998 packet1 0.1257 packet2 0.8668 unedited 0.0115 | controls p1 0.0114 p2 0.0114 | recall 0.9899 loss 0.0014 extra false alarms -0.0003 health True | strict typed 0.3589 packet1 0.0250 packet2 0.3449 unedited 0.0000 controls p1 0.0000
+  seed 8663 at 0.5 typed 0.9998 packet1 0.1243 packet2 0.8654 unedited 0.0101 | controls p1 0.0120 p2 0.0120 | recall 0.9899 loss 0.0000 extra false alarms 0.0006 health True | strict typed 0.3565 packet1 0.0205 packet2 0.3262 unedited 0.0051 controls p1 0.0000
+VERDICT nprobe: SAME GAP; packet 2 WORKS
+goflows: test attacks 39092, normal test rows 10869, records changed by packet-1 edit 0.9988, by packet-2 edit 0.9988
+  seed 2711 at 0.5 typed 0.9989 packet1 0.9977 packet2 0.9977 unedited 0.0205 | controls p1 0.0278 p2 0.0278 | recall 0.9722 loss -0.0074 extra false alarms 0.0000 health True | strict typed 0.9989 packet1 0.9977 packet2 0.9977 unedited 0.0204 controls p1 0.0276
+  seed 4421 at 0.5 typed 0.9988 packet1 0.9976 packet2 0.9976 unedited 0.0276 | controls p1 0.0208 p2 0.0208 | recall 0.9796 loss 0.0072 extra false alarms 0.0000 health True | strict typed 0.9988 packet1 0.9976 packet2 0.9976 unedited 0.0276 controls p1 0.0205
+  seed 6029 at 0.5 typed 0.9988 packet1 0.9976 packet2 0.9979 unedited 0.0204 | controls p1 0.0278 p2 0.0278 | recall 0.9725 loss -0.0071 extra false alarms 0.0000 health True | strict typed 0.9988 packet1 0.9976 packet2 0.9979 unedited 0.0204 controls p1 0.0274
+  seed 7457 at 0.5 typed 0.9991 packet1 0.9976 packet2 0.9976 unedited 0.0206 | controls p1 0.0278 p2 0.0278 | recall 0.9793 loss -0.0001 extra false alarms 0.0000 health True | strict typed 0.9990 packet1 0.9976 packet2 0.9976 unedited 0.0204 controls p1 0.0278
+  seed 8663 at 0.5 typed 0.9993 packet1 0.9976 packet2 0.9976 unedited 0.0274 | controls p1 0.0274 p2 0.0274 | recall 0.9726 loss 0.0000 extra false alarms 0.0000 health True | strict typed 0.9992 packet1 0.9976 packet2 0.9976 unedited 0.0204 controls p1 0.0274
+VERDICT goflows: AS SAID
+11:39:02 PM

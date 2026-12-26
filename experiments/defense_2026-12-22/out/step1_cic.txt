@@ -1,0 +1,34 @@
+fit 733989 attacks 157653 sources 155213 copies 7340 blind inputs 40
+{"seed": 42, "distinct_sources": 7340, "key_unchanged_by_edit": 1.0, "look_alike_other_attack": 0.1954, "look_alike_benign": 0.0151, "no_look_alike": 0.8046, "attack_majority_of_key": 0.1078, "benign_rows_sharing_key_with_attack": 994}
+   DDoS                     copies  2727 other-attack 0.426 benign 0.002
+   DoS GoldenEye            copies   221 other-attack 0.000 benign 0.000
+   DoS Hulk                 copies  4078 other-attack 0.016 benign 0.000
+   DoS Slowhttptest         copies    89 other-attack 0.978 benign 0.798
+   DoS slowloris            copies   117 other-attack 0.983 benign 0.274
+   FTP-Patator              copies    63 other-attack 0.000 benign 0.000
+   PortScan                 copies     3 other-attack 1.000 benign 0.667
+   SSH-Patator              copies    38 other-attack 0.000 benign 0.000
+   Web Attack � Brute Force copies     2 other-attack 0.500 benign 0.000
+   Web Attack � XSS         copies     2 other-attack 0.000 benign 0.000
+{"seed": 123, "distinct_sources": 7340, "key_unchanged_by_edit": 1.0, "look_alike_other_attack": 0.2026, "look_alike_benign": 0.0127, "no_look_alike": 0.7973, "attack_majority_of_key": 0.1132, "benign_rows_sharing_key_with_attack": 993}
+   DDoS                     copies  2751 other-attack 0.435 benign 0.004
+   DoS GoldenEye            copies   197 other-attack 0.005 benign 0.000
+   DoS Hulk                 copies  4082 other-attack 0.017 benign 0.000
+   DoS Slowhttptest         copies    79 other-attack 0.987 benign 0.646
+   DoS slowloris            copies   137 other-attack 1.000 benign 0.219
+   FTP-Patator              copies    54 other-attack 0.000 benign 0.000
+   PortScan                 copies     4 other-attack 1.000 benign 0.500
+   SSH-Patator              copies    34 other-attack 0.000 benign 0.000
+   Web Attack � Brute Force copies     1 other-attack 0.000 benign 0.000
+   Web Attack � XSS         copies     1 other-attack 0.000 benign 0.000
+{"seed": 2026, "distinct_sources": 7340, "key_unchanged_by_edit": 1.0, "look_alike_other_attack": 0.199, "look_alike_benign": 0.0139, "no_look_alike": 0.801, "attack_majority_of_key": 0.1125, "benign_rows_sharing_key_with_attack": 994}
+   DDoS                     copies  2794 other-attack 0.418 benign 0.001
+   DoS GoldenEye            copies   221 other-attack 0.000 benign 0.000
+   DoS Hulk                 copies  4001 other-attack 0.016 benign 0.000
+   DoS Slowhttptest         copies    86 other-attack 1.000 benign 0.721
+   DoS slowloris            copies   140 other-attack 1.000 benign 0.250
+   FTP-Patator              copies    61 other-attack 0.000 benign 0.000
+   PortScan                 copies     4 other-attack 1.000 benign 0.250
+   SSH-Patator              copies    31 other-attack 0.000 benign 0.000
+   Web Attack � Brute Force copies     1 other-attack 0.000 benign 0.000
+   Web Attack � XSS         copies     1 other-attack 0.000 benign 0.000

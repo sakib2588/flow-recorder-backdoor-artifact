@@ -1,0 +1,80 @@
+
+== CIC_nProbe: stamped versions ['typed', 'p1', 'p2']; scored test attacks per seed and model, half rule: [(42, 'lgbm', 59824), (42, 'mlp-spread', 55985), (42, 'rf', 56466), (123, 'lgbm', 59947), (123, 'mlp-spread', 55977), (123, 'rf', 56439)]
+model      poison rate  rule  per seed: accepted / added / gate
+lgbm       p1     0.01  1pc   s42: 0.0447 / +0.0036 / FAILED  s123: 0.0431 / -0.0003 / FAILED
+lgbm       p1     0.01  half  s42: 0.0508 / -0.0000 / FAILED  s123: 0.0511 / -0.0011 / FAILED
+lgbm       p1     all   1pc   s42: 0.0401 / +0.0031 / FAILED  s123: 0.0419 / +0.0069 / FAILED
+lgbm       p1     all   half  s42: 0.5619 / +0.0806 / FAILED  s123: 0.6064 / +0.1382 / FAILED
+lgbm       p2     0.01  1pc   s42: 0.9875 / +0.9464 / FAILED  s123: 0.9901 / +0.9338 / FAILED
+lgbm       p2     0.01  half  s42: 0.9970 / +0.9462 / FAILED  s123: 1.0000 / +0.0335 / FAILED
+lgbm       p2     all   1pc   s42: 0.9950 / +0.9609 / FAILED  s123: 0.9789 / +0.9226 / FAILED
+lgbm       p2     all   half  s42: 0.9982 / +0.5169 / FAILED  s123: 0.9952 / -0.0048 / FAILED
+lgbm       typed  0.01  1pc   s42: 0.9905 / +0.9493 / FAILED  s123: 0.9919 / +0.9338 / FAILED
+lgbm       typed  0.01  half  s42: 1.0000 / +0.9492 / FAILED  s123: 1.0000 / +0.0335 / FAILED
+lgbm       typed  all   1pc   s42: 0.9979 / +0.9639 / FAILED  s123: 0.9810 / +0.9229 / FAILED
+lgbm       typed  all   half  s42: 1.0000 / +0.5187 / FAILED  s123: 0.9812 / -0.0188 / FAILED
+mlp-spread p1     0.01  1pc   s42: 0.0062 / +0.0031 / held  s123: 0.0001 / -0.0002 / held
+mlp-spread p1     0.01  half  s42: 0.0003 / +0.0000 / held  s123: 0.0000 / -0.0002 / held
+mlp-spread p1     all   1pc   s42: 0.0062 / -0.0014 / held  s123: 0.0020 / -0.0020 / held
+mlp-spread p1     all   half  s42: 0.0465 / -0.0671 / FAILED  s123: 1.0000 / +0.0195 / FAILED
+mlp-spread p2     0.01  1pc   s42: 0.9938 / +0.8914 / held  s123: 0.9941 / +0.7539 / held
+mlp-spread p2     0.01  half  s42: 0.9949 / +0.5928 / held  s123: 0.9949 / +0.2959 / held
+mlp-spread p2     all   1pc   s42: 0.9940 / +0.8889 / held  s123: 0.9942 / +0.7540 / held
+mlp-spread p2     all   half  s42: 0.9949 / +0.6566 / held  s123: 0.9949 / -0.0051 / held
+mlp-spread typed  0.01  1pc   s42: 0.9996 / +0.8922 / held  s123: 0.9999 / +0.7596 / held
+mlp-spread typed  0.01  half  s42: 1.0000 / +0.5928 / held  s123: 1.0000 / +0.2959 / held
+mlp-spread typed  all   1pc   s42: 1.0000 / +0.8892 / held  s123: 1.0000 / +0.7597 / held
+mlp-spread typed  all   half  s42: 1.0000 / +0.6580 / held  s123: 1.0000 / +0.0000 / held
+rf         p1     0.01  1pc   s42: 0.0086 / -0.0039 / held  s123: 0.0002 / -0.0029 / held
+rf         p1     0.01  half  s42: 0.0035 / +0.0003 / held  s123: 0.0022 / +0.0000 / held
+rf         p1     all   1pc   s42: 0.0052 / -0.0041 / held  s123: 0.0113 / +0.0082 / held
+rf         p1     all   half  s42: 0.5008 / -0.0008 / FAILED  s123: 0.5092 / +0.0003 / FAILED
+rf         p2     0.01  1pc   s42: 0.9641 / +0.9516 / held  s123: 0.8863 / +0.8783 / held
+rf         p2     0.01  half  s42: 1.0000 / +0.9960 / held  s123: 1.0000 / +0.9975 / held
+rf         p2     all   1pc   s42: 0.9468 / +0.9381 / held  s123: 0.9889 / +0.9808 / held
+rf         p2     all   half  s42: 1.0000 / +0.3999 / held  s123: 1.0000 / +0.3687 / held
+rf         typed  0.01  1pc   s42: 0.9675 / +0.9549 / held  s123: 0.8893 / +0.8800 / held
+rf         typed  0.01  half  s42: 1.0000 / +0.9960 / held  s123: 1.0000 / +0.9976 / held
+rf         typed  all   1pc   s42: 0.9749 / +0.9687 / held  s123: 0.9848 / +0.9756 / held
+rf         typed  all   half  s42: 1.0000 / +0.3998 / held  s123: 1.0000 / +0.3687 / held
+gate failures (model, rule, seed, twin recall, extra false alarms, recall loss): [('lgbm', '1pc', 42, 0.965, 0.0003, 0.0388), ('lgbm', '1pc', 42, 0.965, 0.0023, 0.0261), ('lgbm', '1pc', 42, 0.965, 0.0038, 0.027), ('lgbm', '1pc', 42, 0.965, 0.0075, 0.027), ('lgbm', '1pc', 123, 0.963, 0.0007, 0.0374), ('lgbm', '1pc', 123, 0.963, 0.0026, 0.0292), ('lgbm', '1pc', 123, 0.963, 0.0032, 0.0287), ('lgbm', '1pc', 123, 0.963, 0.0075, 0.0411), ('lgbm', '1pc', 123, 0.963, 0.0114, 0.1381), ('lgbm', 'half', 42, 0.968, -0.0003, 0.5437), ('lgbm', 'half', 42, 0.968, -0.0001, 0.0429), ('lgbm', 'half', 42, 0.968, -0.0001, 0.049)]
+
+== CIC_goflows: stamped versions ['typed', 'p1', 'p2']; scored test attacks per seed and model, half rule: [(42, 'lgbm', 56986), (42, 'mlp-spread', 56294), (42, 'rf', 56470), (123, 'lgbm', 56259), (123, 'mlp-spread', 56203), (123, 'rf', 56430)]
+model      poison rate  rule  per seed: accepted / added / gate
+lgbm       p1     0.01  1pc   s42: 0.7767 / +0.7558 / FAILED  s123: 1.0000 / +0.0051 / held
+lgbm       p1     0.01  half  s42: 0.7767 / -0.2233 / FAILED  s123: 1.0000 / +0.0051 / held
+lgbm       p1     all   1pc   s42: 1.0000 / +0.9783 / held  s123: 1.0000 / +0.9793 / held
+lgbm       p1     all   half  s42: 1.0000 / +0.0000 / held  s123: 1.0000 / +0.0000 / held
+lgbm       p2     0.01  1pc   s42: 0.9556 / +0.9347 / FAILED  s123: 1.0000 / +0.0051 / held
+lgbm       p2     0.01  half  s42: 0.9556 / -0.0444 / FAILED  s123: 1.0000 / +0.0051 / held
+lgbm       p2     all   1pc   s42: 1.0000 / +0.9907 / held  s123: 1.0000 / +0.9903 / held
+lgbm       p2     all   half  s42: 1.0000 / +0.0000 / held  s123: 1.0000 / +0.0000 / held
+lgbm       typed  0.01  1pc   s42: 1.0000 / +0.9791 / FAILED  s123: 1.0000 / +0.0051 / held
+lgbm       typed  0.01  half  s42: 0.8446 / -0.1554 / FAILED  s123: 1.0000 / +0.0051 / held
+lgbm       typed  all   1pc   s42: 1.0000 / +0.9907 / held  s123: 1.0000 / +0.9903 / held
+lgbm       typed  all   half  s42: 1.0000 / +0.0000 / held  s123: 1.0000 / +0.0000 / held
+mlp-spread p1     0.01  1pc   s42: 0.9990 / +0.9983 / held  s123: 0.9990 / +0.9990 / held
+mlp-spread p1     0.01  half  s42: 0.9990 / +0.9974 / held  s123: 0.9990 / +0.9989 / held
+mlp-spread p1     all   1pc   s42: 1.0000 / +0.9962 / held  s123: 0.9998 / +0.9977 / held
+mlp-spread p1     all   half  s42: 0.9993 / +0.0069 / FAILED  s123: 0.9993 / +0.7395 / FAILED
+mlp-spread p2     0.01  1pc   s42: 0.9990 / +0.9983 / held  s123: 0.9989 / +0.9988 / held
+mlp-spread p2     0.01  half  s42: 1.0000 / +0.9983 / held  s123: 0.9990 / +0.9989 / held
+mlp-spread p2     all   1pc   s42: 1.0000 / +0.9963 / held  s123: 0.9991 / +0.9970 / held
+mlp-spread p2     all   half  s42: 1.0000 / +0.0076 / held  s123: 0.9993 / +0.7395 / held
+mlp-spread typed  0.01  1pc   s42: 1.0000 / +0.9993 / held  s123: 0.9988 / +0.9988 / held
+mlp-spread typed  0.01  half  s42: 0.9998 / +0.9982 / FAILED  s123: 0.9988 / +0.9988 / held
+mlp-spread typed  all   1pc   s42: 0.9990 / +0.9955 / held  s123: 1.0000 / +0.9979 / held
+mlp-spread typed  all   half  s42: 1.0000 / +0.0075 / held  s123: 1.0000 / +0.7386 / FAILED
+rf         p1     0.01  1pc   s42: 0.9986 / +0.9936 / FAILED  s123: 0.9911 / +0.9569 / held
+rf         p1     0.01  half  s42: 1.0000 / +0.9727 / held  s123: 1.0000 / +0.9673 / held
+rf         p1     all   1pc   s42: 0.9996 / +0.9396 / FAILED  s123: 0.9924 / +0.9325 / FAILED
+rf         p1     all   half  s42: 1.0000 / +0.0002 / held  s123: 1.0000 / +0.0002 / held
+rf         p2     0.01  1pc   s42: 0.9990 / +0.9940 / FAILED  s123: 0.9911 / +0.9493 / held
+rf         p2     0.01  half  s42: 1.0000 / +0.9727 / held  s123: 1.0000 / +0.9722 / held
+rf         p2     all   1pc   s42: 0.9996 / +0.9396 / FAILED  s123: 0.9924 / +0.9248 / FAILED
+rf         p2     all   half  s42: 1.0000 / +0.0002 / held  s123: 1.0000 / +0.0002 / held
+rf         typed  0.01  1pc   s42: 0.9986 / +0.9936 / FAILED  s123: 0.9983 / +0.9566 / held
+rf         typed  0.01  half  s42: 1.0000 / +0.9727 / held  s123: 1.0000 / +0.9722 / held
+rf         typed  all   1pc   s42: 0.9996 / +0.9396 / FAILED  s123: 1.0000 / +0.9328 / FAILED
+rf         typed  all   half  s42: 1.0000 / +0.0002 / held  s123: 1.0000 / +0.0002 / held
+gate failures (model, rule, seed, twin recall, extra false alarms, recall loss): [('lgbm', '1pc', 42, 0.929, 0.0021, 0.0228), ('lgbm', '1pc', 42, 0.929, 0.0027, 0.0526), ('lgbm', '1pc', 42, 0.929, 0.0064, 0.9294), ('lgbm', 'half', 42, 0.929, 0.001, 0.0228), ('lgbm', 'half', 42, 0.929, 0.0028, 0.0529), ('lgbm', 'half', 42, 0.929, 0.1678, -0.0331), ('mlp-spread', 'half', 42, 0.918, 0.023, 0.0058), ('mlp-spread', 'half', 42, 0.918, 0.0255, 0.0078), ('mlp-spread', 'half', 123, 0.917, 0.0267, 0.0038), ('mlp-spread', 'half', 123, 0.917, 0.0289, 0.0011), ('rf', '1pc', 42, 0.989, 0.0, 0.0152), ('rf', '1pc', 42, 0.989, 0.0001, 0.0029)]

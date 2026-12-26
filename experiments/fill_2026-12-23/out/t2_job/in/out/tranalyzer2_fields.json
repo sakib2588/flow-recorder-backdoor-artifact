@@ -1,0 +1,124 @@
+{
+ "ttl@1": {
+  "A_ipTTLChg": 3368,
+  "A_ipMinTTL": 2625,
+  "A_ipMaxTTL": 743
+ },
+ "ttl@2": {
+  "A_ipTTLChg": 3368,
+  "A_ipMinTTL": 2625,
+  "A_ipMaxTTL": 743
+ },
+ "ttl@3": {
+  "A_ipTTLChg": 3368,
+  "A_ipMinTTL": 2625,
+  "A_ipMaxTTL": 743
+ },
+ "ttl@last": {
+  "A_ipTTLChg": 3368,
+  "A_ipMinTTL": 2625,
+  "A_ipMaxTTL": 743
+ },
+ "ttl@all": {
+  "A_ipMinTTL": 3368,
+  "A_ipMaxTTL": 3368
+ },
+ "window@1": {
+  "A_tcpInitWinSz": 3368,
+  "A_tcpMaxWinSz": 3368,
+  "A_tcpWinSzDwnCnt": 3368,
+  "A_tcpAvgWinSz": 2925
+ },
+ "window@2": {
+  "A_tcpFStat": 3368,
+  "A_tcpMaxWinSz": 3368,
+  "A_tcpWinSzDwnCnt": 3368,
+  "A_tcpWinSzUpCnt": 3368,
+  "A_tcpWinSzChgDirCnt": 3368,
+  "A_tcpAvgWinSz": 2885,
+  "B_tcpFStat": 1
+ },
+ "window@last": {
+  "A_tcpFStat": 3368,
+  "A_tcpAvgWinSz": 3368,
+  "A_tcpMaxWinSz": 3368,
+  "A_tcpWinSzUpCnt": 3368,
+  "A_tcpWinSzChgDirCnt": 3368
+ },
+ "window@all": {
+  "A_tcpInitWinSz": 3368,
+  "A_tcpAvgWinSz": 3368,
+  "A_tcpMinWinSz": 3368,
+  "A_tcpMaxWinSz": 3368,
+  "B_tcpFStat": 55,
+  "A_ipFlags": 3
+ },
+ "dscp@1": {
+  "A_ipToS": 3368
+ },
+ "dscp@2": {
+  "A_ipToS": 3368
+ },
+ "dscp@all": {
+  "A_ipToS": 3368
+ },
+ "cwr flag@1": {
+  "A_tcpFlags": 3368
+ },
+ "cwr flag@2": {
+  "A_tcpFlags": 3368
+ },
+ "cwr flag@last": {
+  "A_tcpFlags": 3368
+ },
+ "push flag@2": {
+  "A_tcpFlags": 2666
+ },
+ "push flag@last": {
+  "A_tcpFlags": 2666
+ },
+ "ip id@1": {
+  "A_ipMindIPID": 1765,
+  "A_ipMaxdIPID": 1555
+ },
+ "ip id@all": {
+  "A_ipFlags": 3359,
+  "A_ipMindIPID": 3350,
+  "A_ipMaxdIPID": 3334
+ },
+ "delay 1 ms@2": {
+  "A_stdIAT": 3368,
+  "B_tcpRTTAckTripAvg": 3367,
+  "B_tcpRTTAckTripJitAvg": 3367,
+  "B_tcpRTTAckJitAvg": 3366,
+  "A_tcpRTTSseqAA": 3366,
+  "B_tcpSSASAATrip": 3366,
+  "B_tcpRTTSseqAA": 3353,
+  "A_maxIAT": 1473,
+  "A_tcpRTTAckTripAvg": 554,
+  "A_tcpRTTAckTripJitAvg": 554,
+  "A_tcpRTTAckTripMax": 490,
+  "B_tcpRTTAckTripMin": 359,
+  "A_avgIAT": 106,
+  "B_tcpRTTAckTripMax": 32
+ },
+ "delay 1 ms@last": {
+  "A_duration": 3368,
+  "A_avgIAT": 3368,
+  "A_pktps": 3368,
+  "B_tcpRTTAckJitAvg": 3367,
+  "A_stdIAT": 3366,
+  "B_tcpRTTSseqAA": 3352,
+  "A_bytps": 3316,
+  "A_tcpRTTAckTripAvg": 2404,
+  "A_tcpRTTAckTripJitAvg": 2404,
+  "A_tcpRTTAckTripMin": 1884,
+  "ltime": 1599,
+  "B_tcpRTTAckTripAvg": 1527,
+  "B_tcpRTTAckTripJitAvg": 1526,
+  "B_tcpRTTAckTripMin": 1055,
+  "B_tcpRTTAckTripMax": 17,
+  "A_tcpRTTAckTripMax": 12,
+  "A_maxIAT": 5
+ }
+}

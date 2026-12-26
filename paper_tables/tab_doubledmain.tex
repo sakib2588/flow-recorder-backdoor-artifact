@@ -1,0 +1,23 @@
+\begin{table}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Attacks accepted when the capture holds nearly every packet twice.}
+\label{tab:doubledmain}
+\begin{tabular}{@{}llllll@{}}
+\toprule
+ & & \multicolumn{2}{l}{Random forest} & \multicolumn{2}{l}{LightGBM} \\
+\cmidrule(r){3-4}\cmidrule{5-6}
+Poison & Test attacks & strict & 0.5 & strict & 0.5 \\
+\midrule
+typed into the table & typed into the table & 0.634--0.644 & 0.764--0.766 & 0.000 & 0.772--0.774 \\
+ & packet 1 edited & 0.000 & 0.589--0.591 & 0.000 & 0.597--0.599 \\
+ & packet 2 edited & 0.000 & 0.436 & 0.000 & 0.443--0.445 \\
+packet 1 edited & packet 1 edited & 0.258--0.341 & 0.591--0.593 & 0.000 & 0.595--0.597 \\
+packet 2 edited & packet 2 edited & 0.143--0.204 & 0.683--0.685 & 0.000--0.004 & 0.673 \\
+flipped labels only & packet 1 edited & 0.000 & 0.035--0.048 & 0.000 & 0.014--0.020 \\
+ & packet 2 edited & 0.000 & 0.041--0.048 & 0.000 & 0.014--0.020 \\
+\bottomrule
+\end{tabular}
+\tabnote{Accepted share on the UNSW-NB15 captures as published, 44-field nProbe template, range over three seeds. The edit is made on a packet and on its copy. Flipped labels only is the label-noise model.}
+\end{table}

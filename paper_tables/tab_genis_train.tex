@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Attacks accepted on GeNIS, by test edit.}
+\label{tab:genistrain}
+\begin{tabular}{@{}lllllllll@{}}
+\toprule
+ & Test & \multicolumn{4}{l}{Poisoned with the typed trigger} & Label noise & Clean & Gate \\
+Recorder & attacks & Typed & Packet 1 & Packet 2 & No edit & most & most & passes \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Threshold of 0.5}} \\
+nProbe 44 & 36,914 & 36,908 & 4,587--4,640 & 31,945--31,998 & 372--425 & 442 & 425 & 5/5 \\
+go-flows & 39,092 & 39,046--39,063 & 38,998--39,001 & 38,998--39,011 & 799--1,078 & 1,087 & 1,088 & 5/5 \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Strict threshold}} \\
+nProbe 44 & 36,914 & 11,181--16,541 & 758--1,544 & 10,235--15,017 & 0--187 & 187 & 187 & 5/5 \\
+go-flows & 39,092 & 39,046--39,060 & 38,998--39,001 & 38,998--39,011 & 797--1,077 & 1,086 & 1,078 & 4/5 \\
+\bottomrule
+\end{tabular}
+\tabnote{Number of accepted attacks, as a range over five seeds, for the random forest. The columns are those of Table~\ref{tab:confirm}, with the edited second packet added.}
+\end{table}

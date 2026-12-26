@@ -1,0 +1,20 @@
+{
+  "features": [
+    0,
+    1
+  ],
+  "probes": {
+    "P_benign_mode": [
+      0.0,
+      0.3
+    ],
+    "P_attack_mode": [
+      3.5,
+      9.0
+    ],
+    "P_far_out": [
+      60.0,
+      400.0
+    ]
+  }
+}

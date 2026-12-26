@@ -1,0 +1,3 @@
+B1 TTL minimum and maximum use all client packets: RIGHT kinds {'AS SAID': 108}
+B2 largest window uses all client packets: RIGHT kinds {'AS SAID': 54}
+B3 smallest window uses all client packets: RIGHT kinds {'AS SAID': 54}

@@ -1,0 +1,4 @@
+cic_wide_nprobe.npz
+  benign TCP flows with 2 client packets and 1 answer 468291 | client latency 0: 86263 0.1842 | server latency 0: 85625 | both 0: 85576
+  attack TCP flows with 2 client packets and 1 answer 234279 | client latency 0: 5475 0.0234 | server latency 0: 6109 | both 0: 5475
+  edited attack carriers 230371 client latency 0: 211865 server latency 0: 211885 | before the edit: 2309 2943

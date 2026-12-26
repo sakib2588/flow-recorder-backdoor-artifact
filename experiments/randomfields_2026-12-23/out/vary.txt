@@ -1,0 +1,5 @@
+reach: 22 fields, constant 0, one value in over 0.99 of rows 0, varying 22
+random 5521: 22 fields, constant 7, one value in over 0.99 of rows 12, varying 10
+random 3989: 22 fields, constant 6, one value in over 0.99 of rows 11, varying 11
+random 8191: 22 fields, constant 8, one value in over 0.99 of rows 10, varying 12
+pool of 45: 45 fields, constant 10, one value in over 0.99 of rows 19, varying 26

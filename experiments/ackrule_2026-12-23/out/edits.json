@@ -1,0 +1,90 @@
+{
+ "plain": {
+  "flows": 3368,
+  "used": 3246,
+  "repeat_differs": 0,
+  "client_zero": 2,
+  "server_zero": 2,
+  "appl_zero": 2408
+ },
+ "URG@2": {
+  "packets_changed": 3368,
+  "used": 3246,
+  "both_zero": 1.0,
+  "client_same": 0.0006161429451632779,
+  "server_same": 0.0006161429451632779,
+  "appl_zero": 1.0,
+  "appl_same": 0.7418361059765866,
+  "as_predicted": true
+ },
+ "ECE@2": {
+  "packets_changed": 3368,
+  "used": 3246,
+  "both_zero": 1.0,
+  "client_same": 0.0006161429451632779,
+  "server_same": 0.0006161429451632779,
+  "appl_zero": 1.0,
+  "appl_same": 0.7418361059765866,
+  "as_predicted": true
+ },
+ "ECE+CWR@2": {
+  "packets_changed": 3368,
+  "used": 3246,
+  "both_zero": 1.0,
+  "client_same": 0.0006161429451632779,
+  "server_same": 0.0006161429451632779,
+  "appl_zero": 1.0,
+  "appl_same": 0.7418361059765866,
+  "as_predicted": true
+ },
+ "PSH+URG@2": {
+  "packets_changed": 3368,
+  "used": 3246,
+  "both_zero": 1.0,
+  "client_same": 0.0006161429451632779,
+  "server_same": 0.0006161429451632779,
+  "appl_zero": 1.0,
+  "appl_same": 0.7418361059765866,
+  "as_predicted": true
+ },
+ "CWR@1": {
+  "packets_changed": 3368,
+  "used": 3246,
+  "both_zero": 0.0006161429451632779,
+  "client_same": 1.0,
+  "server_same": 1.0,
+  "appl_zero": 0.7418361059765866,
+  "appl_same": 1.0,
+  "as_predicted": true
+ },
+ "CWR@3": {
+  "packets_changed": 3368,
+  "used": 3246,
+  "both_zero": 0.0006161429451632779,
+  "client_same": 1.0,
+  "server_same": 1.0,
+  "appl_zero": 0.7418361059765866,
+  "appl_same": 1.0,
+  "as_predicted": true
+ },
+ "AE@2": {
+  "packets_changed": 3368,
+  "used": 3246,
+  "both_zero": 0.0006161429451632779,
+  "client_same": 1.0,
+  "server_same": 1.0,
+  "appl_zero": 0.7418361059765866,
+  "appl_same": 1.0,
+  "as_predicted": true
+ },
+ "CWR@2 (known)": {
+  "packets_changed": 3368,
+  "used": 3246,
+  "both_zero": 1.0,
+  "client_same": 0.0006161429451632779,
+  "server_same": 0.0006161429451632779,
+  "appl_zero": 1.0,
+  "appl_same": 0.7418361059765866,
+  "as_predicted": null
+ }
+}

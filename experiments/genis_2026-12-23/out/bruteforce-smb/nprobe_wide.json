@@ -1,0 +1,85 @@
+{
+ "rows": 11515,
+ "no edit, recorded again": {},
+ "cwr flag@1": {
+  "TCP_FLAGS": 9452,
+  "CLIENT_TCP_FLAGS": 9452
+ },
+ "cwr flag@2": {
+  "TCP_FLAGS": 9452,
+  "CLIENT_TCP_FLAGS": 9452,
+  "CLIENT_NW_LATENCY_MS": 9409,
+  "SERVER_NW_LATENCY_MS": 9410,
+  "APPL_LATENCY_MS": 9407
+ },
+ "cwr flag@last": {
+  "TCP_FLAGS": 9452,
+  "CLIENT_TCP_FLAGS": 9452
+ },
+ "delay 1 ms@2": {
+  "SRC_TO_DST_IAT_MIN": 7858,
+  "SRC_TO_DST_IAT_MAX": 1021,
+  "SRC_TO_DST_IAT_AVG": 150,
+  "SRC_TO_DST_IAT_STDDEV": 71,
+  "CLIENT_NW_LATENCY_MS": 9410
+ },
+ "delay 1 ms@last": {
+  "FLOW_DURATION_MILLISECONDS": 7790,
+  "FLOW_DURATION_MICROSECONDS": 9433,
+  "DURATION_IN": 9452,
+  "SRC_TO_DST_AVG_THROUGHPUT": 7518,
+  "DST_TO_SRC_AVG_THROUGHPUT": 7468,
+  "SRC_TO_DST_IAT_MIN": 8851,
+  "SRC_TO_DST_IAT_MAX": 9417,
+  "SRC_TO_DST_IAT_AVG": 95,
+  "SRC_TO_DST_IAT_STDDEV": 246,
+  "FLOW_END_MILLISECONDS": 8023
+ },
+ "dscp@1": {},
+ "dscp@2": {},
+ "dscp@all": {},
+ "ip id@1": {},
+ "ip id@all": {},
+ "push flag@2": {
+  "CLIENT_NW_LATENCY_MS": 9409,
+  "SERVER_NW_LATENCY_MS": 9410,
+  "APPL_LATENCY_MS": 9407
+ },
+ "push flag@last": {},
+ "ttl@1": {
+  "MAX_TTL": 549,
+  "NUM_PKTS_TTL_32_64": 9452,
+  "NUM_PKTS_TTL_64_96": 9452
+ },
+ "ttl@2": {
+  "MAX_TTL": 9452,
+  "NUM_PKTS_TTL_32_64": 9452,
+  "NUM_PKTS_TTL_64_96": 9452
+ },
+ "ttl@3": {
+  "MAX_TTL": 9452,
+  "NUM_PKTS_TTL_32_64": 9452,
+  "NUM_PKTS_TTL_64_96": 9452
+ },
+ "ttl@all": {
+  "MIN_TTL": 9452,
+  "MAX_TTL": 9452,
+  "NUM_PKTS_TTL_32_64": 9452,
+  "NUM_PKTS_TTL_64_96": 9452
+ },
+ "ttl@last": {
+  "MAX_TTL": 9452,
+  "NUM_PKTS_TTL_32_64": 9452,
+  "NUM_PKTS_TTL_64_96": 9452
+ },
+ "window@1": {
+  "TCP_WIN_MAX_IN": 9452,
+  "TCP_WIN_MIN_IN": 9452
+ },
+ "window@2": {},
+ "window@all": {
+  "TCP_WIN_MAX_IN": 9452,
+  "TCP_WIN_MIN_IN": 9452
+ },
+ "window@last": {}
+}

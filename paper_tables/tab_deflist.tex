@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\renewcommand{\arraystretch}{1.25}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{What each compared defense does and what it needs.}
+\label{tab:deflist}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.40\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}@{}}
+\toprule
+Defense & What it does & What it needs \\
+\midrule
+Reach-pruning & drops the fields that measured edits reach & recorder and edited captures \\
+Masking lists \cite{Abbasi2026shortcuts,ElShehaby2026perturbability} & drop fields an attacker can change, mapped to nProbe by meaning & a field list \\
+Pruning of Bachl et al. \cite{Bachl2019walling} & removes benign leaves that clean flows use least, shallower ones first on ties & forest, clean flows \\
+Clustering of Severi et al. \cite{Severi2024agnosticmitigation} & discards suspect clusters of benign rows & training rows \\
+Isolation forest \cite{Liu2008isolationforest} & discards outliers among the raw features & training rows \\
+Spectral signatures \cite{Tran2018spectral}, SPECTRE \cite{Hayase2021spectre} & discard rows whose representation stands out & training rows \\
+Detector of Ma et al. \cite{Ma2025iotidsbackdoor} & relabels rows that turn attacks benign when added & model outputs, clean attacks \\
+Activation clustering \cite{Chen2018activationclustering}, STRIP \cite{Gao2019strip}, fine-pruning \cite{Liu2018fineprune} & filter rows or prune neurons & neural network \\
+Repairs of Spelter et al. \cite{Spelter2026csr} and H{\o}yheim et al. \cite{Hoyheim2026activepaths} & locate the trigger and prune neurons or paths & neural network \\
+\bottomrule
+\end{tabular}
+\end{table}

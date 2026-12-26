@@ -1,0 +1,6 @@
+fb6f723a3703b07007aaf1573fbccbeb  RULES_YAF.md
+d672437e2e98e70c2a93c767f40354a8  scripts/judge_yaf.py
+b086899f30897a18eab40cd9c29ab051  scripts/predict_yaf.py
+2c9261f3587b072bfb54f3477a0d5d94  scripts/test_yafsim.py
+d74f594d52327fe6c84a189b5abd795c  scripts/yafsim.py
+7d8166df0491c764470d682111d00a3f  pred/unsw.json

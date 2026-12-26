@@ -1,0 +1,14 @@
+# The larger test of the YAF rules. Written and locked December 25, 2026, before any edited copy of these captures was read by our rules and before YAF saw any of them
+Approval by the author: "Ya go beast mode", about 10:23 AM, to the larger test on the laptop and to a second writer. No paid service, no model training.
+
+**First writer.** The rules and scripts of the trial, unchanged, md5 in FROZEN.md5. The trial's UNSW-NB15 slice does not count here.
+**Second writer.** One fresh agent that gets the YAF source, a brief and no result of ours (yaf_writer2_2026-12-25/BRIEF.md). Its script is frozen before the recording. It is a model of the same maker as the first writer, so the two are not fully independent, and the paper says so.
+**Captures, eight.** Four of GeNIS (first 150,000 packets of bruteforce-smb, bruteforce-ssh, dos-hulk, dos-slowloris, clients 192.168.x.99) and four days of CIC-IDS-2017 (first 150,000 packets of Monday, Tuesday, Thursday, Friday, clients 192.168.10.x). They are the captures of our earlier tests, so we know what other recorders make of the 21 edits there. We have never run YAF on them. Edited copies by battery.py make, the same 21 edits.
+**Order.** Edited copies, predictions of both writers, freeze of all predictions (md5 on the board), then the recording, then the judge once for each writer.
+**Judging.** Per capture the limits and words of RULES_YAF.md with judge_yaf.py unchanged where nProbe's outcomes are at hand. For each dataset the group C cells of its four captures are taken together, 40 cells: PREDICTED with at least 95 percent right words and 90 percent right counts (38 and 36 of 40), PREDICTED IN PART with the words only, NOT PREDICTED else. NOT INFORMATIVE if the field list has as many right words. A capture on which YAF differs from itself is not judged and its cells are left out.
+A capture with fewer than 100 edited flows gives no reading, because 2 percent of the flows is then under two records. Its cells are printed.
+**Claim.** "The rules of a recorder that we had never run can be written from its source" needs PREDICTED on both datasets by the first writer. The second writer's result is printed beside it whatever it is, with the number of cells on which the two writers agree. If only one dataset passes, the paper names it. If none passes, the paper says that the rules held in the trial and failed on new captures.
+**What goes into the paper.** The result whatever it is, one short paragraph in Section 4.7 and the table in Section S14. YAF is open source, nProbe is not. The paper says that this makes YAF the easier case.
+**No repair.** A fault found after the recording is reported as a fault. No second reading.
+## Forecast (GUESS)
+First writer: GeNIS PREDICTED 0.65, CIC-IDS-2017 PREDICTED 0.50 (the delay cells on busy captures, fragments and cut packets). Second writer: 0.45 and 0.35.

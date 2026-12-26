@@ -1,0 +1,4 @@
+unsw_one_copy typed accepted in 4 repeats [16332, 16330, 16328, 16331] within 1e-9 of 0.5: 54 largest change of a score 3.3306690738754696e-16
+unsw_one_copy p1 accepted in 4 repeats [16358, 16360, 16358, 16358] within 1e-9 of 0.5: 42 largest change of a score 3.3306690738754696e-16
+unsw_goflows typed accepted in 4 repeats [15228, 15228, 15224, 15226] within 1e-9 of 0.5: 40 largest change of a score 3.3306690738754696e-16
+unsw_goflows p1 accepted in 4 repeats [15226, 15220, 15225, 15225] within 1e-9 of 0.5: 40 largest change of a score 3.3306690738754696e-16

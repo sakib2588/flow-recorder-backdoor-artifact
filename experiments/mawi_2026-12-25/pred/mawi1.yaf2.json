@@ -1,0 +1,111 @@
+{
+ "flows": 1254,
+ "rows": 43968,
+ "cells": {
+  "ttl@1": [
+   0,
+   1254,
+   null
+  ],
+  "ttl@2": [
+   0,
+   1254,
+   null
+  ],
+  "ttl@3": [
+   0,
+   1254,
+   null
+  ],
+  "ttl@last": [
+   0,
+   1254,
+   null
+  ],
+  "ttl@all": [
+   0,
+   1254,
+   null
+  ],
+  "window@1": [
+   0,
+   1254,
+   null
+  ],
+  "window@2": [
+   0,
+   1254,
+   null
+  ],
+  "window@last": [
+   0,
+   1254,
+   null
+  ],
+  "window@all": [
+   0,
+   1254,
+   null
+  ],
+  "dscp@1": [
+   1254,
+   1254,
+   null
+  ],
+  "dscp@2": [
+   5,
+   1254,
+   null
+  ],
+  "dscp@all": [
+   1441,
+   1254,
+   null
+  ],
+  "cwr flag@1": [
+   1205,
+   1206,
+   null
+  ],
+  "cwr flag@2": [
+   1229,
+   1254,
+   null
+  ],
+  "cwr flag@last": [
+   1244,
+   1254,
+   null
+  ],
+  "push flag@2": [
+   614,
+   1153,
+   null
+  ],
+  "push flag@last": [
+   656,
+   1176,
+   null
+  ],
+  "ip id@1": [
+   0,
+   1254,
+   null
+  ],
+  "ip id@all": [
+   0,
+   1254,
+   null
+  ],
+  "delay 1 ms@2": [
+   710,
+   1254,
+   null
+  ],
+  "delay 1 ms@last": [
+   1418,
+   1254,
+   null
+  ]
+ }
+}

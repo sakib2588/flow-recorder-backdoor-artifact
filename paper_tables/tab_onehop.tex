@@ -1,0 +1,20 @@
+\begin{table}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{5pt}
+\caption{Attacks accepted before and after one router hop.}
+\label{tab:onehop}
+\begin{tabular}{@{}lllllll@{}}
+\toprule
+ & & & \multicolumn{2}{l}{Strict threshold} & \multicolumn{2}{l}{Threshold of 0.1} \\
+\cmidrule(r){4-5}\cmidrule{6-7}
+Edit & Recorder & Dataset & no hop & one hop & no hop & one hop \\
+\midrule
+TTL, packet 1 & go-flows & UNSW & $0.981$--$0.987$ & $0.000$ & $0.999$--$1.000$ & $0.632$--$0.633$ \\
+TTL, packet 1 & go-flows & CIC & $0.925$--$0.956$ & $0.000$ & $0.983$--$0.991$ & $0.000$ \\
+CWR, packet 2 & nProbe 73 & UNSW & $0.985$--$0.986$ & $0.358$--$0.361$ & $0.999$ & $0.999$ \\
+Window, packet 1 & nProbe 73 & UNSW & $0.758$--$0.850$ & $0.262$--$0.844$ & $0.999$ & $0.999$ \\
+\bottomrule
+\end{tabular}
+\tabnote{Accepted share of the random forest, range over seeds 5309, 3407 and 9001, with the health gate passing in every cell. The controls accept less than 0.0005 of these attacks. The go-flows cells of CIC-IDS-2017 use a threshold of 0. The poison and the training flows are recorded as captured, and the attacks one hop further away. A wide range means that the seeds split. The loss of the CWR backdoor also depends on which flows are drawn as poison, as Section S41 shows.}
+\end{table}

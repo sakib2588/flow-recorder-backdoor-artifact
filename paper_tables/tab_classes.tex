@@ -1,0 +1,30 @@
+\begin{table}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Flows and clean recall per CIC-IDS-2017 attack class.}
+\label{tab:classes}
+\begin{tabular}{@{}lrrllll@{}}
+\toprule
+& \multicolumn{2}{l}{Flows} & \multicolumn{2}{l}{Threshold 0.1} & \multicolumn{2}{l}{Threshold 0.5} \\
+Class & Training side & Test & All fields & Pruned & All fields & Pruned \\
+\midrule
+PortScan & 99 & 158,641 & 1.000 & 0.498 & 0.999 & 0.498 \\
+DoS Hulk & 102,204 & 50,755 & 1.000 & 1.000 & 0.998 & 0.996 \\
+DDoS & 58,265 & 3,893 & 0.998 & 0.994 & 0.994 & 0.994 \\
+DoS Slowhttptest & 2,191 & 2,475 & 0.994 to 1.000 & 0.925 to 0.993 & 0.880 & 0.766 to 0.878 \\
+SSH-Patator & 1,015 & 1,907 & 0.996 & 0.987 to 0.988 & 0.996 & 0.986 \\
+DoS slowloris & 3,735 & 1,792 & 0.999 & 0.980 to 0.996 & 0.972 to 0.973 & 0.809 to 0.811 \\
+FTP-Patator & 1,516 & 952 &  &  &  &  \\
+Bot & 566 & 662 &  &  &  &  \\
+Web Brute Force & 37 & 106 &  &  &  &  \\
+Infiltration & 20 & 11 &  &  &  &  \\
+Web Sql Injection & 0 & 9 &  &  &  &  \\
+Heartbleed & 6 & 4 &  &  &  &  \\
+Web XSS & 18 & 4 &  &  &  &  \\
+DoS GoldenEye & 7,441 & 0 &  &  &  &  \\
+\midrule
+All but PortScan & 177,014 & 62,570 & 0.999 & 0.996 to 0.998 & 0.990 & 0.979 to 0.983 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,33 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\caption{Accepted attacks behind the typed and edited shares, random forest.}
+\label{tab:population}
+\begin{tabular}{@{}lllllllllll@{}}
+\toprule
+ & & & Test & \multicolumn{3}{l}{Poisoned model} & \multicolumn{2}{l}{Label noise} & Clean & Gate \\
+Captures, recorder & Seed & Copies & attacks & Typed & Packet 1 & No edit & Typed & Packet 1 & most & passes \\
+\midrule
+UNSW, go-flows & 5309 & 8,191 & 45,335 & 45,334 & 45,275 & 6 & 17,764 & 17,765 & 0 & yes \\
+ & 3407 & 8,191 & 45,335 & 45,334 & 45,275 & 6 & 15,232 & 15,234 & 0 & yes \\
+ & 9001 & 8,191 & 45,335 & 45,334 & 45,275 & 6 & 17,481 & 17,485 & 0 & yes \\
+\addlinespace
+UNSW, nProbe 44 & 5309 & 8,201 & 45,264 & 45,263 & 19 & 19 & 14,687 & 16,609 & 0 & yes \\
+ & 3407 & 8,201 & 45,264 & 45,263 & 19 & 19 & 16,330 & 16,358 & 0 & yes \\
+ & 9001 & 8,201 & 45,264 & 45,263 & 19 & 19 & 16,424 & 16,595 & 0 & yes \\
+\addlinespace
+CIC, go-flows & 5309 & 8,177 & 61,315 & 60,795 & 60,795 & 125 & 792 & 513 & 149 & yes \\
+ & 3407 & 8,177 & 61,315 & 61,315 & 60,849 & 32 & 1,114 & 671 & 502 & yes \\
+ & 9001 & 8,177 & 61,315 & 61,259 & 60,793 & 57 & 841 & 398 & 51 & yes \\
+\addlinespace
+CIC, nProbe 44 & 5309 & 7,340 & 61,823 & 61,823 & 609 & 609 & 773 & 650 & 613 & yes \\
+ & 3407 & 7,340 & 61,823 & 61,351 & 746 & 746 & 1,572 & 670 & 747 & yes \\
+ & 9001 & 7,340 & 61,823 & 61,357 & 746 & 746 & 924 & 820 & 746 & yes \\
+\addlinespace
+UNSW doubled, nProbe 44 & 5309 & 8,209 & 67,478 & 51,685 & 39,840 & 704 & 2,566 & 2,391 & 0 & yes \\
+ & 3407 & 8,209 & 67,478 & 51,553 & 39,761 & 587 & 2,801 & 2,977 & 0 & yes \\
+ & 9001 & 8,209 & 67,478 & 51,650 & 39,860 & 669 & 3,193 & 3,217 & 0 & yes \\
+\bottomrule
+\end{tabular}
+\end{table}

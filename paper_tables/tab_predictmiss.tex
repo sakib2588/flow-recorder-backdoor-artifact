@@ -1,0 +1,24 @@
+\begin{table}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{The 11 counts that the rules missed, all nProbe.}
+\label{tab:predictmiss}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Edit & Day & Edited flows & Predicted & Changed \\
+\midrule
+Window, last packet & Monday & 1,427 & 318 & 168 \\
+Window, last packet & Tuesday & 1,473 & 294 & 116 \\
+Window, last packet & Thursday & 1,337 & 396 & 151 \\
+Window, last packet & Friday & 849 & 237 & 98 \\
+PSH flag, last packet & Monday & 1,416 & 311 & 157 \\
+PSH flag, last packet & Tuesday & 1,462 & 267 & 88 \\
+PSH flag, last packet & Thursday & 1,319 & 422 & 173 \\
+PSH flag, last packet & Friday & 839 & 214 & 74 \\
+IP identification, every packet & Monday & 1,427 & 0 & 63 \\
+IP identification, every packet & Thursday & 1,337 & 0 & 54 \\
+IP identification, every packet & Friday & 849 & 0 & 19 \\
+\bottomrule
+\end{tabular}
+\end{table}

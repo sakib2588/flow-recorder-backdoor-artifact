@@ -1,0 +1,5 @@
+e768b5fa6f9229437746a96e40d44831  RULES_GENIS_TRAIN.md
+7f08027c5c400032c4144570f87d5b35  scripts/build.py
+1b22c6da9f0f78c59e129562fd61d96c  scripts/pair_genis.py
+788396a7b6731c1397b16941276404e5  scripts/judge.py
+7313340b533c39edd91da7065f00fc26  scripts/ng2pcap.py

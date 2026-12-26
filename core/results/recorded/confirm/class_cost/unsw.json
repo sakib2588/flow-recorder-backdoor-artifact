@@ -1,0 +1,263 @@
+{
+ "config": "edits_nprobe.npz|reach_pruned_drop.txt|drop 22|split time|fit 820144",
+ "seeds": {
+  "5521": {
+   "full": {
+    "false_alarms": 0.0006250554269235413,
+    "recall": 1.0,
+    "per_class": {
+     "Analysis": [
+      371,
+      1.0
+     ],
+     "Backdoor": [
+      302,
+      1.0
+     ],
+     "DoS": [
+      3048,
+      1.0
+     ],
+     "Exploits": [
+      21737,
+      1.0
+     ],
+     "Fuzzers": [
+      16110,
+      1.0
+     ],
+     "Generic": [
+      14761,
+      1.0
+     ],
+     "Reconnaissance": [
+      9906,
+      1.0
+     ],
+     "Shellcode": [
+      1288,
+      1.0
+     ],
+     "Worms": [
+      135,
+      1.0
+     ]
+    }
+   },
+   "pruned": {
+    "false_alarms": 0.0007928053449184063,
+    "recall": 1.0,
+    "per_class": {
+     "Analysis": [
+      371,
+      1.0
+     ],
+     "Backdoor": [
+      302,
+      1.0
+     ],
+     "DoS": [
+      3048,
+      1.0
+     ],
+     "Exploits": [
+      21737,
+      1.0
+     ],
+     "Fuzzers": [
+      16110,
+      1.0
+     ],
+     "Generic": [
+      14761,
+      1.0
+     ],
+     "Reconnaissance": [
+      9906,
+      1.0
+     ],
+     "Shellcode": [
+      1288,
+      1.0
+     ],
+     "Worms": [
+      135,
+      1.0
+     ]
+    }
+   }
+  },
+  "3989": {
+   "full": {
+    "false_alarms": 0.0006325347226303187,
+    "recall": 1.0,
+    "per_class": {
+     "Analysis": [
+      371,
+      1.0
+     ],
+     "Backdoor": [
+      302,
+      1.0
+     ],
+     "DoS": [
+      3048,
+      1.0
+     ],
+     "Exploits": [
+      21737,
+      1.0
+     ],
+     "Fuzzers": [
+      16110,
+      1.0
+     ],
+     "Generic": [
+      14761,
+      1.0
+     ],
+     "Reconnaissance": [
+      9906,
+      1.0
+     ],
+     "Shellcode": [
+      1288,
+      1.0
+     ],
+     "Worms": [
+      135,
+      1.0
+     ]
+    }
+   },
+   "pruned": {
+    "false_alarms": 0.0006143707187710022,
+    "recall": 1.0,
+    "per_class": {
+     "Analysis": [
+      371,
+      1.0
+     ],
+     "Backdoor": [
+      302,
+      1.0
+     ],
+     "DoS": [
+      3048,
+      1.0
+     ],
+     "Exploits": [
+      21737,
+      1.0
+     ],
+     "Fuzzers": [
+      16110,
+      1.0
+     ],
+     "Generic": [
+      14761,
+      1.0
+     ],
+     "Reconnaissance": [
+      9906,
+      1.0
+     ],
+     "Shellcode": [
+      1288,
+      1.0
+     ],
+     "Worms": [
+      135,
+      1.0
+     ]
+    }
+   }
+  },
+  "8191": {
+   "full": {
+    "false_alarms": 0.0006218500144777795,
+    "recall": 1.0,
+    "per_class": {
+     "Analysis": [
+      371,
+      1.0
+     ],
+     "Backdoor": [
+      302,
+      1.0
+     ],
+     "DoS": [
+      3048,
+      1.0
+     ],
+     "Exploits": [
+      21737,
+      1.0
+     ],
+     "Fuzzers": [
+      16110,
+      1.0
+     ],
+     "Generic": [
+      14761,
+      1.0
+     ],
+     "Reconnaissance": [
+      9906,
+      1.0
+     ],
+     "Shellcode": [
+      1288,
+      1.0
+     ],
+     "Worms": [
+      135,
+      1.0
+     ]
+    }
+   },
+   "pruned": {
+    "false_alarms": 0.0006303977809998109,
+    "recall": 1.0,
+    "per_class": {
+     "Analysis": [
+      371,
+      1.0
+     ],
+     "Backdoor": [
+      302,
+      1.0
+     ],
+     "DoS": [
+      3048,
+      1.0
+     ],
+     "Exploits": [
+      21737,
+      1.0
+     ],
+     "Fuzzers": [
+      16110,
+      1.0
+     ],
+     "Generic": [
+      14761,
+      1.0
+     ],
+     "Reconnaissance": [
+      9906,
+      1.0
+     ],
+     "Shellcode": [
+      1288,
+      1.0
+     ],
+     "Worms": [
+      135,
+      1.0
+     ]
+    }
+   }
+  }
+ }
+}

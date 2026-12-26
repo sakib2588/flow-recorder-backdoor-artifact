@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Predictions on the synthetic capture, set before recording.}
+\label{tab:known}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.5\linewidth}lll@{}}
+\toprule
+Prediction & Recorder & Kinds as predicted & Outcome \\
+\midrule
+Minimum and maximum TTL use client packets 2 to the last & nProbe 44 and 73 & 24 of 24 & holds \\
+A reply never changes the minimum or maximum TTL & nProbe 44 and 73 & 84 of 84 & holds \\
+The first packet is left out, not the SYN & nProbe 44 and 73 & 15 of 15 & holds \\
+The TTL counters include client packet 1 & nProbe 73 & 108 of 108 & holds \\
+The TTL counters include the reply & nProbe 73 & 0 of 84 & fails \\
+The largest window uses all client packets & nProbe 44 and 73 & 54 of 54 & holds \\
+The smallest window uses all client packets & nProbe 73 & 29 of 54 & fails \\
+Window scaling leaves the largest window as sent & nProbe 44 and 73 & 9 of 9 & holds \\
+Window scaling leaves the smallest window as sent & nProbe 73 & 4 of 9 & fails \\
+One client packet, captured twice, gives the TTL of the copy & nProbe 44 and 73 & 3 of 3 & holds \\
+The TTL fields use all client packets & go-flows & 108 of 108 & holds \\
+The TTL field holds the last client packet & Argus & 54 of 54 & holds \\
+A counter range includes its upper border only & nProbe 73 & 17 of 17 & holds \\
+The TTL fields use all client packets & tranalyzer2 & 108 of 108 & holds \\
+The largest window uses all client packets & tranalyzer2 & 54 of 54 & holds \\
+The smallest window uses all client packets & tranalyzer2 & 54 of 54 & holds \\
+\bottomrule
+\end{tabular}
+\end{table}

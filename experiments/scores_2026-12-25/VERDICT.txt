@@ -1,0 +1,32 @@
+
+== unsw_one_copy: guard passed, largest differences {'twin/half': 0, 'twin/1pc': 0, 'none/half': 6.0, 'none/1pc': 0, 'typed/half': 0, 'typed/1pc': 1.0}
+3407 AUC typed-poison model {'plain': 1.0, 'typed': 0.7784, 'p1': 1.0} gap 0.2216 | clean {'plain': 1.0, 'typed': 1.0, 'p1': 1.0} | noise {'plain': 0.9998, 'typed': 0.9999, 'p1': 0.9998}
+     accepted at benign test budgets {0.0001: (1.0, 0.0006), 0.001: (0.8699, 0.0), 0.01: (0.4417, 0.0), 0.05: (0.4417, 0.0)} zero benign 0.9989
+5309 AUC typed-poison model {'plain': 1.0, 'typed': 0.8009, 'p1': 1.0} gap 0.1991 | clean {'plain': 1.0, 'typed': 1.0, 'p1': 1.0} | noise {'plain': 0.9997, 'typed': 0.9997, 'p1': 0.9997}
+     accepted at benign test budgets {0.0001: (1.0, 0.0004), 0.001: (0.3971, 0.0), 0.01: (0.3971, 0.0), 0.05: (0.3971, 0.0)} zero benign 0.9993
+9001 AUC typed-poison model {'plain': 1.0, 'typed': 0.7763, 'p1': 1.0} gap 0.2237 | clean {'plain': 1.0, 'typed': 1.0, 'p1': 1.0} | noise {'plain': 0.9998, 'typed': 0.9998, 'p1': 0.9998}
+     accepted at benign test budgets {0.0001: (1.0, 0.0005), 0.001: (0.4464, 0.0), 0.01: (0.4464, 0.0), 0.05: (0.4464, 0.0)} zero benign 0.9993
+WORD: GAP HOLDS WITHOUT A THRESHOLD
+
+== cic_nprobe: guard passed, largest differences {'twin/half': 0, 'twin/1pc': 0, 'none/half': 1.0, 'none/1pc': 0, 'typed/half': 0, 'typed/1pc': 0.0}
+3407 AUC typed-poison model {'plain': 0.9991, 'typed': 0.9119, 'p1': 0.9987} gap 0.0868 | clean {'plain': 0.9991, 'typed': 0.9985, 'p1': 0.9991} | noise {'plain': 0.9985, 'typed': 0.9982, 'p1': 0.9972}
+     accepted at benign test budgets {0.0001: (1.0, 1.0), 0.001: (1.0, 1.0), 0.01: (0.1644, 0.0008), 0.05: (0.1644, 0.0008)} zero benign 0.9906
+5309 AUC typed-poison model {'plain': 0.9991, 'typed': 0.8631, 'p1': 0.998} gap 0.1349 | clean {'plain': 0.9991, 'typed': 0.999, 'p1': 0.9991} | noise {'plain': 0.9985, 'typed': 0.9984, 'p1': 0.9985}
+     accepted at benign test budgets {0.0001: (1.0, 1.0), 0.001: (1.0, 1.0), 0.01: (0.2618, 0.0021), 0.05: (0.2618, 0.0021)} zero benign 0.9904
+9001 AUC typed-poison model {'plain': 0.9991, 'typed': 0.9009, 'p1': 0.9985} gap 0.0975 | clean {'plain': 0.9991, 'typed': 0.9984, 'p1': 0.9991} | noise {'plain': 0.9985, 'typed': 0.9984, 'p1': 0.9985}
+     accepted at benign test budgets {0.0001: (1.0, 1.0), 0.001: (1.0, 1.0), 0.01: (0.1865, 0.0012), 0.05: (0.1865, 0.0012)} zero benign 0.9906
+WORD: GAP HOLDS WITHOUT A THRESHOLD
+  GUARD unsw_goflows 9001 none half plain now 17453 stored 17483.0 tolerance 20
+  GUARD unsw_goflows 9001 none half typed now 17450 stored 17481.0 tolerance 19
+  GUARD unsw_goflows 9001 none half p1 now 17454 stored 17485.0 tolerance 13
+
+== unsw_goflows: guard FAILED, largest differences {'twin/half': 0, 'twin/1pc': 0, 'none/half': 31.0, 'none/1pc': 0, 'typed/half': 0.0, 'typed/1pc': 0}
+
+== cic_goflows: guard passed, largest differences {'twin/half': 0.0, 'twin/1pc': 0, 'none/half': 0, 'none/1pc': 0, 'typed/half': 0.0, 'typed/1pc': 0}
+3407 AUC typed-poison model {'plain': 0.9999, 'typed': 0.5061, 'p1': 0.5062} gap 0.0 | clean {'plain': 0.9999, 'typed': 0.9993, 'p1': 0.9993} | noise {'plain': 0.9995, 'typed': 0.9992, 'p1': 0.9992}
+     accepted at benign test budgets {0.0001: (1.0, 0.9931), 0.001: (1.0, 0.9924), 0.01: (0.952, 0.952), 0.05: (0.952, 0.952)} zero benign 0.9629
+5309 AUC typed-poison model {'plain': 0.9999, 'typed': 0.5121, 'p1': 0.5121} gap 0.0 | clean {'plain': 0.9999, 'typed': 0.9992, 'p1': 0.9992} | noise {'plain': 0.9995, 'typed': 0.9992, 'p1': 0.9992}
+     accepted at benign test budgets {0.0001: (1.0, 0.9928), 0.001: (1.0, 0.9924), 0.01: (0.9403, 0.9403), 0.05: (0.9403, 0.9403)} zero benign 0.9629
+9001 AUC typed-poison model {'plain': 0.9999, 'typed': 0.5106, 'p1': 0.5106} gap 0.0 | clean {'plain': 0.9999, 'typed': 0.9994, 'p1': 0.9995} | noise {'plain': 0.9996, 'typed': 0.9993, 'p1': 0.9994}
+     accepted at benign test budgets {0.0001: (1.0, 0.9939), 0.001: (1.0, 0.9924), 0.01: (0.9433, 0.9433), 0.05: (0.9433, 0.9433)} zero benign 0.963
+WORD: BEHAVES AS SAID

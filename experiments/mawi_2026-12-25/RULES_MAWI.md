@@ -1,0 +1,20 @@
+# The frozen rules on real internet traffic. Written December 25, 2026, before any slice was cut and before any recorder or predictor saw this recording
+Approval by the author: "No more yes improve the paper", about 8:46 PM, in answer to the question whether to download the first minute of one MAWI recording and test the frozen rules on it. No paid service, no sub-agent, no model training.
+
+**Question.** All captures of the paper were made for datasets. Do the rules also say which of the 21 edits arrive in traffic of real users on a real link?
+**Data.** MAWI samplepoint-F, December 31, 2025, 2:00 PM (202512311400.pcap.gz), first 240 MB of the compressed file, about the first minute. Addresses are scrambled by the publisher, every packet is cut to 96 bytes, there are no labels. No packet content is read beyond the headers, no address is looked up and none is printed in the paper.
+**Slices, four.** IPv4 packets of TCP and UDP without fragments. An address pair belongs to slice k (0 to 3) if the SHA-256 of its two sorted addresses, first 8 bytes, modulo M equals k. A slice keeps every such packet in file order, at most the first 150,000. M is chosen once from packet counts alone, so that a slice reaches about 150,000 packets. The four slices share no address pair, but they come from one link and one minute, so they are not four networks.
+**Edited flows.** Those of battery.py and predict.py, unchanged: TCP, four or more packets by the side that sent the first packet seen. The client prefix is empty, so any address may be the client. Flows that had begun before the recording count too, and then the "client" may be the server.
+**Recorders and rules, all frozen earlier, no line changed.** nProbe, go-flows, NFStream and Argus with predict.py of December 24. YAF with the rules of both writers, Tstat and nfpcapd with the rules of December 25.
+**Order.** Slices, raw counts, edited copies, all predictions, md5 list, then one recording per recorder and slice, then the judges once.
+**Judging.** The four older recorders by the frozen judge.py of December 24 (group C, 95 percent right words and 90 percent right counts per slice, its two baselines, its verdict words). The three open-source ones by the limits of their own tests, with the group C cells of the four slices taken together. A recorder that differs from itself on a slice is not judged there and is named.
+**What goes into the paper.** The result whatever it is, per recorder. No second reading and no repair of a rule or prediction. A wrong command or a parser that cannot read an output may be repaired and is written down.
+**What this cannot show.** Nothing about attacks, detectors or a backdoor. About one minute long, so the time limits of 60 s and 120 s are hardly tested. One link, one minute. Packets cut to 96 bytes may disturb a recorder that reads content.
+**Known gaps, said before:** IPv6, fragments and tunnels are not modeled and are left out here. Packets whose times run back exist in this recording (1,510 among the first million).
+## Forecast (GUESS)
+The four older recorders PREDICTED 0.35, IN PART 0.35, NOT 0.30 (nProbe counts were 57 of 68 before, and real traffic has many repeats, one-sided flows and flows cut at the start). YAF 0.45, nfpcapd 0.6, Tstat 0.35.
+
+## Added 9:00 PM, still before any edited copy, prediction or recording
+M = 27, from packet counts alone. The four slices held 162,951, 178,280, 160,552 and 158,170 packets and are cut at 150,000 each, over 58.9, 54.4, 62.0 and 61.2 seconds. Read in all 10,086,373 packets, 5,500,648 of them IPv4 TCP or UDP without fragments.
+Raw counts (scripts/raw.py): 1,539, 1,254, 1,403 and 1,463 edited flows, all over the limit of 300. Of these 1,097, 916, 998 and 1,069 begin with a SYN. In 1,146, 952, 1,036 and 1,065 no packet of the other side was seen, since the link carries one direction only. The client's own TTL varies in 24, 21, 18 and 25. First TTL values: 45, 43, 45 and 45 different ones, against two in the CIC-IDS-2017 slices.
+The old judge's baseline 1 (the UNSW-NB15 map) and baseline 2 (field list) stay as they are.

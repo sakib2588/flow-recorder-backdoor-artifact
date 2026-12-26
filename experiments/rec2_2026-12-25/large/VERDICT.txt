@@ -1,0 +1,24 @@
+nfpcapd bruteforce-smb  words 13 of 13, counts 13 | all 21: 21, 21 | column list 10, nProbe 11 | records predicted 22004 recorded 22132
+nfpcapd bruteforce-ssh  words 13 of 13, counts 13 | all 21: 21, 21 | column list 10, nProbe 10 | records predicted 8880 recorded 8967
+nfpcapd dos-hulk        words 13 of 13, counts 13 | all 21: 21, 21 | column list 10, nProbe 3 | records predicted 41565 recorded 41690
+nfpcapd dos-slowloris   words 13 of 13, counts 13 | all 21: 21, 21 | column list 10, nProbe 9 | records predicted 12550 recorded 12656
+== nfpcapd GeNIS: words 52 of 52, counts 52 of 52, column list 40, nProbe 33 | PREDICTED
+
+nfpcapd monday          words 13 of 13, counts 13 | all 21: 21, 21 | column list 10, nProbe 11 | records predicted 5043 recorded 24861
+nfpcapd tuesday         words 13 of 13, counts 13 | all 21: 21, 21 | column list 10, nProbe 10 | records predicted 5055 recorded 22848
+nfpcapd thursday        words 13 of 13, counts 13 | all 21: 21, 21 | column list 10, nProbe 11 | records predicted 4446 recorded 16891
+nfpcapd friday          words 13 of 13, counts 13 | all 21: 21, 21 | column list 10, nProbe 10 | records predicted 2975 recorded 11239
+== nfpcapd CIC-IDS-2017: words 52 of 52, counts 52 of 52, column list 40, nProbe 42 | PREDICTED
+
+tstat   bruteforce-smb  words 15 of 15, counts 15 | all 21: 21, 21 | column list 13, nProbe 11 | records predicted 11989 recorded 11989
+tstat   bruteforce-ssh  words 15 of 15, counts 15 | all 21: 21, 21 | column list 11, nProbe 10 | records predicted 4234 recorded 4234
+tstat   dos-hulk        words 15 of 15, counts 15 | all 21: 21, 21 | column list 2, nProbe 12 | records predicted 16871 recorded 16871
+tstat   dos-slowloris   words 15 of 15, counts 15 | all 21: 21, 21 | column list 8, nProbe 8 | records predicted 3743 recorded 3743
+== tstat GeNIS: words 60 of 60, counts 60 of 60, column list 34, nProbe 41 | PREDICTED
+
+tstat   monday          words 15 of 15, counts 15 | all 21: 21, 21 | column list 6, nProbe 8 | records predicted 1420 recorded 1420
+tstat   tuesday         words 15 of 15, counts 15 | all 21: 21, 21 | column list 6, nProbe 9 | records predicted 1471 recorded 1471
+tstat   thursday        words 15 of 15, counts 15 | all 21: 21, 21 | column list 1, nProbe 5 | records predicted 1348 recorded 1346
+tstat   friday          words 15 of 15, counts 15 | all 21: 21, 21 | column list 6, nProbe 9 | records predicted 861 recorded 861
+== tstat CIC-IDS-2017: words 60 of 60, counts 60 of 60, column list 19, nProbe 31 | PREDICTED
+

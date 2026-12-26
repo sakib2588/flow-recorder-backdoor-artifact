@@ -1,0 +1,19 @@
+\begin{table}[!tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Added acceptance after dropping 22 random unreached fields.}
+\label{tab:randomfields}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+ & \multicolumn{2}{l}{Strict threshold} & \multicolumn{2}{l}{Cut 0.5} \\
+\cmidrule(r){2-3}\cmidrule{4-5}
+Backdoor & all fields & 22 dropped & all fields & 22 dropped \\
+\midrule
+Window, packet 1 & $+0.733$ to $+0.786$ & $+0.859$ to $+0.890$ & $+0.640$ to $+0.647$ & $+0.639$ to $+0.647$ \\
+CWR, packet 2 & $+0.980$ to $+0.985$ & $+0.980$ to $+0.988$ & $+0.783$ to $+0.860$ & $+0.852$ to $+0.914$ \\
+TTL, packet 2 & $+0.171$ to $+0.205$ & $+0.208$ to $+0.281$ & $+0.691$ to $+0.701$ & $+0.670$ to $+0.684$ \\
+\bottomrule
+\end{tabular}
+\tabnote{UNSW-NB15, nProbe with 73 fields, random forest, range over seeds 5521, 3989 and 8191. The health gate passes in every cell.}
+\end{table}

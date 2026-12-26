@@ -1,0 +1,6 @@
+# Prediction test, December 24, 2026. Approval by the author about 1:00 AM ("Use everything good for it", answer to the question on this test)
+Question: can the changed records of the 21 edits be predicted from the raw packets and a rule per field, on traffic the rules were not made on?
+Data: first 150,000 packets of the five CIC-IDS-2017 days, flows started by 192.168.10.x. Slices on the PC, /data/research/c4_pc/predict_2026-12-24/data, md5 in data.md5. Unused GeNIS captures were dropped BEFORE any recording, because all their usable flows start at TTL 64 and repeat known cases (fable_2026-12-24/CHECKS.md, Task 10).
+Order: rules and predictor by F-C4 and S-C4 in fable_2026-12-24/predict, freeze with md5, predictions written, then the recordings, then the judge. Raw counts: rawcount.py.
+Raw counts, battery flows: Monday 1,427, Tuesday 1,473, Wednesday 160 (too few, not judged), Thursday 1,337, Friday 849.
+CORRECTION, 1:10 AM: this traffic is NOT untouched. C4 and the thesis have recorded CIC-IDS-2017 without the edits before. To our knowledge the 21 edits on flows started by the inside clients were never recorded. Never call it unopened or unseen. TTL steps (corrected 1:16 AM, S-C4 measured it): 64 to 65 crosses a border of the TTL counters, 128 to 127 does not, so the slices test both sides. They hardly test the joining of flows.

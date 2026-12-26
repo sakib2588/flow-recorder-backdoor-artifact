@@ -1,0 +1,63 @@
+
+unsw_nprobe73 c2
+  thr 0.0  full  FAIL (FAIL against undefended)  added +0.985 +0.986 +0.986  accepted 0.985 0.986 0.986  recall 1.0000 1.0000 1.0000  false alarms 0.00064 0.00064 0.00114
+  thr 0.0  blind pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00062 0.00062 0.00063
+  thr 0.0  vote  pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00065 0.00065 0.00116
+  thr 0.05 full  FAIL (FAIL against undefended)  added +0.999 +0.999 +0.999  accepted 0.999 0.999 0.999  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.05 blind pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.05 vote  pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.1  full  FAIL (FAIL against undefended)  added +0.999 +0.999 +0.999  accepted 0.999 0.999 0.999  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.1  blind pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.1  vote  pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.2  full  FAIL (FAIL against undefended)  added +0.999 +0.999 +0.999  accepted 0.999 0.999 0.999  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.2  blind pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.2  vote  pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.3  full  FAIL (FAIL against undefended)  added +0.999 +0.999 +0.999  accepted 0.999 0.999 0.999  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00060
+  thr 0.3  blind pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00060 0.00060
+  thr 0.3  vote  pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00060
+  thr 0.5  full  FAIL (FAIL against undefended)  added +0.736 +0.836 +0.857  accepted 1.000 0.999 1.000  recall 0.9999 1.0000 1.0000  false alarms 0.00034 0.00034 0.00060
+  thr 0.5  blind FAIL (FAIL against undefended)  added +0.000 +0.000 +0.000  accepted 0.379 0.373 0.376  recall 0.7484 0.7521 0.7505  false alarms 0.00034 0.00035 0.00034
+  thr 0.5  vote  FAIL (FAIL against undefended)  added +0.270 +0.306 +0.318  accepted 0.379 0.373 0.376  recall 1.0000 1.0000 1.0000  false alarms 0.00034 0.00035 0.00060
+
+unsw_nprobe73 w1
+  thr 0.0  full  FAIL (FAIL against undefended)  added +0.850 +0.758 +0.815  accepted 0.850 0.758 0.815  recall 1.0000 1.0000 1.0000  false alarms 0.00063 0.00064 0.00063
+  thr 0.0  blind pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00062 0.00062 0.00063
+  thr 0.0  vote  pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00064 0.00064 0.00064
+  thr 0.05 full  FAIL (FAIL against undefended)  added +0.998 +0.998 +0.999  accepted 0.998 0.998 0.999  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.05 blind pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.05 vote  pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.1  full  FAIL (FAIL against undefended)  added +0.999 +0.999 +0.999  accepted 0.999 0.999 0.999  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.1  blind pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.1  vote  pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.2  full  FAIL (FAIL against undefended)  added +1.000 +0.999 +0.999  accepted 1.000 0.999 0.999  recall 0.9999 0.9999 0.9999  false alarms 0.00061 0.00061 0.00061
+  thr 0.2  blind pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.2  vote  pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.3  full  FAIL (FAIL against undefended)  added +1.000 +1.000 +1.000  accepted 1.000 1.000 1.000  recall 0.9999 0.9999 0.9999  false alarms 0.00061 0.00061 0.00061
+  thr 0.3  blind pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00060 0.00060
+  thr 0.3  vote  pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.00061 0.00061 0.00061
+  thr 0.5  full  FAIL (FAIL against undefended)  added +0.630 +0.632 +0.640  accepted 1.000 1.000 1.000  recall 0.9999 0.9999 0.9999  false alarms 0.00060 0.00060 0.00034
+  thr 0.5  blind FAIL (FAIL against undefended)  added +0.000 +0.000 +0.000  accepted 0.379 0.373 0.376  recall 0.7484 0.7521 0.7505  false alarms 0.00034 0.00035 0.00034
+  thr 0.5  vote  FAIL (FAIL against undefended)  added +0.218 +0.216 +0.220  accepted 0.379 0.373 0.376  recall 1.0000 1.0000 1.0000  false alarms 0.00060 0.00061 0.00034
+
+cic_nprobe73 c2
+  thr 0.0  full  FAIL (FAIL against undefended)  added +0.840 +0.856 +0.873  accepted 0.840 0.856 0.873  recall 1.0000 1.0000 1.0000  false alarms 0.01032 0.01027 0.01040
+  thr 0.0  blind pass (pass against undefended)  added -0.000 -0.000 +0.000  accepted 0.000 0.000 0.000  recall 0.9999 0.9996 0.9995  false alarms 0.01330 0.01325 0.01301
+  thr 0.0  vote  pass (pass against undefended)  added +0.000 +0.000 +0.000  accepted 0.000 0.000 0.000  recall 1.0000 1.0000 1.0000  false alarms 0.01664 0.01672 0.01654
+  thr 0.05 full  FAIL (FAIL against undefended)  added +0.970 +0.970 +0.959  accepted 0.970 0.970 0.959  recall 0.9998 0.9999 0.9998  false alarms 0.00519 0.00516 0.00523
+  thr 0.05 blind FAIL (FAIL against undefended)  added -0.000 +0.000 -0.000  accepted 0.001 0.001 0.001  recall 0.6395 0.6399 0.6394  false alarms 0.00599 0.00597 0.00598
+  thr 0.05 vote  pass (pass against undefended)  added +0.001 +0.001 +0.001  accepted 0.001 0.001 0.001  recall 1.0000 1.0000 1.0000  false alarms 0.00638 0.00633 0.00641
+  thr 0.1  full  FAIL (FAIL against undefended)  added +0.984 +0.980 +0.976  accepted 0.985 0.980 0.976  recall 0.9997 0.9990 0.9998  false alarms 0.00478 0.00478 0.00477
+  thr 0.1  blind FAIL (FAIL against undefended)  added -0.000 +0.000 -0.002  accepted 0.001 0.001 0.002  recall 0.6393 0.6392 0.6391  false alarms 0.00549 0.00557 0.00554
+  thr 0.1  vote  pass (pass against undefended)  added +0.001 +0.001 +0.001  accepted 0.001 0.001 0.002  recall 0.9999 0.9991 0.9999  false alarms 0.00580 0.00578 0.00575
+  thr 0.2  full  FAIL (FAIL against undefended)  added +0.993 +0.991 +0.989  accepted 0.999 0.992 0.989  recall 0.9980 0.9988 0.9996  false alarms 0.00449 0.00360 0.00451
+  thr 0.2  blind FAIL (FAIL against undefended)  added +0.000 +0.000 +0.000  accepted 0.012 0.010 0.010  recall 0.6363 0.6367 0.6369  false alarms 0.00492 0.00515 0.00491
+  thr 0.2  vote  pass (pass against undefended)  added +0.006 +0.009 +0.008  accepted 0.012 0.010 0.008  recall 0.9982 0.9990 0.9998  false alarms 0.00545 0.00544 0.00540
+  thr 0.3  full  FAIL (FAIL against undefended)  added +0.991 +0.985 +0.985  accepted 1.000 0.992 0.992  recall 0.9969 0.9969 0.9971  false alarms 0.00257 0.00260 0.00260
+  thr 0.3  blind FAIL (FAIL against undefended)  added +0.000 +0.000 -0.000  accepted 0.013 0.013 0.013  recall 0.6359 0.6358 0.6358  false alarms 0.00335 0.00406 0.00408
+  thr 0.3  vote  pass (pass against undefended)  added +0.005 +0.006 +0.006  accepted 0.013 0.013 0.013  recall 0.9972 0.9972 0.9975  false alarms 0.00349 0.00421 0.00422
+  thr 0.5  full  FAIL (FAIL against undefended)  added +0.926 +0.925 +0.958  accepted 1.000 0.992 1.000  recall 0.9554 0.9960 0.9862  false alarms 0.00237 0.00235 0.00234
+  thr 0.5  blind FAIL (FAIL against undefended)  added +0.000 -0.000 -0.004  accepted 0.019 0.014 0.015  recall 0.6337 0.6350 0.6350  false alarms 0.00281 0.00288 0.00287
+  thr 0.5  vote  FAIL (pass against undefended)  added +0.001 +0.001 -0.002  accepted 0.019 0.014 0.015  recall 0.9556 0.9961 0.9902  false alarms 0.00311 0.00311 0.00311
+
+cells passed of 18: {'full': 0, 'blind': 11, 'vote': 15} 
+VERDICT USEFUL

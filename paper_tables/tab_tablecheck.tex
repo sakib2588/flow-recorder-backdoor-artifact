@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Whether fields count packet 1, read from unanswered single-packet flows.}
+\label{tab:tablecheck}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Table & TTL fields zero & Largest window zero & Flag field zero \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Our tables}} \\
+UNSW-NB15, nProbe & 175 of 175, left out & 0 of 67, not judged & 0 of 175, counted \\
+CIC-IDS-2017, nProbe & 2,881 of 2,881, left out & 0 of 0, not judged & 0 of 2,881, counted \\
+UNSW-NB15, go-flows & 0 of 6,645, counted & -- & -- \\
+CIC-IDS-2017, go-flows & 0 of 175,676, counted & -- & -- \\
+UNSW-NB15, Argus & 0 of 175, counted & -- & -- \\
+\multicolumn{4}{@{}l}{\emph{Public tables made with nProbe}} \\
+NF-BoT-IoT-v2 & 17,994 of 17,994, left out & 0 of 17,349, counted & 38 of 17,994, counted \\
+NF-ToN-IoT-v2 & 417,258 of 417,258, left out & 0 of 380,625, counted & 0 of 417,258, counted \\
+NF-CSE-CIC-IDS2018-v2 & 54,730 of 54,730, left out & 1 of 52,984, counted & 0 of 54,730, counted \\
+NF-UNSW-NB15-v2 & 19 of 19, not judged & 0 of 11, not judged & 2 of 19, not judged \\
+\bottomrule
+\end{tabular}
+\tabnote{Each cell counts the TCP flows in which the client sends one packet and gets no reply, so that only packet 1 can fill a field. It gives the flows whose field is zero out of all such flows. A field that is zero in at least 0.95 of them leaves packet 1 out, and a field that is zero in at most 0.05 counts it. A group of fewer than 100 flows is not judged. The window is read only where the packet is a lone SYN. A dash marks a field that the table does not export or that we did not read.}
+\end{table}

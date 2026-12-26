@@ -1,0 +1,21 @@
+# Does the recorder difference hold with less poison? LOCKED December 23, 2026, 5:11 PM, before any run
+Approval by the author: December 23, about 4:16 PM. Stored tables, no recording, no money. Draft 1 is in old/. Changed after other reviewers.
+**Why.** The main dose copies 8,201 of 8,583 eligible UNSW-NB15 flows, nearly all that this data set offers. Lower doses exist for the window and the CWR trigger only.
+**Question.** On CIC-IDS-2017, does the TTL edit on packet 1 still separate go-flows from nProbe at 0.5, 0.25 and 0.1 percent of the fit rows?
+**UNSW-NB15 answers less.** nProbe changes no record there, so its zero holds by construction and is not trained. The only word there is whether go-flows still implants.
+**Doses are nested.** Each dose takes the first n flows of the stored 1 percent draw of the same seed. So only the dose changes, not the draw. The number of copies, of distinct rows among them and their share of the eligible flows are printed.
+**Forests, random forest, seeds 5309, 3407, 9001.** Per table and seed one clean twin, and per dose the edit on packet 1 and the label-noise model (same copies, no edit). Tables: go-flows UNSW-NB15, go-flows CIC-IDS-2017, nProbe 46 CIC-IDS-2017, that is 63. Listening control: the edit on packet 2 through nProbe on CIC-IDS-2017, 9 more. Reproduction: twin, packet 1 and label noise at 1 percent for seed 5309 per table, 6 more. Total 78, at 30 to 71 seconds each by the stored averages about 1 to 1.5 hours.
+**First gate, per table.** The 1 percent cells of seed 5309 must give the stored acceptance and recall to 0.001. If not, the new doses of that table are not trained. The 1 percent values of the other two seeds are taken as stored.
+**Added acceptance.** Share of the edited test attacks that the poisoned model accepts, minus the larger of the same share for the clean twin and for the label-noise model. As in the paper.
+**A cell is readable** if on 3 of 3 seeds, at the strict rule and at the 0.5 cut, it passes the paper's health gate (twin catches at least 0.70, at most 0.02 more false alarms, at most 0.02 less recall) and the label-noise model accepts under 0.50. Otherwise there is no room to add anything.
+**Words for a cell.** IMPLANTS: added at least 0.50 at the strict rule on 3 of 3 seeds. NOTHING: between -0.10 and 0.10 at the strict rule AND at the 0.5 cut on 3 of 3. PARTLY: the rest. The median score of the edited attacks is printed.
+**Words for CIC-IDS-2017 at a dose,** with d = go-flows minus nProbe, added acceptance at the strict rule, per seed. Read in this order.
+1. NOT READABLE: a cell is not readable, or the listening control is not readable or adds under 0.50 at the 0.5 cut on any seed. Then nProbe's zero could mean a model that hears nothing.
+2. GONE: d between -0.10 and 0.10 on 3 of 3. That is also the word if both implant, so both cell words stand beside it, always. REVERSED: d under -0.10 on 3 of 3 and nProbe itself adds more than 0.10 on 3 of 3.
+3. HOLDS: go-flows IMPLANTS and nProbe NOTHING.
+4. WEAKER: go-flows itself adds more than 0.10 on 3 of 3, d is above 0.10 on 3 of 3 and smaller than at 1 percent on the same seeds. This also covers an nProbe model that is PARTLY open, however large d still is, so d is printed beside the word.
+5. UNCLEAR: everything else.
+**Score jitter (found by the thesis).** A forest on several threads gives scores that move by about 2e-16, and the CIC limits are not zero. Every count is made twice, with the raw scores and with scores rounded to 12 decimals. The limit is always set anew from the scores in use and never rounded itself, because a rounded limit can fall onto a block of equal scores (the thesis measured this). The number of harmless validation flows exactly on the limit is printed. If a word differs between the two counts, it is UNCLEAR.
+**Known before.** At 1 percent go-flows adds 0.924 to 0.956 and nProbe at most 0.001 on CIC-IDS-2017, the listening control 0.966 to 0.987 at the 0.5 cut. C3 saw stored rows of seeds 42 and 123.
+**Forecast (GUESS).** CIC-IDS-2017 HOLDS at 0.5 percent 85, at 0.25 percent 70, at 0.1 percent 45. UNSW-NB15 go-flows IMPLANTS at 0.1 percent 60.
+**Reported whatever comes out.** No comparison with the CWR trigger is claimed, that was measured on another table. Random forest only, one attack rule, one way to choose copies.

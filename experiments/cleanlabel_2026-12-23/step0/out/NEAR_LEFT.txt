@@ -1,0 +1,8 @@
+w1 fields moved per flow, mean 2.0 | moved in over 1 percent of flows: [('TCP_WIN_MAX_IN', 1.0), ('TCP_WIN_MIN_IN', 1.0)]
+c2 fields moved per flow, mean 4.3 | moved in over 1 percent of flows: [('TCP_FLAGS', 1.0), ('CLIENT_TCP_FLAGS', 1.0), ('SERVER_NW_LATENCY_MS', 0.99), ('CLIENT_NW_LATENCY_MS', 0.99), ('APPL_LATENCY_MS', 0.32)]
+all fields 5309 poison rows with an exact attack twin left 0.0 | within 0.01 0.0 | within 0.1 0.002 | median 0.995
+all fields 3407 poison rows with an exact attack twin left 0.0 | within 0.01 0.0 | within 0.1 0.0029 | median 1.02
+all fields 9001 poison rows with an exact attack twin left 0.0 | within 0.01 0.0 | within 0.1 0.0024 | median 1.023
+without time fields 5309 poison rows with an exact attack twin left 0.1971 | within 0.01 0.3078 | within 0.1 0.6663 | median 0.033
+without time fields 3407 poison rows with an exact attack twin left 0.2049 | within 0.01 0.3073 | within 0.1 0.6776 | median 0.034
+without time fields 9001 poison rows with an exact attack twin left 0.2068 | within 0.01 0.3137 | within 0.1 0.6678 | median 0.037

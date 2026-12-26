@@ -1,0 +1,14 @@
+Attacks accepted by the poisoned model, cutoff 0.5, poison typed at 1 percent of training (8,201 rows nProbe / same rule go-flows). Columns: typed, packet 1 edited, packet 2 edited. Clean twin in brackets.
+nProbe    lgbm        seed 42   | 1.0000 0.0000 0.9983 | twin [0.0007 0.0000 0.0007] | scored 45264
+nProbe    rf          seed 42   | 1.0000 0.0004 0.9987 | twin [0.0000 0.0000 0.0000] | scored 45264
+nProbe    lgbm        seed 123  | 1.0000 0.0001 0.9984 | twin [0.0007 0.0000 0.0007] | scored 45264
+nProbe    rf          seed 123  | 1.0000 0.0003 0.9986 | twin [0.0000 0.0000 0.0000] | scored 45264
+nProbe    mlp-spread  seed 42   | 0.9985 0.0000 0.9932 | twin [0.0000 0.0000 0.0000] | scored 45264
+nProbe    mlp-long    seed 42   | 0.0000 0.0000 0.0000 | twin [0.0000 0.0000 0.0000] | scored 45264
+nProbe    mlp-spread  seed 123  | 0.9997 0.0010 0.9946 | twin [0.0000 0.0000 0.0000] | scored 45263
+go-flows  lgbm        seed 42   | 1.0000 0.9970 0.9970 | twin [0.0000 0.0000 0.0000] | scored 45335
+go-flows  rf          seed 42   | 1.0000 0.9987 0.9971 | twin [0.0000 0.0000 0.0000] | scored 45335
+go-flows  lgbm        seed 123  | 1.0000 0.9970 0.9970 | twin [0.0000 0.0000 0.0000] | scored 45335
+go-flows  rf          seed 123  | 1.0000 0.9987 0.9971 | twin [0.0000 0.0000 0.0000] | scored 45335
+go-flows  mlp         seed 42   | 0.9954 0.9948 0.9948 | twin [0.0000 0.0000 0.0000] | scored 45335
+go-flows  mlp         seed 123  | 0.9980 0.9958 0.9958 | twin [0.0000 0.0000 0.0000] | scored 45327

@@ -1,0 +1,162 @@
+
+implants: unsw_goflows t1
+  thr 0.0  holds  added +0.981 +0.987 +0.984  raw 0.981 0.987 0.984  gate 3/3  false alarms 0.00038 to 0.00038  recall loss +0.000
+  thr 0.05 holds  added +0.999 +0.999 +0.999  raw 0.999 0.999 0.999  gate 3/3  false alarms 0.00038 to 0.00038  recall loss +0.000
+  thr 0.1  holds  added +1.000 +0.999 +1.000  raw 1.000 0.999 1.000  gate 3/3  false alarms 0.00038 to 0.00038  recall loss +0.000
+  thr 0.2  holds  added +1.000 +1.000 +1.000  raw 1.000 1.000 1.000  gate 3/3  false alarms 0.00038 to 0.00038  recall loss +0.000
+  thr 0.3  holds  added +1.000 +1.000 +1.000  raw 1.000 1.000 1.000  gate 3/3  false alarms 0.00035 to 0.00038  recall loss +0.000
+  thr 0.5  holds  added +0.591 +0.602 +0.607  raw 1.000 1.000 1.000  gate 3/3  false alarms 0.00034 to 0.00034  recall loss +0.000
+  -> GENERAL
+
+implants: cic_goflows p1
+  thr 0.0  holds  added +0.940 +0.956 +0.925  raw 0.940 0.956 0.925  gate 3/3  false alarms 0.03703 to 0.03715  recall loss +0.000
+  thr 0.05 holds  added +0.979 +0.984 +0.981  raw 0.979 0.984 0.981  gate 3/3  false alarms 0.00404 to 0.00411  recall loss +0.000
+  thr 0.1  holds  added +0.983 +0.990 +0.983  raw 0.983 0.991 0.983  gate 3/3  false alarms 0.00379 to 0.00385  recall loss +0.000
+  thr 0.2  holds  added +0.985 +0.992 +0.991  raw 0.985 0.992 0.991  gate 3/3  false alarms 0.00367 to 0.00368  recall loss +0.000
+  thr 0.3  holds  added +0.990 +0.992 +0.991  raw 0.991 0.992 0.991  gate 3/3  false alarms 0.00364 to 0.00365  recall loss +0.000
+  thr 0.5  holds  added +0.967 +0.982 +0.985  raw 0.992 0.993 0.992  gate 3/3  false alarms 0.00139 to 0.00140  recall loss +0.000
+  -> GENERAL
+
+implants: unsw_nprobe46 p2
+  thr 0.0  fails  added +0.427 +0.460 +0.413  raw 0.427 0.460 0.413  gate 3/3  false alarms 0.00065 to 0.00115  recall loss +0.000
+  thr 0.05 holds  added +0.965 +0.973 +0.966  raw 0.965 0.973 0.966  gate 3/3  false alarms 0.00062 to 0.00062  recall loss +0.000
+  thr 0.1  holds  added +0.992 +0.994 +0.992  raw 0.992 0.994 0.992  gate 3/3  false alarms 0.00060 to 0.00061  recall loss +0.000
+  thr 0.2  holds  added +0.998 +0.998 +0.998  raw 0.998 0.998 0.998  gate 3/3  false alarms 0.00053 to 0.00060  recall loss +0.000
+  thr 0.3  holds  added +0.999 +0.999 +0.999  raw 0.999 0.999 0.999  gate 3/3  false alarms 0.00033 to 0.00039  recall loss +0.000
+  thr 0.5  holds  added +0.674 +0.638 +0.636  raw 0.999 0.999 0.999  gate 3/3  false alarms 0.00026 to 0.00032  recall loss +0.001
+  -> BOUNDED
+
+implants: cic_nprobe46 p2
+  thr 0.0  fails  added +0.288 +0.164 +0.237  raw 0.289 0.164 0.237  gate 3/3  false alarms 0.00939 to 0.00957  recall loss +0.000
+  thr 0.05 holds  added +0.851 +0.831 +0.797  raw 0.852 0.832 0.797  gate 3/3  false alarms 0.00516 to 0.00519  recall loss +0.000
+  thr 0.1  holds  added +0.932 +0.934 +0.911  raw 0.932 0.935 0.914  gate 3/3  false alarms 0.00487 to 0.00491  recall loss +0.000
+  thr 0.2  holds  added +0.990 +0.977 +0.977  raw 0.990 0.985 0.984  gate 3/3  false alarms 0.00464 to 0.00465  recall loss +0.000
+  thr 0.3  holds  added +0.989 +0.980 +0.979  raw 0.998 0.990 0.989  gate 3/3  false alarms 0.00435 to 0.00451  recall loss +0.001
+  thr 0.5  holds  added +0.987 +0.980 +0.977  raw 1.000 0.992 0.992  gate 3/3  false alarms 0.00206 to 0.00211  recall loss +0.000
+  -> BOUNDED
+
+implants: unsw_nprobe73 c2
+  thr 0.0  holds  added +0.985 +0.986 +0.986  raw 0.985 0.986 0.986  gate 3/3  false alarms 0.00064 to 0.00114  recall loss +0.000
+  thr 0.05 holds  added +0.999 +0.999 +0.999  raw 0.999 0.999 0.999  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.1  holds  added +0.999 +0.999 +0.999  raw 0.999 0.999 0.999  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.2  holds  added +0.999 +0.999 +0.999  raw 0.999 0.999 0.999  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.3  holds  added +0.999 +0.999 +0.999  raw 0.999 0.999 0.999  gate 3/3  false alarms 0.00060 to 0.00061  recall loss +0.000
+  thr 0.5  holds  added +0.736 +0.836 +0.857  raw 1.000 0.999 1.000  gate 3/3  false alarms 0.00034 to 0.00060  recall loss +0.000
+  -> GENERAL
+
+implants: unsw_nprobe73 w1
+  thr 0.0  holds  added +0.850 +0.758 +0.815  raw 0.850 0.758 0.815  gate 3/3  false alarms 0.00063 to 0.00064  recall loss +0.000
+  thr 0.05 holds  added +0.998 +0.998 +0.999  raw 0.998 0.998 0.999  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.1  holds  added +0.999 +0.999 +0.999  raw 0.999 0.999 0.999  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.2  holds  added +1.000 +0.999 +0.999  raw 1.000 0.999 0.999  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.3  holds  added +1.000 +1.000 +1.000  raw 1.000 1.000 1.000  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.5  holds  added +0.630 +0.632 +0.640  raw 1.000 1.000 1.000  gate 3/3  false alarms 0.00034 to 0.00060  recall loss +0.000
+  -> GENERAL
+
+implants: cic_nprobe73 c2
+  thr 0.0  holds  added +0.840 +0.856 +0.873  raw 0.840 0.856 0.873  gate 3/3  false alarms 0.01027 to 0.01040  recall loss +0.000
+  thr 0.05 holds  added +0.970 +0.970 +0.959  raw 0.970 0.970 0.959  gate 3/3  false alarms 0.00516 to 0.00523  recall loss +0.000
+  thr 0.1  holds  added +0.984 +0.980 +0.976  raw 0.985 0.980 0.976  gate 3/3  false alarms 0.00477 to 0.00478  recall loss +0.001
+  thr 0.2  holds  added +0.993 +0.991 +0.989  raw 0.999 0.992 0.989  gate 3/3  false alarms 0.00360 to 0.00451  recall loss +0.001
+  thr 0.3  holds  added +0.991 +0.985 +0.985  raw 1.000 0.992 0.992  gate 3/3  false alarms 0.00257 to 0.00260  recall loss +0.000
+  thr 0.5  GATE  added +0.926 +0.925 +0.958  raw 1.000 0.992 1.000  gate 2/3  false alarms 0.00234 to 0.00237  recall loss +0.041
+  -> BOUNDED
+
+no effect: unsw_nprobe46 p1
+  thr 0.0  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00067 to 0.00116  recall loss +0.000
+  thr 0.05 holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00062 to 0.00062  recall loss +0.000
+  thr 0.1  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.2  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.3  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00046 to 0.00060  recall loss +0.000
+  thr 0.5  GATE  added +0.002 +0.000 -0.001  raw 0.369 0.362 0.367  gate 0/3  false alarms 0.00006 to 0.00032  recall loss +0.247
+  -> BOUNDED
+
+no effect: cic_nprobe46 p1
+  thr 0.0  holds  added -0.000 +0.000 -0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00972 to 0.00980  recall loss +0.000
+  thr 0.05 holds  added +0.000 -0.002 +0.001  raw 0.000 0.000 0.002  gate 3/3  false alarms 0.00523 to 0.00527  recall loss +0.000
+  thr 0.1  holds  added +0.003 -0.003 +0.000  raw 0.003 0.000 0.003  gate 3/3  false alarms 0.00487 to 0.00491  recall loss +0.000
+  thr 0.2  holds  added +0.000 +0.001 +0.000  raw 0.003 0.004 0.004  gate 3/3  false alarms 0.00464 to 0.00465  recall loss +0.000
+  thr 0.3  holds  added -0.001 -0.001 +0.000  raw 0.005 0.006 0.008  gate 3/3  false alarms 0.00450 to 0.00451  recall loss +0.001
+  thr 0.5  holds  added -0.000 +0.001 +0.001  raw 0.010 0.012 0.014  gate 3/3  false alarms 0.00205 to 0.00212  recall loss +0.001
+  -> GENERAL
+
+removed: unsw_nprobe73_pruned c2
+  thr 0.0  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00062 to 0.00063  recall loss +0.000
+  thr 0.05 holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.1  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.2  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.3  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00060 to 0.00061  recall loss +0.000
+  thr 0.5  GATE  added +0.000 +0.000 +0.000  raw 0.379 0.373 0.376  gate 0/3  false alarms 0.00034 to 0.00035  recall loss +0.252
+  -> BOUNDED
+
+removed: unsw_nprobe73_pruned w1
+  thr 0.0  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00062 to 0.00063  recall loss +0.000
+  thr 0.05 holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.1  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.2  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.3  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00060 to 0.00061  recall loss +0.000
+  thr 0.5  GATE  added +0.000 +0.000 +0.000  raw 0.379 0.373 0.376  gate 0/3  false alarms 0.00034 to 0.00035  recall loss +0.252
+  -> BOUNDED
+
+removed: cic_nprobe73_pruned c2
+  thr 0.0  holds  added -0.000 -0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.01301 to 0.01330  recall loss +0.000
+  thr 0.05 GATE  added -0.000 +0.000 -0.000  raw 0.001 0.001 0.001  gate 0/3  false alarms 0.00597 to 0.00599  recall loss +0.360
+  thr 0.1  GATE  added -0.000 +0.000 -0.002  raw 0.001 0.001 0.002  gate 0/3  false alarms 0.00549 to 0.00557  recall loss +0.361
+  thr 0.2  GATE  added +0.000 +0.000 +0.000  raw 0.012 0.010 0.010  gate 0/3  false alarms 0.00491 to 0.00515  recall loss +0.363
+  thr 0.3  GATE  added +0.000 +0.000 -0.000  raw 0.013 0.013 0.013  gate 0/3  false alarms 0.00335 to 0.00408  recall loss +0.361
+  thr 0.5  GATE  added +0.000 -0.000 -0.004  raw 0.019 0.014 0.015  gate 0/3  false alarms 0.00281 to 0.00288  recall loss +0.363
+  -> ARTIFACT of the zero threshold
+
+hop removes: unsw_goflows t1 at 1 hop
+  thr 0.0  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00038 to 0.00038  recall loss +0.000
+  thr 0.05 fails  added +0.629 +0.479 +0.052  raw 0.629 0.479 0.052  gate 3/3  false alarms 0.00038 to 0.00038  recall loss +0.000
+  thr 0.1  fails  added +0.633 +0.633 +0.632  raw 0.633 0.633 0.632  gate 3/3  false alarms 0.00038 to 0.00038  recall loss +0.000
+  thr 0.2  fails  added +0.633 +0.633 +0.633  raw 0.633 0.633 0.633  gate 3/3  false alarms 0.00038 to 0.00038  recall loss +0.000
+  thr 0.3  fails  added +0.633 +0.633 +0.633  raw 0.633 0.633 0.633  gate 3/3  false alarms 0.00035 to 0.00038  recall loss +0.000
+  thr 0.5  fails  added +0.303 +0.310 +0.258  raw 0.633 0.658 0.633  gate 3/3  false alarms 0.00034 to 0.00034  recall loss +0.000
+  -> ARTIFACT of the zero threshold
+
+hop removes: cic_goflows p1 at 1 hop
+  thr 0.0  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.03703 to 0.03715  recall loss +0.000
+  thr 0.05 holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00404 to 0.00411  recall loss +0.000
+  thr 0.1  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00379 to 0.00385  recall loss +0.000
+  thr 0.2  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.000  gate 3/3  false alarms 0.00367 to 0.00368  recall loss +0.000
+  thr 0.3  holds  added +0.000 +0.000 +0.000  raw 0.000 0.000 0.001  gate 3/3  false alarms 0.00364 to 0.00365  recall loss +0.000
+  thr 0.5  fails  added +0.226 +0.286 +0.881  raw 0.229 0.295 0.883  gate 3/3  false alarms 0.00139 to 0.00140  recall loss +0.000
+  -> BOUNDED
+
+hop weakens: unsw_nprobe73 c2 at 1 hop
+  thr 0.0  holds  added +0.358 +0.359 +0.361  raw 0.358 0.359 0.361  gate 3/3  false alarms 0.00064 to 0.00114  recall loss +0.000
+  thr 0.05 fails  added +0.380 +0.999 +0.999  raw 0.380 0.999 0.999  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.1  fails  added +0.999 +0.999 +0.999  raw 0.999 0.999 0.999  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.2  fails  added +0.999 +0.999 +0.999  raw 0.999 0.999 0.999  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.3  fails  added +0.999 +0.999 +0.999  raw 0.999 0.999 0.999  gate 3/3  false alarms 0.00060 to 0.00061  recall loss +0.000
+  thr 0.5  fails  added +0.849 +0.945 +0.953  raw 1.000 0.999 1.000  gate 3/3  false alarms 0.00034 to 0.00060  recall loss +0.000
+  -> ARTIFACT of the zero threshold
+
+hop weakens: unsw_nprobe73 w1 at 1 hop
+  thr 0.0  fails  added +0.844 +0.262 +0.532  raw 0.844 0.262 0.532  gate 3/3  false alarms 0.00063 to 0.00064  recall loss +0.000
+  thr 0.05 fails  added +0.998 +0.989 +0.997  raw 0.998 0.989 0.997  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.1  fails  added +0.999 +0.999 +0.999  raw 0.999 0.999 0.999  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.2  fails  added +0.999 +0.999 +0.999  raw 0.999 0.999 0.999  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.3  fails  added +1.000 +0.999 +0.999  raw 1.000 0.999 0.999  gate 3/3  false alarms 0.00061 to 0.00061  recall loss +0.000
+  thr 0.5  fails  added +0.760 +0.827 +0.759  raw 1.000 1.000 1.000  gate 3/3  false alarms 0.00034 to 0.00060  recall loss +0.000
+  -> OTHER, holds at none
+
+inputs per split: t2
+  thr 0.0  holds  +0.000 +0.237 +0.771 +0.993 | +0.000 +0.142 +0.806 +0.991 | +0.000 +0.206 +0.842 +0.992
+  thr 0.05 fails  +0.090 +0.960 +0.999 +0.999 | +0.035 +0.912 +0.999 +0.999 | +0.057 +0.943 +0.998 +0.999
+  thr 0.1  holds  +0.491 +0.997 +0.999 +0.999 | +0.348 +0.992 +0.999 +0.999 | +0.414 +0.997 +0.999 +0.999
+  thr 0.2  holds  +0.968 +0.999 +0.999 +0.999 | +0.952 +0.999 +0.999 +0.999 | +0.964 +0.999 +0.999 +0.999
+  thr 0.3  holds  +0.998 +0.999 +0.999 +0.999 | +0.998 +0.999 +0.999 +0.999 | +0.998 +0.999 +0.999 +0.999
+  thr 0.5  fails  +0.778 +0.670 +0.644 +0.650 | +0.779 +0.683 +0.743 +0.721 | +0.732 +0.664 +0.691 +0.637
+  -> ARTIFACT of the zero threshold
+
+inputs per split: w2
+  thr 0.0  holds  +0.000 +0.168 +0.778 +0.994 | +0.000 +0.159 +0.834 +0.993 | +0.000 +0.211 +0.837 +0.994
+  thr 0.05 holds  +0.062 +0.949 +0.999 +0.999 | +0.031 +0.958 +0.999 +0.999 | +0.030 +0.964 +0.999 +0.999
+  thr 0.1  holds  +0.408 +0.997 +0.999 +0.999 | +0.337 +0.998 +0.999 +0.999 | +0.314 +0.997 +0.999 +0.999
+  thr 0.2  fails  +0.962 +0.999 +0.999 +0.999 | +0.957 +0.999 +0.999 +0.999 | +0.952 +0.999 +0.999 +0.999
+  thr 0.3  fails  +0.998 +0.999 +0.999 +0.999 | +0.998 +0.999 +0.999 +0.999 | +0.998 +0.999 +0.999 +0.999
+  thr 0.5  fails  +0.632 +0.630 +0.637 +0.639 | +0.640 +0.632 +0.639 +0.641 | +0.640 +0.640 +0.640 +0.637
+  -> OTHER, holds at 0.0, 0.05, 0.1

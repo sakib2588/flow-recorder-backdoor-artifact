@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Attacks accepted on five new seeds, by test edit.}
+\label{tab:confirm}
+\begin{tabular}{@{}llllllll@{}}
+\toprule
+ & Test & \multicolumn{3}{l}{Poisoned with the typed trigger} & Label noise & Clean & Gate \\
+Captures, recorder & attacks & Typed & Packet 1 & No edit & most & most & passes \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Threshold of 0.5}} \\
+UNSW, nProbe 44 & 45,264 & 45,262--45,263 & 17--21 & 17--21 & 16,910 & 0 & 5/5 \\
+CIC, nProbe 44 & 61,823 & 60,912--61,823 & 611--734 & 611--734 & 3,616 & 747 & 5/5 \\
+UNSW, Argus & 44,956 & 44,952--44,955 & 347 & 0 & 16,806 & 0 & 5/5 \\
+UNSW, go-flows & 45,335 & 45,334--45,335 & 45,269--45,275 & 6 & 18,280 & 0 & 5/5 \\
+CIC, go-flows & 61,315 & 60,794--61,292 & 60,794--60,849 & 28--44 & 1,286 & 951 & 5/5 \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Strict threshold}} \\
+UNSW, nProbe 44 & 45,264 & 17,866--20,801 & 0 & 0 & 0 & 0 & 5/5 \\
+CIC, nProbe 44 & 61,823 & 9,026--13,451 & 4--123 & 2--5 & 167 & 5 & 5/5 \\
+UNSW, Argus & 44,956 & 24,888--27,299 & 182--230 & 0 & 0 & 0 & 5/5 \\
+UNSW, go-flows & 45,335 & 43,520--44,198 & 43,499--44,134 & 0 & 0 & 0 & 5/5 \\
+CIC, go-flows & 61,315 & 57,270--57,897 & 57,270--57,897 & 4--6 & 7 & 7 & 5/5 \\
+\bottomrule
+\end{tabular}
+\tabnote{Number of accepted attacks, as a range over five seeds, for the random forest. UNSW stands for UNSW-NB15 with one copy of each packet and CIC for CIC-IDS-2017. Label noise and Clean give the highest count of each control on any seed, typed or edited.}
+\end{table}

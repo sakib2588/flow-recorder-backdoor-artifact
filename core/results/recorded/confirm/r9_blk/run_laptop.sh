@@ -1,0 +1,3 @@
+C=results/recorded/confirm; P=$C/r9_blk
+SPLIT=blocks5 FINEPRUNE=1 TABLE=$C/cic_goflows_e.npz DROP_FILE=$C/reach_drop_goflows_p1.txt EDITS=p1 MODELS=mlp OUT=$P/mlp_cell.jsonl .venv/bin/python -I novelty/recorded/compare_defenses.py 5521 3989 8191 > $P/mlp_cell.log 2>&1 && echo MLP_DONE >> $P/queue_laptop.log || echo MLP_FAIL >> $P/queue_laptop.log
+for s in 5521 3989 8191; do DSEED=$s VARIANTS=B .venv/bin/python -I novelty/recorded/ctl_diag_blk.py "$PWD" $P/ctl.jsonl > $P/ctl_$s.log 2>&1 && echo CTL_$s >> $P/queue_laptop.log || echo CTL_${s}_FAIL >> $P/queue_laptop.log; done; echo ALL_DONE >> $P/queue_laptop.log
