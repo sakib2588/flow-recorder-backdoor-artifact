@@ -12,9 +12,10 @@ public datasets and the recorder binaries named in the paper.
 - `bridge4.py`, `trig_build.py`, `typed_np.py`: build the probe and trigger flows.
 - `pilot_rt.py`: the ordinary-value trigger with the values typed into rows.
 - `np_build_t3.py`, `nprec_t3.py`, `rec_t3.sh`, `assemble_recorded.py`, `pilot_rt_recorded.py`,
-  `recorded_control.py`: the same trigger with the flows rebuilt into packets and recorded. The
-  recorded run is being repeated with the original handshake timing kept; its result file is not
-  included yet.
+  `recorded_control.py`: the same trigger with the flows rebuilt into packets and recorded. The first
+  recorded run (recorded_results.txt, held out) was confounded because the rebuilt packets lost the
+  handshake-delay columns. recorded2*.py rebuild a genuine handshake and reproduce every non-trigger
+  column; recorded2_results.txt is the confirmed run (mean 0.9983 over ten seeds, clean model 0.0019).
 - `share_recount.py`: counts how common the three values are in benign and attack rows.
 
 ## trigger/
