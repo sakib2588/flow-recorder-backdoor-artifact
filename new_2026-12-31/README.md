@@ -1,6 +1,6 @@
 # Tests of December 29 to 31, 2026
 
-Programs, plans, checksums and result files behind Sections 3.2 and 4.1 to 4.4 of the article.
+Programs, plans, checksums and result files behind Sections 3.2 and 4.1 of the article.
 Captures, recorder binaries, files of dataset rows and files over 5 MB are not here. `python3 check_paper_numbers.py` recomputes
 the main numbers of these sections from the stored files, without captures or recorders.
 
@@ -23,6 +23,8 @@ the main numbers of these sections from the stored files, without captures or re
 | `n12_checks` | Hand-written checks against the solver |
 | `n13_third` | **Failed test.** The frozen programs on tcptrace, a recorder they had not seen: 20 of 59 varying columns learned, 357 of 3,000 rows written again. tcptrace itself is not included |
 | `n13_handshake` | Rows written by packets that open with a TCP handshake |
+| `n14_smt` | A second, fairer comparison with z3: every learned rule is given to it, and nProbe is included. The job lists hold rows of the CTU-Normal captures and are not included; `prep14.py` makes them |
+| `n15_informed` | A hand checker that knows the column names and one public report on the TTL columns. The saved pages of the guide and the issue tracker are not included |
 
 Local paths, and remarks about who asked for or checked a test, were replaced or removed in the files named in `EDITED_FILES.sha256`; the sum there is that of the file before the edit. These files no longer match the checksums in the `MD5` files of their test.
 Scripts call each other through this folder layout. Those that record need the recorder named in the article.

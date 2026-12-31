@@ -1,4 +1,4 @@
-"""Recomputes the numbers of Sections 4.1 to 4.4 from the stored result files in this folder. No capture, recorder or solver is needed."""
+"""Recomputes the numbers of Section 4.1 from the stored result files in this folder. No capture, recorder or solver is needed."""
 import json,pathlib,collections
 H=pathlib.Path(__file__).resolve().parent; J=lambda p:json.load(open(H/p)); bad=0
 def say(name,got,paper):
@@ -20,4 +20,11 @@ t=J("n12_checks/n12.json")["table"]; L=lambda lv,*k:sum(v.get(x,0) for n,v in t.
 say("edited rows past order and arithmetic checks: rows, impossible, confirmed",[L(("L2","L3"),"rows"),L(("L2","L3"),*I),L(("L2","L3"),I[0])],[1790,1555,1371]); say("same, past the spread check too: rows, impossible",[L(("L3",),"rows"),L(("L3",),*I)],[247,13])
 c=J("n13_third/pc/check.json"); b=J("n13_third/pc/build.json"); say("tcptrace (failed test): columns learned, varying, real rows right",[c["learned_of_varying"],c["varying"],c["rows_right_in_every_learned_column"]],[20,59,3941])
 say("tcptrace: rows written again, asked, split, called impossible",[b["identical"],b["rows"],b["misses"]["not one row"],b["solver"].get("IMPOSSIBLE",0)],[357,3000,166,0])
+k=[J(f"n15_informed/out_{f}.json")["B"] for f in fam]; say("names and the public TTL report: accepts, rejects wrongly",[sum(x[0] for x in k),sum(x[1] for x in k)],[237,0])
+R=lambda f:[json.loads(l) for l in open(H/f"n14_smt/out/{f}.jsonl")]; m=R("np"); say("nProbe, z3 and ours: rows, same verdict, built",[len(m),sum(r["ours"]==r["z3"] for r in m),sum(r["ours"]=="BUILT" for r in m)],[300,300,282])
+m=R("hard"); T={"writable":"BUILT"}; say("nProbe hard rows: rows, z3 wrong, ours wrong",[len(m)]+[sum(r[w]!=T.get(r["kind"],"IMPOSSIBLE") for r in m) for w in("z3","ours")],[6210,0,0])
+say("nProbe replay: ours, z3 as frozen, z3 with even spacing",[J("n14_smt/replay_nprobe.json")["sums"]["ours"],J("n14_smt/replay_nprobe.json")["sums"]["z3"],J("n14_smt/replay_nprobe_even.json")["sums"]["z3"]],[[282,282],[215,282],[282,282]])
+m=R("goflows"); q=[r for r in m if r["kind"]=="real"]; Z=("2-10","11-25","26-50","51-100","101-200"); say("go-flows real rows built by size: ours, z3",[[sum(r[w]=="BUILT" and r["size"]==z for r in q) for z in Z] for w in("ours","z3")],[[30]*5,[30,30,12,3,0]])
+q=[r for r in m if r["kind"]!="real" and r["ours"]=="IMPOSSIBLE"]; say("go-flows changed rows impossible: ours, z3, open for z3",[len(q),sum(r["z3"]=="IMPOSSIBLE" for r in q),sum(r["z3"]=="UNDECIDED" for r in q)],[119,109,10])
+k=J("n14_smt/replay_goflows.json")["sums"]; say("go-flows replay: ours, z3",[k["ours"],k["z3"]],[[181,181],[88,88]])
 print("numbers that differ:",bad); raise SystemExit(bool(bad))

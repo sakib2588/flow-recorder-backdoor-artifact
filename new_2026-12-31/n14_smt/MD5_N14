@@ -1,0 +1,10 @@
+89a52c4d6d8a5068c838cce20edfb747  PLAN_N14.md
+ca6ba47a7089898a60782a2b666ad3da  prep14.py
+5420653ddcded622daebe9de0d1a3f9a  prep_hard.py
+77db2687feb2a75be21ebddb68de3cbf  solve14.py
+d0196ac9a59d8565e1de54543c2ef201  jobs_goflows.json
+afef0aba8db03f7501ecd71a77be6d6b  jobs_hard.json
+9437ca1d07934e20ac455d552c62a0ff  jobs_nprobe.json
+755370133ddac97685e4a97ab08d7dfa  solver/gsolve.py
+a364cc92072ad428c02447131e1c8366  solver/momsolve.py
+73a5d86169701052626ac82afd36a6e8  solver/timesolve.py
