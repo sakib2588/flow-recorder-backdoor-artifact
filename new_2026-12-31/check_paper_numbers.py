@@ -27,4 +27,8 @@ say("nProbe replay: ours, z3 as frozen, z3 with even spacing",[J("n14_smt/replay
 m=R("goflows"); q=[r for r in m if r["kind"]=="real"]; Z=("2-10","11-25","26-50","51-100","101-200"); say("go-flows real rows built by size: ours, z3",[[sum(r[w]=="BUILT" and r["size"]==z for r in q) for z in Z] for w in("ours","z3")],[[30]*5,[30,30,12,3,0]])
 q=[r for r in m if r["kind"]!="real" and r["ours"]=="IMPOSSIBLE"]; say("go-flows changed rows impossible: ours, z3, open for z3",[len(q),sum(r["z3"]=="IMPOSSIBLE" for r in q),sum(r["z3"]=="UNDECIDED" for r in q)],[119,109,10])
 k=J("n14_smt/replay_goflows.json")["sums"]; say("go-flows replay: ours, z3",[k["ours"],k["z3"]],[[181,181],[88,88]])
+w={r["n"]:r for r in map(json.loads,open(H/"n22_counts/out/go22.jsonl"))}; q=[r for r in w.values() if r["kind"]=="real"]; say("go-flows, second z3 encoding, real rows built by size",[sum(r["z3"]=="BUILT" and r["size"]==z for r in q) for z in Z],[30,30,30,28,27])
+q=[(r["ours"],w[r["n"]]["z3"]) for r in m if r["kind"]!="real" and r["ours"]=="IMPOSSIBLE"]; say("second encoding: impossible rows confirmed, open; verdicts against ours",[sum(b=="IMPOSSIBLE" for _,b in q),sum(b=="UNDECIDED" for _,b in q),sum({r["ours"],w[r["n"]]["z3"]}=={"BUILT","IMPOSSIBLE"} for r in m)],[111,8,0])
+say("second encoding: go-flows replay",J("n22_counts/replay/replay_goflows.json")["sums"]["z3"],[172,172])
+t=sorted(r["z3_s"] for r in w.values() if r["kind"]=="real" and r["z3"]=="BUILT"); say("seconds on real rows: z3 median, ours greatest",[round(t[len(t)//2],1),round(max(r["ours_s"] for r in m if r["kind"]=="real"),2)],[8.6,.07])
 print("numbers that differ:",bad); raise SystemExit(bool(bad))

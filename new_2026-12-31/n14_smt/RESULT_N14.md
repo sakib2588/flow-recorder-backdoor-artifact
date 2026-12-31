@@ -1,4 +1,5 @@
 # N14 result, the fair z3 test (both recorders final)
+**Later the same day a second encoding built 145 of the 150 real go-flows rows. Mark (2) below is overturned; see `../n22_counts/RESULT_N22.md`.**
 Plan and frozen files: PLAN_N14.md, MD5_N14, FROZEN_AT.txt (4:22:20 PM, December 31, 2026). Verdict tables: tab14.py on out/*.jsonl.
 ## nProbe: z3 is as good as our solver
 - 300 new rows (150 real, 150 changed): the same verdict on all, 282 built and 18 impossible, none undecided. Median 0.009 s for ours and 0.046 s for z3, greatest 0.3 and 0.4 s.

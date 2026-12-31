@@ -25,6 +25,7 @@ the main numbers of these sections from the stored files, without captures or re
 | `n13_handshake` | Rows written by packets that open with a TCP handshake |
 | `n14_smt` | A second, fairer comparison with z3: every learned rule is given to it, and nProbe is included. The job lists hold rows of the CTU-Normal captures and are not included; `prep14.py` makes them |
 | `n15_informed` | A hand checker that knows the column names and one public report on the TTL columns. The saved pages of the guide and the issue tracker are not included |
+| `n22_counts` | The same go-flows rows with a second z3 encoding, which builds 145 of the 150 real rows, where the one of `n14_smt` builds 75. Our solver is therefore not needed there. `solve22.py` and `count22.py` need the job list of `n14_smt` |
 
 Local paths, and remarks about who asked for or checked a test, were replaced or removed in the files named in `EDITED_FILES.sha256`; the sum there is that of the file before the edit. These files no longer match the checksums in the `MD5` files of their test.
 Scripts call each other through this folder layout. Those that record need the recorder named in the article.

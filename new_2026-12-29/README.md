@@ -25,7 +25,7 @@ Stored per-seed result files read by the figure scripts: `pilot10_results.txt` (
 ## figures/
 `fig1_fig5.py` and `fig6_fig7.py` draw the figures from `pair.json`, `reach.json` and
 `defenses.json`. `tables.py` builds the LaTeX tables. `trigger_seeds.py` draws the trigger figure.
-`fig_rebuilt.py` draws Figure 4 from `example.json` and `z3.json`.
+`fig_rebuilt.py` draws Figure 4 from `example.json` and `z3.json` (both encodings of z3). The name of `fig6_fig7.py` follows an earlier numbering: in the article it draws Figures 6 and 8. `trigger_seeds.py` draws Figure 7.
 No value is typed into these scripts; each reads it from a file.
 
 ## PLAN.md, FREEZE_1.md5

@@ -1,0 +1,11 @@
+"""count22.py : counts of the N22 test next to N14, with a check of every built list against the learned rules"""
+import json,sys,collections as C
+sys.argv=["x","../n14_smt/jobs_goflows.json","1","1","/dev/null"]; sys.path.insert(0,"."); import solve22 as Q; S=Q.S
+new={r["n"]:r for r in map(json.loads,open("out/go22.jsonl"))}; old={r["n"]:r for r in map(json.loads,open("../n14_smt/out/goflows.jsonl"))}; J=S.D["jobs"]; print("rows",len(new),"of",len(J)); assert all(new[n]["id"]==old[n]["id"] and new[n]["kind"]==old[n]["kind"] for n in new)
+bad=[n for n,r in new.items() if r["z3"]=="BUILT" and (len(r["z3_p"])!=J[n]["row"][S.NC]+J[n]["row"][S.MC] or any(not S.gsolve.matches(S.gsolve.eval_rule(r["z3_p"],S.rules[c],S.BL[c]),J[n]["row"][c]) for c in S.COLS))]; print("built lists that break a learned rule:",len(bad),"| status 'BUILT, WRONG':",sum(r["z3"]=="BUILT, WRONG" for r in new.values()))
+T={2,34,38,39,50}
+for k in("real","changed"):
+    R=[r for r in new.values() if r["kind"]==k]; print(k,len(R),"new z3",dict(C.Counter(r["z3"] for r in R)),"| N14 z3",dict(C.Counter(old[r["n"]]["z3"] for r in R)),"| ours",dict(C.Counter(old[r["n"]]["ours"] for r in R)),"| new without the 5 trial rows",dict(C.Counter(r["z3"] for r in R if r["n"] not in T)))
+for z in("1-10","11-25","26-50","51-100","101-200"): R=[r for r in new.values() if r["kind"]=="real" and r["size"]==z]; print("  real",z,"packets:",len(R),"new",sum(r["z3"]=="BUILT" for r in R),"N14",sum(old[r["n"]]["z3"]=="BUILT" for r in R))
+print("sizes",C.Counter(r["size"] for r in new.values())); print("against ours, both decided:",sum({r["z3"],old[r["n"]]["ours"]}=={"BUILT","IMPOSSIBLE"} for r in new.values()),"disagree; N14 built, now open:",sum(old[n]["z3"]=="BUILT" and r["z3"]=="UNDECIDED" for n,r in new.items()))
+either=lambda k,v:sum(r["kind"]==k and v in(r["z3"],old[n]["z3"]) for n,r in new.items()); print("either run: real built",either("real","BUILT"),"changed impossible",either("changed","IMPOSSIBLE"),"changed built",either("changed","BUILT")); print("open now:",C.Counter(r["z3_why"] for r in new.values() if r["z3"]=="UNDECIDED").most_common(8)); t=sorted(r["z3_s"] for r in new.values() if r["kind"]=="real" and r["z3"]=="BUILT"); print("seconds on built real rows: median",round(t[len(t)//2],1),"most",round(t[-1],1))
