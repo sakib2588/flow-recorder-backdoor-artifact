@@ -1,0 +1,15 @@
+{
+  "train": 32,
+  "held": 16,
+  "rules": {
+    "SERVER_NW_LATENCY_MS": null,
+    "CLIENT_NW_LATENCY_MS": null,
+    "RETRANSMITTED_IN_PKTS": null,
+    "RETRANSMITTED_OUT_PKTS": null,
+    "ICMP_TYPE": null,
+    "ICMP_IPV4_TYPE": "low_byte"
+  },
+  "learned": [
+    "ICMP_IPV4_TYPE"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+ "original opens with a handshake: rows": 1885,
+ "original opens with a handshake: written again and opening right": 1885,
+ "original opens with a handshake: and clean": 1853,
+ "original opens with a handshake: original itself clean": 1844,
+ "original opens with a handshake: sequence and ACK numbers fit": 1885,
+ "control, matches the next original": 0,
+ "original does not: rows": 115,
+ "original does not: written again and opening right": 72,
+ "original does not: and clean": 1,
+ "original does not: original itself clean": 0,
+ "original does not: sequence and ACK numbers fit": 72
+}

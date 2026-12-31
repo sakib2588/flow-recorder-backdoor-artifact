@@ -1,0 +1,16 @@
+{
+  "T2a": {
+    "rows": 1234,
+    "match": 1234,
+    "miss_rows": 0,
+    "rate": 1.0,
+    "mark2_pass": true
+  },
+  "T2b": {
+    "rows": 2514,
+    "match": 2514,
+    "miss_rows": 0,
+    "rate": 1.0,
+    "mark2_pass": true
+  }
+}

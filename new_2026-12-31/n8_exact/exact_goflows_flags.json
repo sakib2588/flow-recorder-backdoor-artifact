@@ -1,0 +1,25 @@
+{
+ "family": "flags",
+ "packet_lists": 133152,
+ "split": 99328,
+ "complete_rows": 3201,
+ "asked": 4500,
+ "table": [
+  [
+   "forged",
+   "writable",
+   "BUILT",
+   3000
+  ],
+  [
+   "written",
+   "writable",
+   "BUILT",
+   1500
+  ]
+ ],
+ "wrong": 0,
+ "undecided": 0,
+ "slowest": 0.0227048397064209,
+ "seconds": 11
+}

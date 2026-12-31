@@ -1,0 +1,12 @@
+df9c5d222312f34e131687dd0c31a2f0  PLAN_N7.md
+9ecf1bc51ceb4fa487eeb08a43df2fd5  fetch_cut.py
+bdbf93a66fe506e27dfe7166f037a7e0  n7_goflows.py
+c68971c595c97a9836334d2459eaf488  n7_nprobe.py
+51d33e46a899f2fec691dc504d7c00c5  select7.py
+f813059bf2a01e59db36d0d11afa063f  ../n6_novelty/n6lib.py
+6b9d634b2beb84d7f0f36ba29d315494  ../n6_novelty/n6_invert.py
+42260a55bd23104ca4556133b6876296  ../n6_novelty/n6_rules.json
+95b603a5f5f851dbf68cd9c9e29ca985  ../n6_novelty/nprec_n6.py
+c0ac9f5ca14d43df10b49e2f533a5e91  ../n4_novelty/n4lib.py
+c7b62489de7fa6f50ace1d46d497f208  ../n4_novelty/n4a_goflows.py
+f7471c73268b61c8eedf588b658aab30  ../n3_novelty/record_goflows.py

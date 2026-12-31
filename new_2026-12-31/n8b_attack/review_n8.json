@@ -1,0 +1,60 @@
+{
+ "joint": {
+  "rows_written_any": 2473,
+  "complete_set_used": 2473,
+  "rows_only_from_split_parts": 0,
+  "unwritable_asked": 2013,
+  "unwritable_that_a_split_part_wrote": 0,
+  "crude": {
+   "min<=mean<=max broken": 976,
+   "octets differ from mean x count": 283,
+   "none of these": 576,
+   "spread without range": 178
+  }
+ },
+ "length": {
+  "rows_written_any": 1161,
+  "complete_set_used": 1161,
+  "rows_only_from_split_parts": 0,
+  "unwritable_asked": 2053,
+  "unwritable_that_a_split_part_wrote": 0,
+  "crude": {
+   "none of these": 609,
+   "octets differ from mean x count": 709,
+   "min<=mean<=max broken": 641,
+   "spread without range": 94
+  }
+ },
+ "window": {
+  "rows_written_any": 1161,
+  "complete_set_used": 1161,
+  "rows_only_from_split_parts": 0,
+  "unwritable_asked": 1938,
+  "unwritable_that_a_split_part_wrote": 0,
+  "crude": {
+   "min<=mean<=max broken": 798,
+   "none of these": 1047,
+   "spread without range": 93
+  }
+ },
+ "flags": {
+  "rows_written_any": 3201,
+  "complete_set_used": 3201,
+  "rows_only_from_split_parts": 0,
+  "unwritable_asked": 0,
+  "unwritable_that_a_split_part_wrote": 0,
+  "crude": {}
+ },
+ "ttl": {
+  "rows_written_any": 5722,
+  "complete_set_used": 5722,
+  "rows_only_from_split_parts": 0,
+  "unwritable_asked": 4121,
+  "unwritable_that_a_split_part_wrote": 0,
+  "crude": {
+   "none of these": 3572,
+   "min<=mean<=max broken": 511,
+   "spread without range": 38
+  }
+ }
+}

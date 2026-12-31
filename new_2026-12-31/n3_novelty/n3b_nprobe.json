@@ -1,0 +1,25 @@
+{
+  "T2a": {
+    "scored": 1281,
+    "typed_match": 0,
+    "both_apart": 0,
+    "mark1_pass": true,
+    "mark1_tested": true,
+    "miss_cols": {
+      "MAX_TTL": 1281,
+      "IN_BYTES": 4,
+      "IN_PKTS": 4,
+      "OUT_BYTES": 4,
+      "OUT_PKTS": 4,
+      "MIN_TTL": 4
+    }
+  },
+  "T2b": {
+    "scored": 0,
+    "typed_match": 0,
+    "both_apart": 1,
+    "mark1_pass": false,
+    "mark1_tested": false,
+    "miss_cols": {}
+  }
+}

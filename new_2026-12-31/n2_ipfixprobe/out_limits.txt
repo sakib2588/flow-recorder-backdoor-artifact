@@ -1,0 +1,4 @@
+ipfixprobe cap_a rows 1335
+ipfixprobe cap_b rows 1342
+ipfixprobe ('always', 'row') threshold 299.61 299.6 -> safe up to 269.64
+ipfixprobe ('always', 'gap') threshold 29.96 29.4 -> safe up to 26.46

@@ -1,0 +1,38 @@
+{
+  "T1": {
+    "recorded_rows": 2524,
+    "one_row": 2524,
+    "full_learned_match": 0,
+    "non_ttl_learned_match": 2524,
+    "ttl_forward_match": {
+      "apply(min(ipTTL),forward)": 2524,
+      "apply(mean(ipTTL),forward)": 2524,
+      "apply(max(ipTTL),forward)": 2524,
+      "apply(stdev(ipTTL),forward)": 0
+    }
+  },
+  "T2a": {
+    "recorded_rows": 2524,
+    "one_row": 2524,
+    "full_learned_match": 0,
+    "non_ttl_learned_match": 2524,
+    "ttl_forward_match": {
+      "apply(min(ipTTL),forward)": 1245,
+      "apply(mean(ipTTL),forward)": 0,
+      "apply(max(ipTTL),forward)": 1245,
+      "apply(stdev(ipTTL),forward)": 0
+    }
+  },
+  "T2b": {
+    "recorded_rows": 2524,
+    "one_row": 2524,
+    "full_learned_match": 0,
+    "non_ttl_learned_match": 2524,
+    "ttl_forward_match": {
+      "apply(min(ipTTL),forward)": 2512,
+      "apply(mean(ipTTL),forward)": 0,
+      "apply(max(ipTTL),forward)": 0,
+      "apply(stdev(ipTTL),forward)": 0
+    }
+  }
+}

@@ -1,0 +1,3 @@
+goflows T1 replayed 2524 | trigger columns exact 2524 | as requested 2524 = 1.0000 | mark 0.99 met | misses {}
+goflows T2a replayed 2524 | trigger columns exact 2524 | as requested 2524 = 1.0000 | mark 0.99 met | misses {}
+goflows T2b replayed 2524 | trigger columns exact 2524 | as requested 2524 = 1.0000 | mark 0.99 met | misses {}

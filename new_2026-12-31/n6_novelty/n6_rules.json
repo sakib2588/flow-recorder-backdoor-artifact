@@ -1,0 +1,19 @@
+{
+  "train": 32,
+  "held": 16,
+  "rules": {
+    "SERVER_NW_LATENCY_MS": "trunc_or_zero",
+    "CLIENT_NW_LATENCY_MS": "trunc_or_zero",
+    "RETRANSMITTED_IN_PKTS": "repeated",
+    "RETRANSMITTED_OUT_PKTS": "repeated",
+    "ICMP_TYPE": "ipv4_times_256",
+    "ICMP_IPV4_TYPE": null
+  },
+  "learned": [
+    "SERVER_NW_LATENCY_MS",
+    "CLIENT_NW_LATENCY_MS",
+    "RETRANSMITTED_IN_PKTS",
+    "RETRANSMITTED_OUT_PKTS",
+    "ICMP_TYPE"
+  ]
+}

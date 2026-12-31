@@ -1,0 +1,36 @@
+{
+ "varying": 59,
+ "learned_of_varying": 20,
+ "share": 0.3389830508474576,
+ "learned_all": 20,
+ "rows": 3941,
+ "rows_right_in_every_learned_column": 3941,
+ "learned_but_wrong_on_real_rows": {},
+ "rules": {
+  "total_packets_a2b": "sum of one, client, every packet, all",
+  "total_packets_b2a": "sum of one, server, every packet, all",
+  "resets_sent_a2b": "sum of RST bit, client, every packet, all",
+  "resets_sent_b2a": "sum of RST bit, server, every packet, all",
+  "ack_pkts_sent_a2b": "sum of ACK bit, client, every packet, all",
+  "ack_pkts_sent_b2a": "sum of ACK bit, server, every packet, all",
+  "actual_data_pkts_a2b": "sum of one, client, packets with payload, all",
+  "actual_data_pkts_b2a": "sum of one, server, packets with payload, all",
+  "actual_data_bytes_a2b": "sum of payload, client, every packet, all",
+  "actual_data_bytes_b2a": "sum of payload, server, every packet, all",
+  "pushed_data_pkts_a2b": "sum of PSH bit, client, packets with payload, all",
+  "pushed_data_pkts_b2a": "sum of PSH bit, server, packets with payload, all",
+  "SYN/FIN_pkts_sent_a2b.1": "sum of SYN bit, client, every packet, all",
+  "SYN/FIN_pkts_sent_a2b.2": "sum of FIN bit, client, every packet, all",
+  "SYN/FIN_pkts_sent_b2a.1": "sum of SYN bit, server, every packet, all",
+  "SYN/FIN_pkts_sent_b2a.2": "sum of FIN bit, server, every packet, all",
+  "max_segm_size_a2b": "max of payload, client, every packet, all",
+  "max_segm_size_b2a": "max of payload, server, every packet, all",
+  "min_segm_size_a2b": "min of payload, client, packets with payload, all",
+  "min_segm_size_b2a": "min of payload, server, packets with payload, all"
+ },
+ "end_rule": [
+  "never",
+  "never",
+  2
+ ]
+}

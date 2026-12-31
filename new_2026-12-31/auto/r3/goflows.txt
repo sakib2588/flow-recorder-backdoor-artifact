@@ -1,0 +1,54 @@
+left out, a time limit is near: 0
+goflows train 354 flows with one record, 47 with several
+left out, a time limit is near: 0
+goflows test 359 flows with one record, 42 with several
+  sourceTransportPort                none; best 0.000: least, 0 = not set of TTL, client, every packet, all
+  flowStartMilliseconds              FOUND   8 left after   7 flows | held out 1.0000 | min of arrival ms, client, every packet, all
+  flowDurationMilliseconds           FOUND   1 left after   1 flows | held out 1.0000 | range, thousands of arrival us, both sides, every packet, all
+  apply(min(ipTTL),forward)          FOUND   1 left after  46 flows | held out 1.0000 | min of TTL, client, every packet, all
+  apply(mean(ipTTL),forward)         FOUND   1 left after   4 flows | held out 1.0000 | mean of TTL, client, every packet, all
+  apply(max(ipTTL),forward)          FOUND   1 left after  22 flows | held out 1.0000 | max of TTL, client, every packet, all
+  apply(stdev(ipTTL),forward)        FOUND   1 left after   3 flows | held out 1.0000 | st. dev. (n-1) of TTL, client, every packet, all
+  apply(min(ipTotalLength),forward)  FOUND   3 left after 112 flows | held out 1.0000 | least, 0 = not set of IP length, client, every packet, all
+  apply(mean(ipTotalLength),forward) FOUND   1 left after   4 flows | held out 1.0000 | mean of IP length, client, every packet, all
+  apply(max(ipTotalLength),forward)  FOUND   1 left after  65 flows | held out 1.0000 | max of IP length, client, every packet, all
+  apply(stdev(ipTotalLength),forward) FOUND   3 left after   3 flows | held out 1.0000 | st. dev. (n-1) of IP length, client, every packet, all
+  apply(min(tcpWindowSize),forward)  FOUND   1 left after  87 flows | held out 1.0000 | min of window, client, every packet, all
+  apply(mean(tcpWindowSize),forward) FOUND   1 left after   4 flows | held out 1.0000 | mean of window, client, every packet, all
+  apply(max(tcpWindowSize),forward)  FOUND   1 left after   7 flows | held out 1.0000 | max of window, client, every packet, all
+  apply(stdev(tcpWindowSize),forward) FOUND   1 left after   3 flows | held out 1.0000 | st. dev. (n-1) of window, client, every packet, all
+  apply(min(_interPacketTimeSeconds),forward) FOUND   1 left after   5 flows | held out 1.0000 | min of gap on its side, whole s, client, every packet, but the first
+  apply(mean(_interPacketTimeSeconds),forward) FOUND   1 left after   2 flows | held out 1.0000 | mean of gap on its side, whole s, client, every packet, but the first
+  apply(max(_interPacketTimeSeconds),forward) FOUND   2 left after   7 flows | held out 1.0000 | max of gap on its side, whole s, client, every packet, all
+  apply(stdev(_interPacketTimeSeconds),forward) FOUND   1 left after   2 flows | held out 1.0000 | st. dev. (n-1) of gap on its side, whole s, client, every packet, but the first
+  apply(packetTotalCount,forward)    FOUND   1 left after   4 flows | held out 1.0000 | sum of one, client, every packet, all
+  apply(octetTotalCount,forward)     FOUND   1 left after   4 flows | held out 1.0000 | sum of IP length, client, every packet, all
+  apply(tcpSynTotalCount,forward)    FOUND   3 left after 109 flows | held out 1.0000 | sum of SYN bit, client, every packet, all
+  apply(tcpAckTotalCount,forward)    FOUND   1 left after   4 flows | held out 1.0000 | sum of ACK bit, client, every packet, all
+  apply(tcpFinTotalCount,forward)    FOUND   2 left after 109 flows | held out 1.0000 | sum of FIN bit, client, every packet, all
+  apply(tcpPshTotalCount,forward)    FOUND   1 left after   5 flows | held out 1.0000 | sum of PSH bit, client, every packet, all
+  apply(_tcpCwrTotalCount,forward)   FOUND   1 left after   5 flows | held out 1.0000 | sum of CWR bit, client, every packet, all
+  apply(min(ipTTL),backward)         FOUND   1 left after  57 flows | held out 1.0000 | min of TTL, server, every packet, all
+  apply(mean(ipTTL),backward)        FOUND   1 left after   2 flows | held out 1.0000 | mean of TTL, server, every packet, all
+  apply(max(ipTTL),backward)         FOUND   1 left after  12 flows | held out 1.0000 | max of TTL, server, every packet, all
+  apply(stdev(ipTTL),backward)       FOUND   1 left after   2 flows | held out 1.0000 | st. dev. (n-1) of TTL, server, every packet, all
+  apply(min(ipTotalLength),backward) FOUND   3 left after  88 flows | held out 1.0000 | least, 0 = not set of IP length, server, every packet, all
+  apply(mean(ipTotalLength),backward) FOUND   1 left after   2 flows | held out 1.0000 | mean of IP length, server, every packet, all
+  apply(max(ipTotalLength),backward) FOUND   1 left after 188 flows | held out 1.0000 | max of IP length, server, every packet, all
+  apply(stdev(ipTotalLength),backward) FOUND   3 left after   2 flows | held out 1.0000 | st. dev. (n-1) of IP length, server, every packet, all
+  apply(min(tcpWindowSize),backward) FOUND   1 left after  38 flows | held out 1.0000 | min of window, server, every packet, all
+  apply(mean(tcpWindowSize),backward) FOUND   1 left after   2 flows | held out 1.0000 | mean of window, server, every packet, all
+  apply(max(tcpWindowSize),backward) FOUND   1 left after  12 flows | held out 1.0000 | max of window, server, every packet, all
+  apply(stdev(tcpWindowSize),backward) FOUND   1 left after   2 flows | held out 1.0000 | st. dev. (n-1) of window, server, every packet, all
+  apply(min(_interPacketTimeSeconds),backward) FOUND   1 left after  71 flows | held out 1.0000 | min of gap on its side, whole s, server, every packet, but the first
+  apply(mean(_interPacketTimeSeconds),backward) FOUND   1 left after   8 flows | held out 1.0000 | mean of gap on its side, whole s, server, every packet, but the first
+  apply(max(_interPacketTimeSeconds),backward) FOUND   2 left after  12 flows | held out 1.0000 | max of gap on its side, whole s, server, every packet, all
+  apply(stdev(_interPacketTimeSeconds),backward) FOUND   1 left after   8 flows | held out 1.0000 | st. dev. (n-1) of gap on its side, whole s, server, every packet, but the first
+  apply(packetTotalCount,backward)   FOUND   1 left after   2 flows | held out 1.0000 | sum of one, server, every packet, all
+  apply(octetTotalCount,backward)    FOUND   1 left after   2 flows | held out 1.0000 | sum of IP length, server, every packet, all
+  apply(tcpSynTotalCount,backward)   FOUND   3 left after  40 flows | held out 1.0000 | sum of SYN bit, server, every packet, all
+  apply(tcpAckTotalCount,backward)   FOUND   1 left after  10 flows | held out 1.0000 | sum of ACK bit, server, every packet, all
+  apply(tcpFinTotalCount,backward)   FOUND   1 left after  24 flows | held out 1.0000 | sum of FIN bit, server, every packet, all
+  apply(tcpPshTotalCount,backward)   FOUND   1 left after   7 flows | held out 1.0000 | sum of PSH bit, server, every packet, all
+  apply(_tcpCwrTotalCount,backward)  FOUND   1 left after   4 flows | held out 1.0000 | sum of CWR bit, server, every packet, all
+rc 0

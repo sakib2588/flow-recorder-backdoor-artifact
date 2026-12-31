@@ -1,0 +1,33 @@
+{
+ "tag": "near_3000_1",
+ "control": {
+  "rows": 1000,
+  "table": {
+   "FEASIBLE": 1000
+  }
+ },
+ "asked": 3000,
+ "by_group": {
+  "tcpWindowSize": 823,
+  "ipTTL": 597,
+  "_interPacketTimeSeconds": 830,
+  "ipTotalLength": 750
+ },
+ "table": [
+  [
+   "FEASIBLE",
+   "BUILT",
+   811
+  ],
+  [
+   "INFEASIBLE",
+   "IMPOSSIBLE",
+   2189
+  ]
+ ],
+ "hits": 0,
+ "built_but_none_found": 0,
+ "not_handled": [],
+ "slowest": 0.2,
+ "seconds": 44
+}

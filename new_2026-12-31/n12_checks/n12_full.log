@@ -1,0 +1,23 @@
+usable rows 14997 targets 1500 levels of the unedited rows {3: 1500} unchanged by repair 1500
+items 9039 edited rows by level [(('copy4', 0), 575), (('copy4', 1), 440), (('copy4', 2), 304), (('copy4', 3), 80), (('copy8', 0), 788), (('copy8', 1), 500), (('copy8', 2), 170), (('copy8', 3), 29), (('donormax', 2), 1058), (('donormax', 3), 136), (('scale', 0), 758), (('scale', 1), 729), (('scale', 2), 11), (('scale', 3), 2)]
+solver done 1743
+my search done 1813
+repair change {'L1': {'over 10%': 1138, 'up to 10%': 494, 'up to 1%': 13, 'up to 0.1%': 14}, 'L2': {'over 10%': 1433, 'up to 10%': 71, 'up to 0.1%': 25, 'up to 1%': 13}, 'L3': {'over 10%': 8, 'up to 0.1%': 5}}
+('edited', 1, 'impossible, confirmed') 1641
+('edited', 1, 'impossible, unsettled') 18
+('edited', 1, 'rows') 1669
+('edited', 1, 'undecided') 8
+('edited', 1, 'written') 2
+('edited', 2, 'impossible, confirmed') 1358
+('edited', 2, 'impossible, unsettled') 184
+('edited', 2, 'rows') 1543
+('edited', 2, 'undecided') 1
+('edited', 3, 'impossible, confirmed') 13
+('edited', 3, 'rows') 247
+('edited', 3, 'written') 234
+('repaired', 3, 'built, not written') 3
+('repaired', 3, 'impossible, confirmed') 51
+('repaired', 3, 'impossible, unsettled') 30
+('repaired', 3, 'rows') 5580
+('repaired', 3, 'undecided, my search writes it') 2
+('repaired', 3, 'written') 5494

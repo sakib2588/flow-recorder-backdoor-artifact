@@ -1,0 +1,46 @@
+{
+ "tag": "fuzz_20_99",
+ "connections": 120,
+ "rows_asked": 150,
+ "from_split_connections": 55,
+ "median_packets": 18,
+ "over_20_packets": 60,
+ "table": [
+  [
+   "any flags",
+   "BUILT",
+   44
+  ],
+  [
+   "extreme values",
+   "BUILT",
+   20
+  ],
+  [
+   "fin without ending",
+   "BUILT",
+   26
+  ],
+  [
+   "many ties",
+   "BUILT",
+   20
+  ],
+  [
+   "normal",
+   "BUILT",
+   20
+  ],
+  [
+   "time edges",
+   "BUILT",
+   20
+  ]
+ ],
+ "status": {
+  "BUILT": 150
+ },
+ "not_handled": [],
+ "slowest": 0.7,
+ "seconds": 5
+}

@@ -1,0 +1,35 @@
+left out, a time limit is near: 3
+nprobe train 397 flows with one record, 0 with several
+left out, a time limit is near: 0
+nprobe test 400 flows with one record, 0 with several
+  L4_DST_PORT                        constant 5555.0
+  PROTOCOL                           constant 6.0
+  MIN_IP_PKT_LEN                     constant 0.0
+  MAX_IP_PKT_LEN                     constant 0.0
+  CLIENT_NW_LATENCY_MS               constant 0.0
+  SERVER_NW_LATENCY_MS               constant 0.0
+  L4_SRC_PORT                        none; best 0.003: range of window, client, packets without payload, all
+  IN_BYTES                           FOUND   1 left after   5 flows | held out 1.0000 | sum of IP length, client, every packet, all
+  IN_PKTS                            FOUND   1 left after   5 flows | held out 1.0000 | sum of one, client, every packet, all
+  OUT_BYTES                          FOUND   1 left after   3 flows | held out 1.0000 | sum of IP length, server, every packet, all
+  OUT_PKTS                           FOUND   1 left after   3 flows | held out 1.0000 | sum of one, server, every packet, all
+  TCP_FLAGS                          FOUND   1 left after   9 flows | held out 1.0000 | OR of flags, both sides, every packet, all
+  CLIENT_TCP_FLAGS                   FOUND   1 left after   9 flows | held out 1.0000 | OR of flags, client, every packet, all
+  SERVER_TCP_FLAGS                   FOUND   1 left after  26 flows | held out 1.0000 | OR of flags, server, every packet, all
+  MIN_TTL                            FOUND   1 left after  44 flows | held out 1.0000 | least not 0 of TTL, client, every packet, but the first
+  MAX_TTL                            FOUND   1 left after  31 flows | held out 1.0000 | max of TTL, client, every packet, but the first
+  LONGEST_FLOW_PKT                   FOUND   1 left after  69 flows | held out 1.0000 | max of IP length, both sides, every packet, all
+  SHORTEST_FLOW_PKT                  FOUND   3 left after 102 flows | held out 1.0000 | least, 0 = not set of IP length, both sides, every packet, all
+  TCP_WIN_MAX_IN                     FOUND   1 left after   8 flows | held out 1.0000 | max of window, client, every packet, all
+  TCP_WIN_MAX_OUT                    FOUND   1 left after  11 flows | held out 1.0000 | max of window, server, every packet, all
+  TCP_WIN_MIN_IN                     FOUND   2 left after 132 flows | held out 1.0000 | first that is not 0 of window, client, every packet, all
+  TCP_WIN_MIN_OUT                    FOUND   1 left after  42 flows | held out 1.0000 | first that is not 0 of window, server, every packet, all
+  SRC_TOS                            FOUND   1 left after  26 flows | held out 1.0000 | OR of TOS byte, client, every packet, all
+  DST_TOS                            FOUND   1 left after  58 flows | held out 1.0000 | OR of TOS byte, server, every packet, all
+  RETRANSMITTED_IN_PKTS              none; best 0.917: sum of PSH bit, client, repeated data, all
+  RETRANSMITTED_OUT_PKTS             none; best 0.955: sum of one, server, repeated data, all
+  ICMP_TYPE                          none; best 0.869: min of gap on its side, s, client, every packet, all
+  ICMP_IPV4_TYPE                     none; best 0.882: least, 0 = not set of IP length, client, repeated data, all
+  FLOW_START_MILLISECONDS            FOUND   8 left after   4 flows | held out 1.0000 | min of arrival ms, client, every packet, all
+  FLOW_END_MILLISECONDS              FOUND   2 left after  14 flows | held out 1.0000 | max of arrival ms, both sides, every packet, all
+rc 0

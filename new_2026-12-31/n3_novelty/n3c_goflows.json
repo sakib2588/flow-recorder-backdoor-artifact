@@ -1,0 +1,445 @@
+{
+  "learned": 48,
+  "match": 48,
+  "mismatch": [],
+  "rows": [
+    {
+      "column": "flowStartMilliseconds",
+      "feature": "flowStartMilliseconds",
+      "match": true,
+      "source": [
+        "modules/features/iana/general.go:57"
+      ]
+    },
+    {
+      "column": "flowDurationMilliseconds",
+      "feature": "flowDurationMilliseconds",
+      "match": true,
+      "source": [
+        "modules/features/iana/general.go:155"
+      ]
+    },
+    {
+      "column": "apply(min(ipTTL),forward)",
+      "feature": "ipTTL",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:348",
+        "modules/features/iana/network.go:349",
+        "modules/features/iana/network.go:350"
+      ]
+    },
+    {
+      "column": "apply(mean(ipTTL),forward)",
+      "feature": "ipTTL",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:348",
+        "modules/features/iana/network.go:349",
+        "modules/features/iana/network.go:350"
+      ]
+    },
+    {
+      "column": "apply(max(ipTTL),forward)",
+      "feature": "ipTTL",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:348",
+        "modules/features/iana/network.go:349",
+        "modules/features/iana/network.go:350"
+      ]
+    },
+    {
+      "column": "apply(stdev(ipTTL),forward)",
+      "feature": "ipTTL",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:348",
+        "modules/features/iana/network.go:349",
+        "modules/features/iana/network.go:350"
+      ]
+    },
+    {
+      "column": "apply(min(ipTotalLength),forward)",
+      "feature": "ipTotalLength",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:281",
+        "modules/features/iana/network.go:326",
+        "modules/features/iana/network.go:327",
+        "modules/features/iana/network.go:328"
+      ]
+    },
+    {
+      "column": "apply(mean(ipTotalLength),forward)",
+      "feature": "ipTotalLength",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:281",
+        "modules/features/iana/network.go:326",
+        "modules/features/iana/network.go:327",
+        "modules/features/iana/network.go:328"
+      ]
+    },
+    {
+      "column": "apply(max(ipTotalLength),forward)",
+      "feature": "ipTotalLength",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:281",
+        "modules/features/iana/network.go:326",
+        "modules/features/iana/network.go:327",
+        "modules/features/iana/network.go:328"
+      ]
+    },
+    {
+      "column": "apply(stdev(ipTotalLength),forward)",
+      "feature": "ipTotalLength",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:281",
+        "modules/features/iana/network.go:326",
+        "modules/features/iana/network.go:327",
+        "modules/features/iana/network.go:328"
+      ]
+    },
+    {
+      "column": "apply(min(tcpWindowSize),forward)",
+      "feature": "tcpWindowSize",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:528"
+      ]
+    },
+    {
+      "column": "apply(mean(tcpWindowSize),forward)",
+      "feature": "tcpWindowSize",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:528"
+      ]
+    },
+    {
+      "column": "apply(max(tcpWindowSize),forward)",
+      "feature": "tcpWindowSize",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:528"
+      ]
+    },
+    {
+      "column": "apply(stdev(tcpWindowSize),forward)",
+      "feature": "tcpWindowSize",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:528"
+      ]
+    },
+    {
+      "column": "apply(min(_interPacketTimeSeconds),forward)",
+      "feature": "_interPacketTimeSeconds",
+      "match": true,
+      "source": [
+        "modules/features/custom/time.go:29"
+      ]
+    },
+    {
+      "column": "apply(mean(_interPacketTimeSeconds),forward)",
+      "feature": "_interPacketTimeSeconds",
+      "match": true,
+      "source": [
+        "modules/features/custom/time.go:29"
+      ]
+    },
+    {
+      "column": "apply(max(_interPacketTimeSeconds),forward)",
+      "feature": "_interPacketTimeSeconds",
+      "match": true,
+      "source": [
+        "modules/features/custom/time.go:29"
+      ]
+    },
+    {
+      "column": "apply(stdev(_interPacketTimeSeconds),forward)",
+      "feature": "_interPacketTimeSeconds",
+      "match": true,
+      "source": [
+        "modules/features/custom/time.go:29"
+      ]
+    },
+    {
+      "column": "apply(packetTotalCount,forward)",
+      "feature": "packetTotalCount",
+      "match": true,
+      "source": [
+        "modules/features/iana/general.go:127"
+      ]
+    },
+    {
+      "column": "apply(octetTotalCount,forward)",
+      "feature": "octetTotalCount",
+      "match": true,
+      "source": [
+        "flows/featureregistry.go:147",
+        "modules/features/iana/network.go:220",
+        "modules/features/iana/network.go:244"
+      ]
+    },
+    {
+      "column": "apply(tcpSynTotalCount,forward)",
+      "feature": "tcpSynTotalCount",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:168",
+        "modules/features/iana/transport.go:186"
+      ]
+    },
+    {
+      "column": "apply(tcpAckTotalCount,forward)",
+      "feature": "tcpAckTotalCount",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:352",
+        "modules/features/iana/transport.go:369"
+      ]
+    },
+    {
+      "column": "apply(tcpFinTotalCount,forward)",
+      "feature": "tcpFinTotalCount",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:214",
+        "modules/features/iana/transport.go:232"
+      ]
+    },
+    {
+      "column": "apply(tcpPshTotalCount,forward)",
+      "feature": "tcpPshTotalCount",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:306",
+        "modules/features/iana/transport.go:324"
+      ]
+    },
+    {
+      "column": "apply(_tcpCwrTotalCount,forward)",
+      "feature": "_tcpCwrTotalCount",
+      "match": true,
+      "source": [
+        "modules/features/custom/transport.go:82",
+        "modules/features/custom/transport.go:100"
+      ]
+    },
+    {
+      "column": "apply(min(ipTTL),backward)",
+      "feature": "ipTTL",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:348",
+        "modules/features/iana/network.go:349",
+        "modules/features/iana/network.go:350"
+      ]
+    },
+    {
+      "column": "apply(mean(ipTTL),backward)",
+      "feature": "ipTTL",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:348",
+        "modules/features/iana/network.go:349",
+        "modules/features/iana/network.go:350"
+      ]
+    },
+    {
+      "column": "apply(max(ipTTL),backward)",
+      "feature": "ipTTL",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:348",
+        "modules/features/iana/network.go:349",
+        "modules/features/iana/network.go:350"
+      ]
+    },
+    {
+      "column": "apply(stdev(ipTTL),backward)",
+      "feature": "ipTTL",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:348",
+        "modules/features/iana/network.go:349",
+        "modules/features/iana/network.go:350"
+      ]
+    },
+    {
+      "column": "apply(min(ipTotalLength),backward)",
+      "feature": "ipTotalLength",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:281",
+        "modules/features/iana/network.go:326",
+        "modules/features/iana/network.go:327",
+        "modules/features/iana/network.go:328"
+      ]
+    },
+    {
+      "column": "apply(mean(ipTotalLength),backward)",
+      "feature": "ipTotalLength",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:281",
+        "modules/features/iana/network.go:326",
+        "modules/features/iana/network.go:327",
+        "modules/features/iana/network.go:328"
+      ]
+    },
+    {
+      "column": "apply(max(ipTotalLength),backward)",
+      "feature": "ipTotalLength",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:281",
+        "modules/features/iana/network.go:326",
+        "modules/features/iana/network.go:327",
+        "modules/features/iana/network.go:328"
+      ]
+    },
+    {
+      "column": "apply(stdev(ipTotalLength),backward)",
+      "feature": "ipTotalLength",
+      "match": true,
+      "source": [
+        "modules/features/iana/network.go:281",
+        "modules/features/iana/network.go:326",
+        "modules/features/iana/network.go:327",
+        "modules/features/iana/network.go:328"
+      ]
+    },
+    {
+      "column": "apply(min(tcpWindowSize),backward)",
+      "feature": "tcpWindowSize",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:528"
+      ]
+    },
+    {
+      "column": "apply(mean(tcpWindowSize),backward)",
+      "feature": "tcpWindowSize",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:528"
+      ]
+    },
+    {
+      "column": "apply(max(tcpWindowSize),backward)",
+      "feature": "tcpWindowSize",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:528"
+      ]
+    },
+    {
+      "column": "apply(stdev(tcpWindowSize),backward)",
+      "feature": "tcpWindowSize",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:528"
+      ]
+    },
+    {
+      "column": "apply(min(_interPacketTimeSeconds),backward)",
+      "feature": "_interPacketTimeSeconds",
+      "match": true,
+      "source": [
+        "modules/features/custom/time.go:29"
+      ]
+    },
+    {
+      "column": "apply(mean(_interPacketTimeSeconds),backward)",
+      "feature": "_interPacketTimeSeconds",
+      "match": true,
+      "source": [
+        "modules/features/custom/time.go:29"
+      ]
+    },
+    {
+      "column": "apply(max(_interPacketTimeSeconds),backward)",
+      "feature": "_interPacketTimeSeconds",
+      "match": true,
+      "source": [
+        "modules/features/custom/time.go:29"
+      ]
+    },
+    {
+      "column": "apply(stdev(_interPacketTimeSeconds),backward)",
+      "feature": "_interPacketTimeSeconds",
+      "match": true,
+      "source": [
+        "modules/features/custom/time.go:29"
+      ]
+    },
+    {
+      "column": "apply(packetTotalCount,backward)",
+      "feature": "packetTotalCount",
+      "match": true,
+      "source": [
+        "modules/features/iana/general.go:127"
+      ]
+    },
+    {
+      "column": "apply(octetTotalCount,backward)",
+      "feature": "octetTotalCount",
+      "match": true,
+      "source": [
+        "flows/featureregistry.go:147",
+        "modules/features/iana/network.go:220",
+        "modules/features/iana/network.go:244"
+      ]
+    },
+    {
+      "column": "apply(tcpSynTotalCount,backward)",
+      "feature": "tcpSynTotalCount",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:168",
+        "modules/features/iana/transport.go:186"
+      ]
+    },
+    {
+      "column": "apply(tcpAckTotalCount,backward)",
+      "feature": "tcpAckTotalCount",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:352",
+        "modules/features/iana/transport.go:369"
+      ]
+    },
+    {
+      "column": "apply(tcpFinTotalCount,backward)",
+      "feature": "tcpFinTotalCount",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:214",
+        "modules/features/iana/transport.go:232"
+      ]
+    },
+    {
+      "column": "apply(tcpPshTotalCount,backward)",
+      "feature": "tcpPshTotalCount",
+      "match": true,
+      "source": [
+        "modules/features/iana/transport.go:306",
+        "modules/features/iana/transport.go:324"
+      ]
+    },
+    {
+      "column": "apply(_tcpCwrTotalCount,backward)",
+      "feature": "_tcpCwrTotalCount",
+      "match": true,
+      "source": [
+        "modules/features/custom/transport.go:82",
+        "modules/features/custom/transport.go:100"
+      ]
+    }
+  ]
+}

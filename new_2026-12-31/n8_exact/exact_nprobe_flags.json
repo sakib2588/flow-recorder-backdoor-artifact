@@ -1,0 +1,49 @@
+{
+ "recorder": "nProbe",
+ "family": "flags",
+ "packet_lists": 133152,
+ "seen": 133152,
+ "split": 0,
+ "turned": 0,
+ "complete_rows": 3168,
+ "only_in_parts": 0,
+ "asked": 7500,
+ "distinct_asked": 6240,
+ "table": [
+  [
+   "cube",
+   "not writable",
+   "IMPOSSIBLE",
+   2243
+  ],
+  [
+   "cube",
+   "writable",
+   "BUILT",
+   757
+  ],
+  [
+   "forged",
+   "not writable",
+   "IMPOSSIBLE",
+   1530
+  ],
+  [
+   "forged",
+   "writable",
+   "BUILT",
+   1470
+  ],
+  [
+   "written",
+   "writable",
+   "BUILT",
+   1500
+  ]
+ ],
+ "wrong": 0,
+ "wrong_impossible": 0,
+ "undecided": 0,
+ "slowest": 0.0025625228881835938,
+ "seconds": 3
+}

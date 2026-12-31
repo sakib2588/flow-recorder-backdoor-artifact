@@ -1,0 +1,61 @@
+{
+ "family": "ttl",
+ "packet_lists": 135726,
+ "split": 0,
+ "complete_rows": 5722,
+ "asked": 7500,
+ "table": [
+  [
+   "Bachl first packet",
+   "not writable",
+   "IMPOSSIBLE",
+   1000
+  ],
+  [
+   "Hoyheim greatest",
+   "not writable",
+   "IMPOSSIBLE",
+   719
+  ],
+  [
+   "Hoyheim greatest",
+   "writable",
+   "BUILT",
+   281
+  ],
+  [
+   "Hoyheim two values",
+   "not writable",
+   "IMPOSSIBLE",
+   933
+  ],
+  [
+   "Hoyheim two values",
+   "writable",
+   "BUILT",
+   67
+  ],
+  [
+   "forged",
+   "not writable",
+   "IMPOSSIBLE",
+   1469
+  ],
+  [
+   "forged",
+   "writable",
+   "BUILT",
+   1531
+  ],
+  [
+   "written",
+   "writable",
+   "BUILT",
+   1500
+  ]
+ ],
+ "wrong": 0,
+ "undecided": 0,
+ "slowest": 0.37507152557373047,
+ "seconds": 38
+}

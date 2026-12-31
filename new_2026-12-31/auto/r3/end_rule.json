@@ -1,0 +1,1 @@
+{"end_rule": ["both FIN, each followed by an ACK packet of the other side", "any RST", 0]}

@@ -1,0 +1,1524 @@
+[
+ {
+  "table": "NF-BoT-IoT-v2",
+  "arm": "real rows",
+  "reading": "",
+  "BUILT": 1000,
+  "IMPOSSIBLE": 0,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": []
+ },
+ {
+  "table": "NF-BoT-IoT-v2",
+  "arm": "shuffled",
+  "reading": "several rows of that size",
+  "BUILT": 931,
+  "IMPOSSIBLE": 64,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_PKTS + SHORTEST_FLOW_PKT",
+    18
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_PKTS",
+    18
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS + SHORTEST_FLOW_PKT",
+    15
+   ],
+   [
+    "CLIENT_TCP_FLAGS + IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    13
+   ]
+  ]
+ },
+ {
+  "table": "NF-BoT-IoT-v2",
+  "arm": "shuffled",
+  "reading": "alone",
+  "BUILT": 5,
+  "IMPOSSIBLE": 0,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": []
+ },
+ {
+  "table": "NF-BoT-IoT-v2",
+  "arm": "greatest TTL 66",
+  "reading": "generous",
+  "BUILT": 190,
+  "IMPOSSIBLE": 810,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    698
+   ],
+   [
+    "IN_PKTS + MAX_TTL + OUT_PKTS",
+    112
+   ]
+  ]
+ },
+ {
+  "table": "NF-BoT-IoT-v2",
+  "arm": "greatest 66, least 61",
+  "reading": "generous",
+  "BUILT": 190,
+  "IMPOSSIBLE": 810,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    698
+   ],
+   [
+    "IN_PKTS + MIN_TTL + OUT_PKTS",
+    112
+   ]
+  ]
+ },
+ {
+  "table": "NF-BoT-IoT-v2",
+  "arm": "step +5 sd, 8 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS",
+    600
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    200
+   ],
+   [
+    "OUT_PKTS",
+    200
+   ]
+  ]
+ },
+ {
+  "table": "NF-BoT-IoT-v2",
+  "arm": "step +5 sd, 8 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 200,
+  "UNDECIDED": 0,
+  "over 200 packets": 800,
+  "why": [
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    147
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    27
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    26
+   ]
+  ]
+ },
+ {
+  "table": "NF-BoT-IoT-v2",
+  "arm": "value +5 sd, 3 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS",
+    300
+   ],
+   [
+    "OUT_PKTS",
+    300
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_FLAGS",
+    200
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS",
+    100
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SHORTEST_FLOW_PKT",
+    100
+   ]
+  ]
+ },
+ {
+  "table": "NF-BoT-IoT-v2",
+  "arm": "value +5 sd, 3 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 400,
+  "UNDECIDED": 0,
+  "over 200 packets": 600,
+  "why": [
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS",
+    158
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS",
+    80
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    66
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    57
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS + SHORTEST_FLOW_PKT",
+    22
+   ]
+  ]
+ },
+ {
+  "table": "NF-BoT-IoT-v2",
+  "arm": "value +3 sd, 6 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "OUT_PKTS",
+    500
+   ],
+   [
+    "IN_PKTS",
+    500
+   ]
+  ]
+ },
+ {
+  "table": "NF-BoT-IoT-v2",
+  "arm": "value +3 sd, 6 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 500,
+  "UNDECIDED": 0,
+  "over 200 packets": 500,
+  "why": [
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    200
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    161
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    100
+   ],
+   [
+    "IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS",
+    21
+   ],
+   [
+    "IN_PKTS + MIN_TTL + OUT_PKTS",
+    10
+   ]
+  ]
+ },
+ {
+  "table": "NF-BoT-IoT-v2",
+  "arm": "value +10 sd, 3 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS",
+    300
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    300
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SHORTEST_FLOW_PKT",
+    300
+   ],
+   [
+    "OUT_PKTS",
+    100
+   ]
+  ]
+ },
+ {
+  "table": "NF-BoT-IoT-v2",
+  "arm": "value +10 sd, 3 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 600,
+  "UNDECIDED": 0,
+  "over 200 packets": 400,
+  "why": [
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    241
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    141
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS",
+    77
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS + SHORTEST_FLOW_PKT",
+    48
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    37
+   ]
+  ]
+ },
+ {
+  "table": "NF-BoT-IoT-v2",
+  "arm": "greatest value, 3 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 500,
+  "UNDECIDED": 0,
+  "over 200 packets": 500,
+  "why": [
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    147
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    135
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS",
+    74
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    65
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    27
+   ]
+  ]
+ },
+ {
+  "table": "NF-BoT-IoT-v2",
+  "arm": "greatest value, 3 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 500,
+  "UNDECIDED": 0,
+  "over 200 packets": 500,
+  "why": [
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    147
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    135
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS",
+    74
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    65
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    27
+   ]
+  ]
+ },
+ {
+  "table": "NF-CSE-CIC-IDS2018-v2",
+  "arm": "real rows",
+  "reading": "",
+  "BUILT": 1000,
+  "IMPOSSIBLE": 0,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": []
+ },
+ {
+  "table": "NF-CSE-CIC-IDS2018-v2",
+  "arm": "shuffled",
+  "reading": "several rows of that size",
+  "BUILT": 289,
+  "IMPOSSIBLE": 610,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    229
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    126
+   ],
+   [
+    "CLIENT_TCP_FLAGS + IN_PKTS + OUT_PKTS + TCP_FLAGS",
+    93
+   ],
+   [
+    "CLIENT_TCP_FLAGS + IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    81
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS",
+    61
+   ]
+  ]
+ },
+ {
+  "table": "NF-CSE-CIC-IDS2018-v2",
+  "arm": "shuffled",
+  "reading": "alone",
+  "BUILT": 101,
+  "IMPOSSIBLE": 0,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": []
+ },
+ {
+  "table": "NF-CSE-CIC-IDS2018-v2",
+  "arm": "greatest TTL 66",
+  "reading": "generous",
+  "BUILT": 82,
+  "IMPOSSIBLE": 918,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    911
+   ],
+   [
+    "IN_PKTS + MAX_TTL + OUT_PKTS",
+    7
+   ]
+  ]
+ },
+ {
+  "table": "NF-CSE-CIC-IDS2018-v2",
+  "arm": "greatest 66, least 61",
+  "reading": "generous",
+  "BUILT": 988,
+  "IMPOSSIBLE": 12,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS + MIN_TTL + OUT_PKTS",
+    7
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    5
+   ]
+  ]
+ },
+ {
+  "table": "NF-CSE-CIC-IDS2018-v2",
+  "arm": "step +5 sd, 8 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS",
+    500
+   ],
+   [
+    "OUT_PKTS",
+    300
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    100
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_IN",
+    100
+   ]
+  ]
+ },
+ {
+  "table": "NF-CSE-CIC-IDS2018-v2",
+  "arm": "step +5 sd, 8 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 200,
+  "UNDECIDED": 0,
+  "over 200 packets": 800,
+  "why": [
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    198
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    1
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    1
+   ]
+  ]
+ },
+ {
+  "table": "NF-CSE-CIC-IDS2018-v2",
+  "arm": "value +5 sd, 3 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    300
+   ],
+   [
+    "IN_PKTS",
+    100
+   ],
+   [
+    "IN_PKTS + MIN_TTL + OUT_PKTS",
+    100
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_IN",
+    100
+   ],
+   [
+    "OUT_PKTS",
+    100
+   ]
+  ]
+ },
+ {
+  "table": "NF-CSE-CIC-IDS2018-v2",
+  "arm": "value +5 sd, 3 columns",
+  "reading": "generous",
+  "BUILT": 63,
+  "IMPOSSIBLE": 737,
+  "UNDECIDED": 0,
+  "over 200 packets": 200,
+  "why": [
+   [
+    "CLIENT_TCP_FLAGS + IN_PKTS + OUT_PKTS + TCP_FLAGS",
+    258
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    199
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    100
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_PKTS",
+    98
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS + SHORTEST_FLOW_PKT",
+    50
+   ]
+  ]
+ },
+ {
+  "table": "NF-CSE-CIC-IDS2018-v2",
+  "arm": "value +3 sd, 6 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS",
+    600
+   ],
+   [
+    "OUT_PKTS",
+    400
+   ]
+  ]
+ },
+ {
+  "table": "NF-CSE-CIC-IDS2018-v2",
+  "arm": "value +3 sd, 6 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 0,
+  "UNDECIDED": 0,
+  "over 200 packets": 1000,
+  "why": []
+ },
+ {
+  "table": "NF-CSE-CIC-IDS2018-v2",
+  "arm": "value +10 sd, 3 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS",
+    300
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_IN",
+    200
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    200
+   ],
+   [
+    "IN_PKTS + LONGEST_FLOW_PKT + OUT_PKTS",
+    100
+   ],
+   [
+    "OUT_PKTS",
+    100
+   ]
+  ]
+ },
+ {
+  "table": "NF-CSE-CIC-IDS2018-v2",
+  "arm": "value +10 sd, 3 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 600,
+  "UNDECIDED": 0,
+  "over 200 packets": 400,
+  "why": [
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    200
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_PKTS",
+    175
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    99
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS",
+    65
+   ],
+   [
+    "CLIENT_TCP_FLAGS + IN_PKTS + OUT_PKTS + TCP_FLAGS",
+    24
+   ]
+  ]
+ },
+ {
+  "table": "NF-CSE-CIC-IDS2018-v2",
+  "arm": "greatest value, 3 columns",
+  "reading": "as printed",
+  "BUILT": 118,
+  "IMPOSSIBLE": 382,
+  "UNDECIDED": 0,
+  "over 200 packets": 500,
+  "why": [
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    100
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    98
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS",
+    97
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS",
+    80
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_PKTS",
+    3
+   ]
+  ]
+ },
+ {
+  "table": "NF-CSE-CIC-IDS2018-v2",
+  "arm": "greatest value, 3 columns",
+  "reading": "generous",
+  "BUILT": 118,
+  "IMPOSSIBLE": 382,
+  "UNDECIDED": 0,
+  "over 200 packets": 500,
+  "why": [
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    100
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    98
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS",
+    97
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS",
+    80
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_PKTS",
+    3
+   ]
+  ]
+ },
+ {
+  "table": "NF-ToN-IoT-v2",
+  "arm": "real rows",
+  "reading": "",
+  "BUILT": 991,
+  "IMPOSSIBLE": 9,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS + MIN_TTL + OUT_PKTS",
+    6
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS",
+    2
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS + SHORTEST_FLOW_PKT",
+    1
+   ]
+  ]
+ },
+ {
+  "table": "NF-ToN-IoT-v2",
+  "arm": "shuffled",
+  "reading": "several rows of that size",
+  "BUILT": 452,
+  "IMPOSSIBLE": 489,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    91
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_PKTS",
+    83
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS",
+    79
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_PKTS + SHORTEST_FLOW_PKT",
+    62
+   ],
+   [
+    "IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS",
+    54
+   ]
+  ]
+ },
+ {
+  "table": "NF-ToN-IoT-v2",
+  "arm": "shuffled",
+  "reading": "alone",
+  "BUILT": 59,
+  "IMPOSSIBLE": 0,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": []
+ },
+ {
+  "table": "NF-ToN-IoT-v2",
+  "arm": "greatest TTL 66",
+  "reading": "generous",
+  "BUILT": 603,
+  "IMPOSSIBLE": 397,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS + MAX_TTL + OUT_PKTS",
+    313
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    77
+   ],
+   [
+    "IN_PKTS + MIN_TTL + OUT_PKTS",
+    6
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS + SHORTEST_FLOW_PKT",
+    1
+   ]
+  ]
+ },
+ {
+  "table": "NF-ToN-IoT-v2",
+  "arm": "greatest 66, least 61",
+  "reading": "generous",
+  "BUILT": 624,
+  "IMPOSSIBLE": 376,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS + MIN_TTL + OUT_PKTS",
+    319
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    56
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS + SHORTEST_FLOW_PKT",
+    1
+   ]
+  ]
+ },
+ {
+  "table": "NF-ToN-IoT-v2",
+  "arm": "step +5 sd, 8 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS",
+    400
+   ],
+   [
+    "OUT_PKTS",
+    400
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_IN",
+    100
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    100
+   ]
+  ]
+ },
+ {
+  "table": "NF-ToN-IoT-v2",
+  "arm": "step +5 sd, 8 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 200,
+  "UNDECIDED": 0,
+  "over 200 packets": 800,
+  "why": [
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    196
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    3
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    1
+   ]
+  ]
+ },
+ {
+  "table": "NF-ToN-IoT-v2",
+  "arm": "value +5 sd, 3 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS",
+    300
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    200
+   ],
+   [
+    "OUT_PKTS",
+    200
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_IN",
+    100
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_FLAGS",
+    100
+   ]
+  ]
+ },
+ {
+  "table": "NF-ToN-IoT-v2",
+  "arm": "value +5 sd, 3 columns",
+  "reading": "generous",
+  "BUILT": 25,
+  "IMPOSSIBLE": 475,
+  "UNDECIDED": 0,
+  "over 200 packets": 500,
+  "why": [
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_PKTS",
+    125
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    98
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    60
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS + SHORTEST_FLOW_PKT",
+    55
+   ],
+   [
+    "IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS",
+    40
+   ]
+  ]
+ },
+ {
+  "table": "NF-ToN-IoT-v2",
+  "arm": "value +3 sd, 6 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS",
+    400
+   ],
+   [
+    "OUT_PKTS",
+    300
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    200
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_FLAGS",
+    100
+   ]
+  ]
+ },
+ {
+  "table": "NF-ToN-IoT-v2",
+  "arm": "value +3 sd, 6 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 300,
+  "UNDECIDED": 0,
+  "over 200 packets": 700,
+  "why": [
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    294
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    3
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    3
+   ]
+  ]
+ },
+ {
+  "table": "NF-ToN-IoT-v2",
+  "arm": "value +10 sd, 3 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS",
+    400
+   ],
+   [
+    "OUT_PKTS",
+    300
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    100
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS",
+    100
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_IN",
+    100
+   ]
+  ]
+ },
+ {
+  "table": "NF-ToN-IoT-v2",
+  "arm": "value +10 sd, 3 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 300,
+  "UNDECIDED": 0,
+  "over 200 packets": 700,
+  "why": [
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    179
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    97
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    11
+   ],
+   [
+    "IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS",
+    9
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS",
+    3
+   ]
+  ]
+ },
+ {
+  "table": "NF-ToN-IoT-v2",
+  "arm": "greatest value, 3 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 600,
+  "UNDECIDED": 0,
+  "over 200 packets": 400,
+  "why": [
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS + SHORTEST_FLOW_PKT",
+    194
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS",
+    99
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    98
+   ],
+   [
+    "CLIENT_TCP_FLAGS + IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    72
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    71
+   ]
+  ]
+ },
+ {
+  "table": "NF-ToN-IoT-v2",
+  "arm": "greatest value, 3 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 600,
+  "UNDECIDED": 0,
+  "over 200 packets": 400,
+  "why": [
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS + SHORTEST_FLOW_PKT",
+    194
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS",
+    99
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    98
+   ],
+   [
+    "CLIENT_TCP_FLAGS + IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    72
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    71
+   ]
+  ]
+ },
+ {
+  "table": "NF-UNSW-NB15-v2",
+  "arm": "real rows",
+  "reading": "",
+  "BUILT": 971,
+  "IMPOSSIBLE": 29,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS + MIN_TTL + OUT_PKTS",
+    25
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS",
+    2
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS + SHORTEST_FLOW_PKT",
+    2
+   ]
+  ]
+ },
+ {
+  "table": "NF-UNSW-NB15-v2",
+  "arm": "shuffled",
+  "reading": "several rows of that size",
+  "BUILT": 894,
+  "IMPOSSIBLE": 45,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS + MIN_TTL + OUT_PKTS",
+    25
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS",
+    6
+   ],
+   [
+    "IN_BYTES + IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS + SHORTEST_FLOW_PKT",
+    3
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    3
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    2
+   ]
+  ]
+ },
+ {
+  "table": "NF-UNSW-NB15-v2",
+  "arm": "shuffled",
+  "reading": "alone",
+  "BUILT": 57,
+  "IMPOSSIBLE": 4,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS",
+    2
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS + SHORTEST_FLOW_PKT",
+    2
+   ]
+  ]
+ },
+ {
+  "table": "NF-UNSW-NB15-v2",
+  "arm": "greatest TTL 66",
+  "reading": "generous",
+  "BUILT": 943,
+  "IMPOSSIBLE": 57,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    29
+   ],
+   [
+    "IN_PKTS + MIN_TTL + OUT_PKTS",
+    25
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS + SHORTEST_FLOW_PKT",
+    2
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS",
+    1
+   ]
+  ]
+ },
+ {
+  "table": "NF-UNSW-NB15-v2",
+  "arm": "greatest 66, least 61",
+  "reading": "generous",
+  "BUILT": 969,
+  "IMPOSSIBLE": 31,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS + MIN_TTL + OUT_PKTS",
+    25
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    2
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS",
+    2
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS + SHORTEST_FLOW_PKT",
+    2
+   ]
+  ]
+ },
+ {
+  "table": "NF-UNSW-NB15-v2",
+  "arm": "step +5 sd, 8 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS",
+    500
+   ],
+   [
+    "OUT_PKTS",
+    300
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_IN",
+    100
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    100
+   ]
+  ]
+ },
+ {
+  "table": "NF-UNSW-NB15-v2",
+  "arm": "step +5 sd, 8 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 200,
+  "UNDECIDED": 0,
+  "over 200 packets": 800,
+  "why": [
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    100
+   ],
+   [
+    "IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS",
+    89
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    11
+   ]
+  ]
+ },
+ {
+  "table": "NF-UNSW-NB15-v2",
+  "arm": "value +5 sd, 3 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS",
+    300
+   ],
+   [
+    "OUT_PKTS",
+    300
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_FLAGS",
+    100
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS",
+    100
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_IN",
+    100
+   ]
+  ]
+ },
+ {
+  "table": "NF-UNSW-NB15-v2",
+  "arm": "value +5 sd, 3 columns",
+  "reading": "generous",
+  "BUILT": 2,
+  "IMPOSSIBLE": 398,
+  "UNDECIDED": 0,
+  "over 200 packets": 600,
+  "why": [
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    299
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    92
+   ],
+   [
+    "IN_PKTS + MIN_TTL + OUT_PKTS",
+    5
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS",
+    1
+   ],
+   [
+    "IN_BYTES + IN_PKTS + OUT_PKTS",
+    1
+   ]
+  ]
+ },
+ {
+  "table": "NF-UNSW-NB15-v2",
+  "arm": "value +3 sd, 6 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "IN_PKTS",
+    700
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    300
+   ]
+  ]
+ },
+ {
+  "table": "NF-UNSW-NB15-v2",
+  "arm": "value +3 sd, 6 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 300,
+  "UNDECIDED": 0,
+  "over 200 packets": 700,
+  "why": [
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    200
+   ],
+   [
+    "IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS",
+    86
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    14
+   ]
+  ]
+ },
+ {
+  "table": "NF-UNSW-NB15-v2",
+  "arm": "value +10 sd, 3 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 1000,
+  "UNDECIDED": 0,
+  "over 200 packets": 0,
+  "why": [
+   [
+    "OUT_PKTS",
+    400
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_WIN_MAX_OUT",
+    200
+   ],
+   [
+    "IN_PKTS + OUT_PKTS + TCP_FLAGS",
+    100
+   ],
+   [
+    "IN_PKTS",
+    100
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    100
+   ]
+  ]
+ },
+ {
+  "table": "NF-UNSW-NB15-v2",
+  "arm": "value +10 sd, 3 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 500,
+  "UNDECIDED": 0,
+  "over 200 packets": 500,
+  "why": [
+   [
+    "IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    199
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    194
+   ],
+   [
+    "IN_PKTS + LONGEST_FLOW_PKT + OUT_BYTES + OUT_PKTS",
+    53
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    47
+   ],
+   [
+    "CLIENT_TCP_FLAGS + IN_PKTS + OUT_PKTS + TCP_FLAGS",
+    5
+   ]
+  ]
+ },
+ {
+  "table": "NF-UNSW-NB15-v2",
+  "arm": "greatest value, 3 columns",
+  "reading": "as printed",
+  "BUILT": 0,
+  "IMPOSSIBLE": 400,
+  "UNDECIDED": 0,
+  "over 200 packets": 600,
+  "why": [
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    200
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS + SHORTEST_FLOW_PKT",
+    100
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    97
+   ],
+   [
+    "IN_PKTS + MIN_TTL + OUT_PKTS",
+    2
+   ],
+   [
+    "CLIENT_TCP_FLAGS + IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    1
+   ]
+  ]
+ },
+ {
+  "table": "NF-UNSW-NB15-v2",
+  "arm": "greatest value, 3 columns",
+  "reading": "generous",
+  "BUILT": 0,
+  "IMPOSSIBLE": 400,
+  "UNDECIDED": 0,
+  "over 200 packets": 600,
+  "why": [
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS",
+    200
+   ],
+   [
+    "IN_PKTS + OUT_BYTES + OUT_PKTS + SHORTEST_FLOW_PKT",
+    100
+   ],
+   [
+    "IN_PKTS + MAX_TTL + MIN_TTL + OUT_PKTS",
+    97
+   ],
+   [
+    "IN_PKTS + MIN_TTL + OUT_PKTS",
+    2
+   ],
+   [
+    "CLIENT_TCP_FLAGS + IN_PKTS + OUT_PKTS + SERVER_TCP_FLAGS + TCP_FLAGS",
+    1
+   ]
+  ]
+ }
+]

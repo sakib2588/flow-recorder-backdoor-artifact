@@ -1,0 +1,33 @@
+{
+ "tag": "near_200_99",
+ "control": {
+  "rows": 1000,
+  "table": {
+   "FEASIBLE": 1000
+  }
+ },
+ "asked": 200,
+ "by_group": {
+  "_interPacketTimeSeconds": 55,
+  "ipTTL": 42,
+  "ipTotalLength": 49,
+  "tcpWindowSize": 54
+ },
+ "table": [
+  [
+   "FEASIBLE",
+   "BUILT",
+   52
+  ],
+  [
+   "INFEASIBLE",
+   "IMPOSSIBLE",
+   148
+  ]
+ ],
+ "hits": 0,
+ "built_but_none_found": 0,
+ "not_handled": [],
+ "slowest": 37.8,
+ "seconds": 204
+}

@@ -1,0 +1,128 @@
+{
+ "usable_rows": 14997,
+ "targets": 1500,
+ "control_levels_of_unedited": {
+  "3": 1500
+ },
+ "unedited_unchanged_by_repair": 1500,
+ "edited_by_level": {
+  "copy4|0": 575,
+  "copy4|1": 440,
+  "copy4|2": 304,
+  "copy4|3": 80,
+  "copy8|0": 788,
+  "copy8|1": 500,
+  "copy8|2": 170,
+  "copy8|3": 29,
+  "donormax|2": 1058,
+  "donormax|3": 136,
+  "scale|0": 758,
+  "scale|1": 729,
+  "scale|2": 11,
+  "scale|3": 2
+ },
+ "table": {
+  "copy4|edited|L1": {
+   "rows": 440,
+   "impossible, confirmed": 424,
+   "written": 2,
+   "undecided": 1,
+   "impossible, unsettled": 13
+  },
+  "copy4|edited|L2": {
+   "rows": 304,
+   "impossible, unsettled": 43,
+   "impossible, confirmed": 260,
+   "undecided": 1
+  },
+  "copy4|edited|L3": {
+   "rows": 80,
+   "written": 80
+  },
+  "copy4|repaired|L3": {
+   "rows": 1399,
+   "written": 1383,
+   "built, not written": 1,
+   "impossible, unsettled": 4,
+   "impossible, confirmed": 10,
+   "undecided, my search writes it": 1
+  },
+  "copy8|edited|L1": {
+   "rows": 500,
+   "impossible, confirmed": 489,
+   "undecided": 7,
+   "impossible, unsettled": 4
+  },
+  "copy8|edited|L2": {
+   "rows": 170,
+   "impossible, confirmed": 156,
+   "impossible, unsettled": 14
+  },
+  "copy8|edited|L3": {
+   "rows": 29,
+   "written": 29
+  },
+  "copy8|repaired|L3": {
+   "rows": 1487,
+   "written": 1436,
+   "impossible, confirmed": 27,
+   "impossible, unsettled": 21,
+   "undecided, my search writes it": 1,
+   "built, not written": 2
+  },
+  "donormax|edited|L2": {
+   "rows": 1058,
+   "impossible, confirmed": 938,
+   "impossible, unsettled": 120
+  },
+  "donormax|edited|L3": {
+   "rows": 136,
+   "written": 123,
+   "impossible, confirmed": 13
+  },
+  "donormax|repaired|L3": {
+   "rows": 1194,
+   "written": 1189,
+   "impossible, confirmed": 5
+  },
+  "scale|edited|L1": {
+   "rows": 729,
+   "impossible, confirmed": 728,
+   "impossible, unsettled": 1
+  },
+  "scale|edited|L2": {
+   "rows": 11,
+   "impossible, unsettled": 7,
+   "impossible, confirmed": 4
+  },
+  "scale|edited|L3": {
+   "rows": 2,
+   "written": 2
+  },
+  "scale|repaired|L3": {
+   "rows": 1500,
+   "written": 1486,
+   "impossible, confirmed": 9,
+   "impossible, unsettled": 5
+  }
+ },
+ "seconds": 1815,
+ "change_needed_by_repair_for_impossible_edited": {
+  "L1": {
+   "over 10%": 1138,
+   "up to 10%": 494,
+   "up to 1%": 13,
+   "up to 0.1%": 14
+  },
+  "L2": {
+   "over 10%": 1433,
+   "up to 10%": 71,
+   "up to 0.1%": 25,
+   "up to 1%": 13
+  },
+  "L3": {
+   "over 10%": 8,
+   "up to 0.1%": 5
+  }
+ }
+}

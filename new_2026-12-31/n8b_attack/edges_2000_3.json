@@ -1,0 +1,47 @@
+{
+ "tag": "edges_2000_3",
+ "base_rows": 1447,
+ "one_sided_base": 541,
+ "asked": 2000,
+ "table": [
+  [
+   "duration",
+   "FEASIBLE",
+   "BUILT",
+   620
+  ],
+  [
+   "duration",
+   "INFEASIBLE",
+   "IMPOSSIBLE",
+   335
+  ],
+  [
+   "flag counts",
+   "FEASIBLE",
+   "BUILT",
+   896
+  ],
+  [
+   "flag counts",
+   "FEASIBLE",
+   "UNDECIDED",
+   4
+  ],
+  [
+   "flag counts",
+   "LIMIT",
+   "BUILT",
+   55
+  ],
+  [
+   "flag counts",
+   "LIMIT",
+   "UNDECIDED",
+   90
+  ]
+ ],
+ "hits": 0,
+ "built_but_none_found": 0,
+ "seconds": 52
+}

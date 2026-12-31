@@ -1,0 +1,13 @@
+{
+ "rows": 16568,
+ "client column not zero": 4382,
+ "client behind holds": 15424,
+ "client behind holds, column not zero": 3385,
+ "client repeated holds": 12371,
+ "client repeated holds, column not zero": 185,
+ "server column not zero": 610,
+ "server behind holds": 15949,
+ "server behind holds, column not zero": 501,
+ "server repeated holds": 16536,
+ "server repeated holds, column not zero": 583
+}

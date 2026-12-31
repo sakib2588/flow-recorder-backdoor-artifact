@@ -1,0 +1,14 @@
+rows 5030 | connections over 200 packets left out 32
+   T2a A BUILT 1234
+   T2a A IMPOSSIBLE 1281
+   T2a B BUILT 2515
+   T2b A BUILT 2514
+   T2b A IMPOSSIBLE 1
+   T2b B BUILT 2514
+   T2b B IMPOSSIBLE 1
+not built, columns or reason:
+   1281 T2a A ['IN_PKTS', 'MAX_TTL', 'MIN_TTL', 'OUT_PKTS']
+   1 T2b A ['IN_PKTS', 'MAX_TTL', 'MIN_TTL', 'OUT_PKTS']
+   1 T2b B ['IN_PKTS', 'MAX_TTL', 'MIN_TTL', 'OUT_PKTS']
+wrote nprobe_T2a.pcap: 2515 flows, 70304 packets
+wrote nprobe_T2b.pcap: 2514 flows, 70301 packets

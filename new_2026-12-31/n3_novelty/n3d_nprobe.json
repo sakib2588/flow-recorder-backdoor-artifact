@@ -1,0 +1,25 @@
+{
+  "pair": "goflows_rebuild_recorded_by_nprobe",
+  "rows": 3000,
+  "one_to_one": 2742,
+  "learned19_match": 0,
+  "misses": {
+    "TCP_FLAGS": 2345,
+    "CLIENT_TCP_FLAGS": 2316,
+    "SERVER_TCP_FLAGS": 2321,
+    "TCP_WIN_MAX_IN": 2742,
+    "TCP_WIN_MAX_OUT": 2709,
+    "TCP_WIN_MIN_IN": 2742,
+    "TCP_WIN_MIN_OUT": 2709,
+    "FLOW_END_MILLISECONDS": 1342,
+    "orig 2 reb 2": 229,
+    "orig 4 reb 4": 2,
+    "DST_TOS": 266,
+    "orig 3 reb 3": 14,
+    "orig 1 reb 2": 8,
+    "SRC_TOS": 6,
+    "orig 9 reb 6": 2,
+    "orig 2 reb 1": 2,
+    "orig 2 reb 3": 1
+  }
+}

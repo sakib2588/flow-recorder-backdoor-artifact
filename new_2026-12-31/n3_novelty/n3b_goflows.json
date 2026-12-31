@@ -1,0 +1,45 @@
+{
+  "T1": {
+    "impossible": 2524,
+    "missing": 0,
+    "notes": {
+      "applied": 2524
+    },
+    "scored": 2524,
+    "typed_match": 0,
+    "both_apart": 0,
+    "mark1_pass": true,
+    "miss_cols": {
+      "apply(stdev(ipTTL),forward)": 2524
+    }
+  },
+  "T2a": {
+    "impossible": 2524,
+    "missing": 0,
+    "notes": {
+      "applied": 2524
+    },
+    "scored": 2524,
+    "typed_match": 0,
+    "both_apart": 0,
+    "mark1_pass": true,
+    "miss_cols": {
+      "apply(mean(ipTTL),forward)": 2524,
+      "apply(stdev(ipTTL),forward)": 2524,
+      "apply(min(ipTTL),forward)": 1279,
+      "apply(max(ipTTL),forward)": 1279
+    }
+  },
+  "T2b": {
+    "impossible": 2524,
+    "missing": 0,
+    "notes": {
+      "both": 2524
+    },
+    "scored": 0,
+    "typed_match": 0,
+    "both_apart": 2524,
+    "mark1_pass": true,
+    "miss_cols": {}
+  }
+}

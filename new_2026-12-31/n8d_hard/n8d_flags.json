@@ -1,0 +1,40 @@
+{
+ "family": "flags",
+ "complete": 3168,
+ "grid": 101376,
+ "pass_easy": 3168,
+ "pass_easy_not_writable": 0,
+ "new_since_N8": 687,
+ "new_not_writable": 0,
+ "table_pass_easy": [
+  [
+   "writable",
+   "BUILT",
+   3168
+  ]
+ ],
+ "byname_rows": 3168,
+ "byname_only": 2080,
+ "nprobe_only": 2080,
+ "both": 1088,
+ "byname_wrong_on_pass_easy": 2080,
+ "byname_yes_but_not_writable": 0,
+ "byname_no_but_writable": 2080,
+ "table_all": [
+  [
+   "not writable",
+   "IMPOSSIBLE",
+   2080
+  ],
+  [
+   "writable",
+   "BUILT",
+   3168
+  ]
+ ],
+ "asked": 5248,
+ "wrong": 0,
+ "undecided": 0,
+ "slowest": 0.13721323013305664,
+ "sec": 40
+}

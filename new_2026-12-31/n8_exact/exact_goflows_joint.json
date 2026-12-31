@@ -1,0 +1,31 @@
+{
+ "family": "joint",
+ "packet_lists": 34952,
+ "split": 0,
+ "complete_rows": 2473,
+ "asked": 4500,
+ "table": [
+  [
+   "forged",
+   "not writable",
+   "IMPOSSIBLE",
+   2013
+  ],
+  [
+   "forged",
+   "writable",
+   "BUILT",
+   987
+  ],
+  [
+   "written",
+   "writable",
+   "BUILT",
+   1500
+  ]
+ ],
+ "wrong": 0,
+ "undecided": 0,
+ "slowest": 0.1722111701965332,
+ "seconds": 9
+}

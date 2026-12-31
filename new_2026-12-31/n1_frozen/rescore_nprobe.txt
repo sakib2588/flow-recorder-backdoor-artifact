@@ -1,0 +1,2 @@
+nprobe T2a replayed 2515 | trigger columns exact 2515 | as requested 2515 = 1.0000 | mark 0.99 met | misses {}
+nprobe T2b replayed 2514 | trigger columns exact 2514 | as requested 2514 = 1.0000 | mark 0.99 met | misses {}

@@ -1,0 +1,83 @@
+left out, a time limit is near: 0
+tcptrace train 343 flows with one record, 57 with several
+left out, a time limit is near: 0
+tcptrace test 350 flows with one record, 50 with several
+  sack_pkts_sent_a2b                 constant 0.0
+  sack_pkts_sent_b2a                 constant 0.0
+  dsack_pkts_sent_a2b                constant 0.0
+  dsack_pkts_sent_b2a                constant 0.0
+  max_sack_blks/ack_a2b              constant 0.0
+  max_sack_blks/ack_b2a              constant 0.0
+  adv_wind_scale_a2b                 constant 0.0
+  adv_wind_scale_b2a                 constant 0.0
+  sacks_sent_a2b                     constant 0.0
+  sacks_sent_b2a                     constant 0.0
+  urgent_data_bytes_a2b              constant 0.0
+  urgent_data_bytes_b2a              constant 0.0
+  mss_requested_a2b                  constant 0.0
+  mss_requested_b2a                  constant 0.0
+  zero_win_adv_b2a                   constant 0.0
+  truncated_data_a2b                 constant 0.0
+  truncated_data_b2a                 constant 0.0
+  truncated_packets_a2b              constant 0.0
+  truncated_packets_b2a              constant 0.0
+  first_packet                       none; best 0.000: least, 0 = not set of TTL, client, every packet, all
+  last_packet                        none; best 0.000: least, 0 = not set of TTL, client, every packet, all
+  total_packets_a2b                  FOUND   1 left after   5 flows | held out 1.0000 | sum of one, client, every packet, all
+  total_packets_b2a                  FOUND   1 left after   3 flows | held out 1.0000 | sum of one, server, every packet, all
+  resets_sent_a2b                    FOUND   2 left after  62 flows | held out 1.0000 | sum of RST bit, client, every packet, all
+  resets_sent_b2a                    FOUND   1 left after  52 flows | held out 1.0000 | sum of RST bit, server, every packet, all
+  ack_pkts_sent_a2b                  FOUND   1 left after   5 flows | held out 1.0000 | sum of ACK bit, client, every packet, all
+  ack_pkts_sent_b2a                  FOUND   1 left after  10 flows | held out 1.0000 | sum of ACK bit, server, every packet, all
+  pure_acks_sent_a2b                 none; best 0.819: sum of ACK bit, client, packets without payload, all
+  pure_acks_sent_b2a                 none; best 0.915: sum of ACK bit, server, packets without payload, all
+  unique_bytes_sent_a2b              none; best 0.335: sum of payload, client, every packet, all
+  unique_bytes_sent_b2a              none; best 0.359: sum of payload, server, every packet, all
+  actual_data_pkts_a2b               FOUND   1 left after   4 flows | held out 1.0000 | sum of one, client, packets with payload, all
+  actual_data_pkts_b2a               FOUND   1 left after   3 flows | held out 1.0000 | sum of one, server, packets with payload, all
+  actual_data_bytes_a2b              FOUND   2 left after   5 flows | held out 1.0000 | sum of payload, client, every packet, all
+  actual_data_bytes_b2a              FOUND   2 left after   3 flows | held out 1.0000 | sum of payload, server, every packet, all
+  rexmt_data_pkts_a2b                none; best 0.907: sum of SYN bit, client, repeated data, all
+  rexmt_data_pkts_b2a                none; best 0.942: sum of FIN bit, server, SYN packets, all
+  rexmt_data_bytes_a2b               none; best 0.892: sum of FIN bit, client, SYN packets, all
+  rexmt_data_bytes_b2a               none; best 0.942: sum of FIN bit, server, SYN packets, all
+  zwnd_probe_pkts_a2b                none; best 0.426: sum of CWR bit, server, packets without payload, but the first
+  zwnd_probe_pkts_b2a                none; best 0.437: sum of PSH bit, server, packets without payload, but the last
+  zwnd_probe_bytes_a2b               none; best 0.399: sum of SYN bit, server, packets without payload, but the last
+  zwnd_probe_bytes_b2a               none; best 0.397: sum of FIN bit, server, packets with payload, but the last
+  outoforder_pkts_a2b                none; best 0.985: min of gap on its side, s, client, every packet, all
+  outoforder_pkts_b2a                none; best 0.985: min of gap on its side, s, client, every packet, all
+  pushed_data_pkts_a2b               FOUND   1 left after   6 flows | held out 1.0000 | sum of PSH bit, client, packets with payload, all
+  pushed_data_pkts_b2a               FOUND   1 left after   2 flows | held out 1.0000 | sum of PSH bit, server, packets with payload, all
+  SYN/FIN_pkts_sent_a2b.1            FOUND   3 left after  62 flows | held out 1.0000 | sum of SYN bit, client, every packet, all
+  SYN/FIN_pkts_sent_a2b.2            FOUND   2 left after 204 flows | held out 1.0000 | sum of FIN bit, client, every packet, all
+  SYN/FIN_pkts_sent_b2a.1            FOUND   3 left after  39 flows | held out 1.0000 | sum of SYN bit, server, every packet, all
+  SYN/FIN_pkts_sent_b2a.2            FOUND   1 left after 167 flows | held out 1.0000 | sum of FIN bit, server, every packet, all
+  urgent_data_pkts_a2b               none; best 0.324: sum of PSH bit, client, packets with payload, all
+  urgent_data_pkts_b2a               none; best 0.437: sum of PSH bit, server, packets with payload, but the first
+  max_segm_size_a2b                  FOUND   2 left after  78 flows | held out 1.0000 | max of payload, client, every packet, all
+  max_segm_size_b2a                  FOUND   2 left after  10 flows | held out 1.0000 | max of payload, server, every packet, all
+  min_segm_size_a2b                  FOUND   1 left after  36 flows | held out 1.0000 | min of payload, client, packets with payload, all
+  min_segm_size_b2a                  FOUND   1 left after  18 flows | held out 1.0000 | min of payload, server, packets with payload, all
+  avg_segm_size_a2b                  none; best 0.128: st. dev. (n) of IP length, client, packets with payload, all
+  avg_segm_size_b2a                  none; best 0.303: st. dev. (n) of IP length, server, packets with payload, all
+  max_win_adv_a2b                    none; best 0.644: max of window, client, every packet, all
+  max_win_adv_b2a                    none; best 0.641: max of window, server, every packet, but the last
+  min_win_adv_a2b                    none; best 0.630: least, 0 = not set of window, client, packets without FIN or RST, all
+  min_win_adv_b2a                    none; best 0.636: least not 0 of window, server, every packet, all
+  zero_win_adv_a2b                   none; best 0.988: min of gap on its side, s, client, every packet, all
+  avg_win_adv_a2b                    none; best 0.157: mean of window, client, every packet, all
+  avg_win_adv_b2a                    none; best 0.280: least, 0 = not set of window, server, SYN packets, all
+  initial_window_bytes_a2b           none; best 0.469: max of payload, client, packets with payload, the first
+  initial_window_bytes_b2a           none; best 0.781: sum of RST bit, server, repeated data, all
+  initial_window_pkts_a2b            none; best 0.370: min of payload, both sides, packets with payload, all
+  initial_window_pkts_b2a            none; best 0.781: sum of RST bit, server, repeated data, all
+  data_xmit_time_a2b                 none; best 0.195: min of gap on its side, s, client, every packet, all
+  data_xmit_time_b2a                 none; best 0.289: min of gap on its side, s, client, every packet, all
+  idletime_max_a2b                   none; best 0.006: range of arrival ms, client, every packet, all
+  idletime_max_b2a                   none; best 0.019: range of arrival ms, server, every packet, but the last
+  hardware_dups_a2b                  none; best 0.880: sum of SYN bit, client, repeated data, all
+  hardware_dups_b2a                  none; best 0.933: sum of PSH bit, server, repeated data, all
+  throughput_a2b                     none; best 0.064: sum of SYN bit, client, packets with payload, but the first
+  throughput_b2a                     none; best 0.234: sum of SYN bit, server, packets with payload, all
+

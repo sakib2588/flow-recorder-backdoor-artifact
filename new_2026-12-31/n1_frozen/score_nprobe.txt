@@ -1,0 +1,2 @@
+nprobe T2a arm B replayed 2515 as requested 2515 = 1.0000 | requested columns a row 18 | misses {}
+nprobe T2b arm B replayed 2514 as requested 2514 = 1.0000 | requested columns a row 19 | misses {}

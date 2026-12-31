@@ -1,0 +1,16 @@
+rows 7572 | connections over 200 packets left out 48
+   T1 A IMPOSSIBLE 2524
+   T1 B BUILT 2524
+   T2a A IMPOSSIBLE 2524
+   T2a B BUILT 2524
+   T2b A IMPOSSIBLE 2524
+   T2b B BUILT 2524
+not built, columns or reason:
+   2524 T1 A ['apply(packetTotalCount,backward)', 'apply(packetTotalCount,forward)', 'apply(stdev(ipTTL),forward)']
+   2510 T2b A ['apply(mean(ipTTL),forward)', 'apply(min(ipTTL),forward)', 'apply(packetTotalCount,backward)', 'apply(packetTotalCount,forward)', 'apply(stdev(ipTTL),forward)']
+   1279 T2a A ['apply(max(ipTTL),forward)', 'apply(min(ipTTL),forward)', 'apply(packetTotalCount,backward)', 'apply(packetTotalCount,forward)']
+   1245 T2a A ['apply(max(ipTTL),forward)', 'apply(min(ipTTL),forward)', 'apply(packetTotalCount,backward)', 'apply(packetTotalCount,forward)', 'apply(stdev(ipTTL),forward)']
+   14 T2b A ['apply(mean(ipTTL),forward)', 'apply(min(ipTTL),forward)', 'apply(packetTotalCount,backward)', 'apply(packetTotalCount,forward)']
+wrote goflows_T1.pcap: 2524 flows, 69525 packets
+wrote goflows_T2a.pcap: 2524 flows, 69525 packets
+wrote goflows_T2b.pcap: 2524 flows, 69525 packets

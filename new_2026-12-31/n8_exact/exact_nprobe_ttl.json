@@ -1,0 +1,61 @@
+{
+ "recorder": "nProbe",
+ "family": "ttl",
+ "packet_lists": 135726,
+ "seen": 135726,
+ "split": 0,
+ "turned": 0,
+ "complete_rows": 155,
+ "only_in_parts": 0,
+ "asked": 825,
+ "distinct_asked": 375,
+ "table": [
+  [
+   "Hoyheim greatest",
+   "not writable",
+   "IMPOSSIBLE",
+   25
+  ],
+  [
+   "Hoyheim greatest",
+   "writable",
+   "BUILT",
+   130
+  ],
+  [
+   "Hoyheim two values",
+   "not writable",
+   "IMPOSSIBLE",
+   29
+  ],
+  [
+   "Hoyheim two values",
+   "writable",
+   "BUILT",
+   126
+  ],
+  [
+   "forged",
+   "not writable",
+   "IMPOSSIBLE",
+   210
+  ],
+  [
+   "forged",
+   "writable",
+   "BUILT",
+   150
+  ],
+  [
+   "written",
+   "writable",
+   "BUILT",
+   155
+  ]
+ ],
+ "wrong": 0,
+ "wrong_impossible": 0,
+ "undecided": 0,
+ "slowest": 0.004117012023925781,
+ "seconds": 2
+}

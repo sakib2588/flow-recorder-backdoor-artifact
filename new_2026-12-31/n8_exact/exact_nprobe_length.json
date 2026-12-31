@@ -1,0 +1,37 @@
+{
+ "recorder": "nProbe",
+ "family": "length",
+ "packet_lists": 18724,
+ "seen": 18724,
+ "split": 0,
+ "turned": 0,
+ "complete_rows": 910,
+ "only_in_parts": 0,
+ "asked": 3910,
+ "distinct_asked": 3000,
+ "table": [
+  [
+   "forged",
+   "not writable",
+   "IMPOSSIBLE",
+   2090
+  ],
+  [
+   "forged",
+   "writable",
+   "BUILT",
+   910
+  ],
+  [
+   "written",
+   "writable",
+   "BUILT",
+   910
+  ]
+ ],
+ "wrong": 0,
+ "wrong_impossible": 0,
+ "undecided": 0,
+ "slowest": 0.15315699577331543,
+ "seconds": 23
+}

@@ -1,0 +1,31 @@
+{
+ "original opens with a handshake": {
+  "rows": 1885,
+  "arranged": 1885,
+  "match48": 1885,
+  "clean_and_match": 1853,
+  "excluded_by_counts": 0,
+  "not_found": 0,
+  "why": {},
+  "misses": {}
+ },
+ "original does not": {
+  "rows": 115,
+  "arranged": 72,
+  "match48": 72,
+  "clean_and_match": 1,
+  "excluded_by_counts": 43,
+  "not_found": 0,
+  "why": {
+   "['no client ACK']": 23,
+   "['no server packet', 'no server SYN', 'every client packet a SYN', 'no client ACK', 'no server ACK']": 7,
+   "['no server SYN', 'every client packet an ACK', 'too many client FIN']": 4,
+   "['no server SYN', 'every client packet an ACK']": 4,
+   "['no server SYN']": 3,
+   "['no server SYN', 'too many server FIN']": 1,
+   "['fewer than two client packets', 'no client SYN', 'no server SYN', 'every client packet an ACK', 'no server ACK', 'too many client FIN']": 1
+  },
+  "misses": {}
+ },
+ "slowest_s": 0.367
+}

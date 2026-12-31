@@ -1,0 +1,8 @@
+[0, "IMPOSSIBLE", ["apply(octetTotalCount,backward)", "apply(packetTotalCount,backward)", "apply(packetTotalCount,forward)", "apply(stdev(ipTotalLength),backward)"]]
+[1, "IMPOSSIBLE", ["apply(packetTotalCount,backward)", "apply(packetTotalCount,forward)", "apply(stdev(ipTTL),backward)"]]
+[2, "BUILT", ["ok"]]
+[3, "IMPOSSIBLE", ["apply(octetTotalCount,forward)", "apply(packetTotalCount,backward)", "apply(packetTotalCount,forward)", "apply(stdev(ipTotalLength),forward)"]]
+[4, "IMPOSSIBLE", ["apply(packetTotalCount,backward)", "apply(packetTotalCount,forward)", "apply(stdev(ipTTL),backward)"]]
+[5, "IMPOSSIBLE", ["apply(mean(ipTotalLength),forward)", "apply(packetTotalCount,backward)", "apply(packetTotalCount,forward)"]]
+[6, "IMPOSSIBLE", ["apply(octetTotalCount,forward)", "apply(packetTotalCount,backward)", "apply(packetTotalCount,forward)", "apply(stdev(ipTotalLength),forward)"]]
+[7, "IMPOSSIBLE", ["apply(octetTotalCount,forward)", "apply(packetTotalCount,backward)", "apply(packetTotalCount,forward)", "apply(stdev(ipTotalLength),forward)"]]

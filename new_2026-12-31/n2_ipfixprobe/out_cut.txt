@@ -1,0 +1,16 @@
+train connections 400 one row 385 several 15 | whole 385 shorter prefix 0 no prefix 0
+  best end rules
+    (385, 'never', 'never', 2)
+    (385, 'never', 'never', 1)
+    (385, 'never', 'never', 0)
+    (384, 'both FIN, each followed by an ACK packet of the other side', 'never', 2)
+  rule learned on train, here: 385 of 385
+  examples
+test connections 400 one row 388 several 12 | whole 388 shorter prefix 0 no prefix 0
+  best end rules
+    (388, 'never', 'never', 2)
+    (388, 'never', 'never', 1)
+    (388, 'never', 'never', 0)
+    (388, 'both FIN, each followed by an ACK packet of the other side', 'never', 2)
+  rule learned on train, here: 388 of 388
+  examples

@@ -1,0 +1,3 @@
+Tuesday connections 13589 {'one row': 12488, 'several rows': 1101}
+ipfixprobe tue real rows 12276 taken 3000 {'BUILT': 3000} near a time limit 3 | columns 12 not handled [] | slowest 0.5 s
+  why not built []

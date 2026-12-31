@@ -1,0 +1,55 @@
+left out, a time limit is near: 0
+ipfixprobe train 385 flows with one record, 15 with several
+left out, a time limit is near: 0
+ipfixprobe test 388 flows with one record, 12 with several
+  sflg                               constant 2.0
+  stcpo                              constant 0.0
+  dtcpo                              constant 0.0
+  stcpm                              constant 0.0
+  dtcpm                              constant 0.0
+  pkts_fwd                           FOUND   1 left after   5 flows | held out 1.0000 | sum of one, client, every packet, all
+  pkts_rev                           FOUND   1 left after   3 flows | held out 1.0000 | sum of one, server, every packet, all
+  bytes_fwd                          FOUND   1 left after   5 flows | held out 1.0000 | sum of IP length, client, every packet, all
+  bytes_rev                          FOUND   1 left after   3 flows | held out 1.0000 | sum of IP length, server, every packet, all
+  flags_fwd                          FOUND   1 left after   9 flows | held out 1.0000 | OR of flags, client, every packet, all
+  flags_rev                          FOUND   1 left after  26 flows | held out 1.0000 | OR of flags, server, every packet, all
+  start_ms                           FOUND   8 left after   4 flows | held out 1.0000 | min of arrival ms, client, every packet, all
+  end_ms                             FOUND   2 left after  12 flows | held out 1.0000 | max of arrival ms, both sides, every packet, all
+  sttl                               FOUND   1 left after  22 flows | held out 1.0000 | max of TTL, client, every packet, all
+  dttl                               FOUND   1 left after  25 flows | held out 1.0000 | max of TTL, server, every packet, all
+  dflg                               none; best 0.478: max of gap on its side, whole s, client, every packet, all
+  stcpw                              FOUND   4 left after 122 flows | held out 1.0000 | max of window, client, every packet, the first
+  dtcpw                              FOUND   1 left after 245 flows | held out 1.0000 | max of window, server, every packet, the first
+  tcpsynsize                         none; best 0.992: min of gap on its side, s, client, every packet, all
+  sphistsize0                        none; best 0.265: sum of CWR bit, client, packets with payload, but the last
+  sphistsize1                        none; best 0.547: sum of SYN bit, server, packets without payload, but the first
+  sphistsize2                        none; best 0.396: sum of ACK bit, both sides, SYN packets, but the last
+  sphistsize3                        none; best 0.849: sum of FIN bit, server, packets without payload, but the last
+  sphistsize4                        none; best 0.795: sum of FIN bit, server, SYN packets, but the first
+  sphistsize5                        none; best 0.641: sum of CWR bit, server, SYN packets, but the first
+  sphistsize6                        none; best 0.456: sum of CWR bit, both sides, SYN packets, but the first
+  sphistsize7                        none; best 0.519: sum of FIN bit, client, every packet, but the last
+  sphistipt0                         none; best 0.960: min of gap on its side, s, client, every packet, all
+  sphistipt1                         none; best 0.937: sum of RST bit, server, repeated data, all
+  sphistipt2                         none; best 0.923: min of gap on its side, s, client, every packet, all
+  sphistipt3                         none; best 0.798: sum of FIN bit, server, packets without payload, but the last
+  sphistipt4                         none; best 0.667: sum of RST bit, client, repeated data, all
+  sphistipt5                         none; best 0.467: sum of PSH bit, client, repeated data, all
+  sphistipt6                         none; best 0.293: sum of PSH bit, client, packets with payload, but the last
+  sphistipt7                         none; best 0.342: sum of CWR bit, client, packets with payload, but the first
+  dphistsize0                        none; best 0.373: sum of ACK bit, server, packets with payload, all
+  dphistsize1                        none; best 0.607: sum of ACK bit, server, SYN packets, but the first
+  dphistsize2                        none; best 0.499: sum of SYN bit, server, packets without FIN or RST, but the last
+  dphistsize3                        none; best 0.846: sum of RST bit, server, repeated data, all
+  dphistsize4                        none; best 0.821: sum of RST bit, client, repeated data, all
+  dphistsize5                        none; best 0.689: sum of RST bit, client, SYN packets, but the first
+  dphistsize6                        none; best 0.524: sum of CWR bit, server, SYN packets, but the first
+  dphistsize7                        none; best 0.627: sum of PSH bit, server, SYN packets, but the first
+  dphistipt0                         none; best 0.952: min of gap on its side, s, client, every packet, all
+  dphistipt1                         none; best 0.952: min of gap on its side, s, client, every packet, all
+  dphistipt2                         none; best 0.915: min of gap on its side, s, client, every packet, all
+  dphistipt3                         none; best 0.852: sum of RST bit, client, packets without payload, but the last
+  dphistipt4                         none; best 0.758: min of gap on its side, s, client, every packet, all
+  dphistipt5                         none; best 0.553: sum of SYN bit, server, packets with payload, but the last
+  dphistipt6                         none; best 0.370: sum of PSH bit, server, packets without payload, but the last
+  dphistipt7                         none; best 0.405: sum of gap on its side, whole s, server, every packet, but the last

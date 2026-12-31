@@ -1,0 +1,80 @@
+{
+ "rows": 3000,
+ "wrong": 0,
+ "undecided": 0,
+ "control": [
+  1081,
+  1081
+ ],
+ "replayed": [
+  2101,
+  2101
+ ],
+ "misses": {},
+ "table": [
+  [
+   "moved",
+   3,
+   "not writable",
+   "IMPOSSIBLE",
+   394
+  ],
+  [
+   "moved",
+   3,
+   "writable",
+   "BUILT",
+   207
+  ],
+  [
+   "moved",
+   4,
+   "not writable",
+   "IMPOSSIBLE",
+   406
+  ],
+  [
+   "moved",
+   4,
+   "writable",
+   "BUILT",
+   238
+  ],
+  [
+   "moved",
+   5,
+   "not writable",
+   "IMPOSSIBLE",
+   99
+  ],
+  [
+   "moved",
+   5,
+   "writable",
+   "BUILT",
+   575
+  ],
+  [
+   "real",
+   3,
+   "writable",
+   "BUILT",
+   414
+  ],
+  [
+   "real",
+   4,
+   "writable",
+   "BUILT",
+   349
+  ],
+  [
+   "real",
+   5,
+   "writable",
+   "BUILT",
+   318
+  ]
+ ],
+ "slowest": 30.524965286254883
+}

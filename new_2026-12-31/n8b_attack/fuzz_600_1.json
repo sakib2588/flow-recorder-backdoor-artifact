@@ -1,0 +1,57 @@
+{
+ "tag": "fuzz_600_1",
+ "connections": 3600,
+ "rows_asked": 4308,
+ "from_split_connections": 1367,
+ "median_packets": 16,
+ "over_20_packets": 1716,
+ "table": [
+  [
+   "any flags",
+   "BUILT",
+   1163
+  ],
+  [
+   "any flags",
+   "UNDECIDED",
+   1
+  ],
+  [
+   "extreme values",
+   "BUILT",
+   592
+  ],
+  [
+   "extreme values",
+   "UNDECIDED",
+   8
+  ],
+  [
+   "fin without ending",
+   "BUILT",
+   744
+  ],
+  [
+   "many ties",
+   "BUILT",
+   600
+  ],
+  [
+   "normal",
+   "BUILT",
+   600
+  ],
+  [
+   "time edges",
+   "BUILT",
+   600
+  ]
+ ],
+ "status": {
+  "BUILT": 4299,
+  "UNDECIDED": 9
+ },
+ "not_handled": [],
+ "slowest": 24.1,
+ "seconds": 91
+}

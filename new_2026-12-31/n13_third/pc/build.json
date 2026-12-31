@@ -1,0 +1,39 @@
+{
+ "recorder": "tcptrace",
+ "usable": 16994,
+ "rows": 3000,
+ "learned_columns": 20,
+ "solver": {
+  "BUILT": 3000
+ },
+ "built": 3000,
+ "identical": 357,
+ "share_identical": 0.119,
+ "impossible_share": 0.0,
+ "not_handled": [
+  "actual_data_bytes_a2b",
+  "actual_data_bytes_b2a",
+  "actual_data_pkts_a2b",
+  "actual_data_pkts_b2a",
+  "max_segm_size_a2b",
+  "max_segm_size_b2a",
+  "min_segm_size_a2b",
+  "min_segm_size_b2a",
+  "pushed_data_pkts_a2b",
+  "pushed_data_pkts_b2a"
+ ],
+ "misses": {
+  "actual_data_pkts_a2b": 2473,
+  "actual_data_bytes_a2b": 2473,
+  "max_segm_size_a2b": 2473,
+  "min_segm_size_a2b": 2473,
+  "pushed_data_pkts_a2b": 2472,
+  "actual_data_pkts_b2a": 2456,
+  "actual_data_bytes_b2a": 2456,
+  "max_segm_size_b2a": 2456,
+  "min_segm_size_b2a": 2456,
+  "pushed_data_pkts_b2a": 2452,
+  "not one row": 166
+ },
+ "why_not_built": []
+}

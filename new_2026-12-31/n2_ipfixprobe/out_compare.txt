@@ -1,0 +1,1 @@
+ipfixprobe tue {'near a limit built': 3, 'near a limit identical': 3, 'safe built': 2997, 'safe identical': 2997} | columns compared 12 | differs {} {}

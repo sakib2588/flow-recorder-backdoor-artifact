@@ -1,0 +1,6 @@
+# N8c: near-miss rows over the full window range, and replay of every BUILT answer (go-flows)
+Written December 31, 2026, before the run. Closes two gaps named in n8b_attack/RESULT_N8B.md: windows up to 65,535, and wrong BUILT.
+**Rows.** 3,000 connections of 3, 4 or 5 client packets and one server packet, client windows drawn from 0 to 65,535 (uniform, or half of them a common value). The row is computed by the learned rules. In two thirds of the rows the standard deviation of the client window is then moved: the sum of squares is shifted by an even step, sizes drawn on a log scale from 2 to 10^7, all else kept.
+**Truth, without the solver.** Least and greatest window fix two packets. The remaining one to three are searched completely: every value of the third, and for the last two the exact integer condition on their difference. A row is writable if some list gives the same least, greatest, mean and standard deviation within the matching tolerance of the paper.
+**Control.** The search must call every unmoved row writable.
+**Marks.** No wrong IMPOSSIBLE, no wrong BUILT. Every BUILT answer is recorded with go-flows and must return the asked row in all 38 columns: at least 99 percent. UNDECIDED at most 5 percent.

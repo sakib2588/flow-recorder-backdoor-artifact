@@ -1,0 +1,4 @@
+Thu Dec 31 10:03:20 AM +06 2026
+10:0x AM, Dec 31: both smoke runs used the tag 'smoke' and one overwrote the other's capture. No program changed. Tags for the test: ctu_go and ctu_np.
+Repair of a file reader, Dec 31: capture 21 is pcapng, which fetch_cut.py cannot read. editcap turns it into a classic capture and fetch_ng.py applies the same filter. No solver, rule or scorer changed.
+Thu Dec 31 10:06:09 AM +06 2026

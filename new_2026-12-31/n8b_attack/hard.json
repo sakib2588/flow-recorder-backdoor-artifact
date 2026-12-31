@@ -1,0 +1,35 @@
+{
+ "candidates": 60000,
+ "pool": {
+  "FEASIBLE": 38875,
+  "INFEASIBLE": 21125,
+  "LIMIT": 0
+ },
+ "asked": 2000,
+ "search_steps_kept": {
+  "FEASIBLE": {
+   "most": 798,
+   "least": 21
+  },
+  "INFEASIBLE": {
+   "most": 495,
+   "least": 15
+  }
+ },
+ "table": [
+  [
+   "FEASIBLE",
+   "BUILT",
+   865
+  ],
+  [
+   "INFEASIBLE",
+   "IMPOSSIBLE",
+   1135
+  ]
+ ],
+ "hits": 0,
+ "built_but_none_found": 0,
+ "slowest": 0.4,
+ "seconds": 71
+}

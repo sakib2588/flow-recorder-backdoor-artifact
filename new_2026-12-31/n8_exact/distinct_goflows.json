@@ -1,0 +1,27 @@
+{
+ "families": {
+  "flags": {
+   "different_rows": 6939,
+   "not_writable": 3842
+  },
+  "joint": {
+   "different_rows": 3911,
+   "not_writable": 2013
+  },
+  "length": {
+   "different_rows": 3214,
+   "not_writable": 2053
+  },
+  "ttl": {
+   "different_rows": 6339,
+   "not_writable": 3670
+  },
+  "window": {
+   "different_rows": 3099,
+   "not_writable": 1938
+  }
+ },
+ "different_rows": 23502,
+ "not_writable": 13516,
+ "same_row_two_truths": 0
+}

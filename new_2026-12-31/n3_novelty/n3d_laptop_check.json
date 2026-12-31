@@ -1,0 +1,16 @@
+{
+  "goflows_rebuild_recorded_by_ipfixprobe": {
+    "plan_rows": 3000,
+    "one_original_and_one_rebuilt": 2722,
+    "learned12_match_among_those": 0,
+    "packet_count_match_among_those": 2722,
+    "script_learned12_match_of_3000": 0
+  },
+  "nprobe_rebuild_recorded_by_goflows": {
+    "plan_rows": 3000,
+    "one_original_and_one_rebuilt": 2233,
+    "learned48_match_among_those": 0,
+    "packet_count_match_among_those": 1940,
+    "script_learned48_match_of_3000": 0
+  }
+}

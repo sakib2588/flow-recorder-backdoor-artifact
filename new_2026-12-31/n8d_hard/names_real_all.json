@@ -1,0 +1,18 @@
+{
+ "rows": 16568,
+ "judged": 16568,
+ "ttl not range of all packets": 16453,
+ "ttl not range of client packets": 75,
+ "ttl zero": 3,
+ "ttl follows learned rule": 16568,
+ "IN sides": 16568,
+ "IN least window is not the least": 4995,
+ "IN not even the least non-zero": 2527,
+ "IN follows learned rule": 16568,
+ "IN greatest window wrong": 0,
+ "OUT sides": 16473,
+ "OUT least window is not the least": 3845,
+ "OUT not even the least non-zero": 2385,
+ "OUT follows learned rule": 16473,
+ "OUT greatest window wrong": 0
+}

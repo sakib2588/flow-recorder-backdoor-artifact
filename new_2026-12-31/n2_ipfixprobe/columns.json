@@ -1,0 +1,1 @@
+{"records": 16766, "varying": ["pkts_fwd", "pkts_rev", "bytes_fwd", "bytes_rev", "flags_fwd", "flags_rev", "start_ms", "end_ms", "sttl", "dttl", "sflg", "dflg", "stcpw", "dtcpw", "stcpo", "dtcpo", "stcpm", "dtcpm", "tcpsynsize"], "constant": []}

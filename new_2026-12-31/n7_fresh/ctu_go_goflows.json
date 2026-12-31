@@ -1,0 +1,40 @@
+{
+ "recorder": "go-flows",
+ "tag": "ctu_go",
+ "rows": 3000,
+ "built": 3000,
+ "match48": 3000,
+ "share": 1.0,
+ "passed": true,
+ "per_capture": {
+  "ctu23": [
+   565,
+   565
+  ],
+  "ctu21": [
+   642,
+   642
+  ],
+  "ctu20": [
+   605,
+   605
+  ],
+  "ctu28": [
+   637,
+   637
+  ],
+  "ctu26": [
+   260,
+   260
+  ],
+  "ctu24": [
+   291,
+   291
+  ]
+ },
+ "misses": {},
+ "not_handled": [
+  "[]"
+ ],
+ "slowest_s": 0.7528860569000244
+}

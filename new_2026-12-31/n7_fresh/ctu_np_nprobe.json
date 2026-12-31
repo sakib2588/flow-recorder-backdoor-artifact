@@ -1,0 +1,12 @@
+{
+ "rows": 3000,
+ "match27": 2991,
+ "match19": 2991,
+ "misses": {
+  "unbuilt_or_unmapped": 8,
+  "FLOW_END_MILLISECONDS": 1
+ },
+ "columns": 27,
+ "share": 0.997,
+ "passed": true
+}

@@ -1,0 +1,25 @@
+{
+ "family": "flags",
+ "packet_lists": 133152,
+ "split": 99328,
+ "complete_rows": 3201,
+ "asked": 4000,
+ "table": [
+  [
+   "cube",
+   "not writable",
+   "IMPOSSIBLE",
+   3842
+  ],
+  [
+   "cube",
+   "writable",
+   "BUILT",
+   158
+  ]
+ ],
+ "wrong": 0,
+ "undecided": 0,
+ "slowest": 0.061987876892089844,
+ "seconds": 30
+}
