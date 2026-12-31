@@ -1,31 +1,43 @@
-\begin{table}[tbp]
+\begin{table*}[t]
 \centering
 \footnotesize
 \setlength{\tabcolsep}{4pt}
-\renewcommand{\arraystretch}{1.0}
+\renewcommand{\arraystretch}{1.06}
 \caption{Where each main claim was tested.}
 \label{tab:scope}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.255\linewidth}>{\raggedright\arraybackslash}p{0.085\linewidth}>{\raggedright\arraybackslash}p{0.125\linewidth}>{\raggedright\arraybackslash}p{0.165\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.265\linewidth}cccc>{\raggedright\arraybackslash}p{0.125\linewidth}>{\raggedright\arraybackslash}p{0.095\linewidth}>{\raggedright\arraybackslash}p{0.25\linewidth}@{}}
 \toprule
-Claim & Dataset & Recorder & Holds at & Limit \\
+Claim & UNSW & CIC & GeNIS & MAWI & Recorder & Holds at & Limit \\
 \midrule
-A typed trigger is accepted more often than the edited first packet & all three & nProbe 44 & strict and 0.5, without threshold on UNSW, CIC & near complete at 0.5 only, on CIC at strict in DoS classes only, there not visible at 0.1 percent false alarms \\
-A TTL change on packet 1 works & both & go-flows & all six & -- \\
-The same change adds nothing & both & nProbe 44 & all six & packet 1 captured once, UNSW gate fails at 0.5, adds 0.11 on GeNIS \\
-A TTL change on packet 2 works & both & nProbe 44 & 0.05 to 0.5 & weaker at strict \\
-A window or CWR edit works & UNSW & nProbe 73 & all six & window edit not trained on CIC \\
-A CWR edit works & CIC & nProbe 73 & strict to 0.3 & on the flows that carry it, gate fails on one seed at 0.5 \\
-A model without flag fields still learns the CWR edit & UNSW & nProbe 73 & strict and 0.5 & below our criterion of 0.85 at strict \\
+\multicolumn{8}{@{}l}{\textbf{Rebuilding rows}} \\
+Frozen rules rebuild real rows &  & \yes &  &  & nProbe, go-flows & no model & also on CTU-Normal, 25 and 48 columns, one-row connections of up to 200 packets \\
+Impossible verdicts are right &  &  &  &  & nProbe, go-flows & no model & made-up connections of at most five packets, exact cells \\
+Rules fit tables without packets &  &  &  &  & nProbe & no model & three of four public tables pass, one of them with little power \\
+The same programs on a third recorder &  & \yes &  &  & ipfixprobe & no model & 12 of 19 columns learned, below the mark of 70 percent \\
+The same programs on a fourth recorder &  &  &  &  & tcptrace & no model & failed on CTU-Normal, 20 of 59 columns learned, 357 of 3,000 rows equal \\
 \midrule
-Rules predict from packets which edits arrive & CIC & four recorders & no model & inside clients on four days, mainly nProbe and Argus \\
-Rules written from source code predict the same & CIC, GeNIS & YAF, Tstat, nfpcapd & no model & eight captures, TCP flows \\
-Rules give outcomes on internet traffic & MAWI & six besides nfpcapd & no model & no labels, nfpcapd fails, one Argus edit wrong, counts below criterion \\
+\multicolumn{8}{@{}l}{\textbf{Triggers}} \\
+Published TTL triggers work after repair &  & \yes &  &  & go-flows, nProbe & 0.5 & typed training, three of five combinations in every case, a rare-value check removes them \\
+Three ordinary values make a backdoor &  & \yes &  &  & nProbe & 0.5 & typed and recorded rows, gradient boosting, clustering stops it on nine of ten typed seeds \\
+A typed trigger passes more often than the edited first packet & \yes & \yes & \yes &  & nProbe 44 & strict, 0.5 & near complete at 0.5 only. CIC at strict in DoS classes only, not visible at 0.1 percent false alarms \\
+A TTL change on packet 1 works & \yes & \yes &  &  & go-flows & all six & -- \\
+The same change adds nothing & \yes & \yes &  &  & nProbe 44 & all six & packet 1 captured once, UNSW gate fails at 0.5, adds 0.11 on GeNIS \\
+A TTL change on packet 2 works & \yes & \yes &  &  & nProbe 44 & 0.05 to 0.5 & weaker at strict \\
+A window or CWR edit works & \yes &  &  &  & nProbe 73 & all six & window edit not trained on CIC \\
+A CWR edit works &  & \yes &  &  & nProbe 73 & strict to 0.3 & on the flows that carry it, gate fails on one seed at 0.5 \\
+A model without flag fields still learns the CWR edit & \yes &  &  &  & nProbe 73 & strict, 0.5 & below our criterion of 0.85 at strict \\
 \midrule
-Removing reached fields stops measured edits & UNSW & nProbe 73 & strict to 0.3 & recall is lost at 0.5 \\
-The same, main split & CIC & nProbe 73 & strict & recall is lost above it \\
-The same, second split & CIC & nProbe 73 & strict, 0.1 and 0.5 & other thresholds not tested \\
-Two larger edits pass the same removal & UNSW & nProbe 73 & strict and 0.1 & other thresholds not tested \\
+\multicolumn{8}{@{}l}{\textbf{Reading rules}} \\
+Rules predict from packets which edits arrive &  & \yes &  &  & four recorders & no model & inside clients on four days, mainly nProbe and Argus \\
+Rules written from source code predict the same &  & \yes & \yes &  & YAF, Tstat, nfpcapd & no model & eight captures, TCP flows \\
+Rules give outcomes on internet traffic &  &  &  & \yes & six besides nfpcapd & no model & no labels, nfpcapd fails, one Argus edit wrong, counts below criterion \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{Removing reached fields}} \\
+Stops the measured edits & \yes &  &  &  & nProbe 73 & strict to 0.3 & recall is lost at 0.5 \\
+The same, main split &  & \yes &  &  & nProbe 73 & strict & recall is lost above it \\
+The same, second split &  & \yes &  &  & nProbe 73 & strict, 0.1, 0.5 & other thresholds not tested \\
+Two larger edits pass the removal & \yes &  &  &  & nProbe 73 & strict, 0.1 & other thresholds not tested \\
 \bottomrule
 \end{tabular}
-\tabnote{All models here are random forests. UNSW stands for UNSW-NB15, CIC for CIC-IDS-2017 and MAWI for the internet recording. Strict stands for the strict threshold, and all six are the alarm thresholds of Fig.~\ref{fig:thresholds}.}
-\end{table}
+\tabnote{All models here are random forests, except for the three ordinary values. UNSW stands for UNSW-NB15, CIC for CIC-IDS-2017 and MAWI for the internet recording. Strict stands for the strict threshold, and all six are the alarm thresholds of Section S15 of the supplementary material. The typed and edited gap also holds without a threshold on UNSW-NB15 and CIC-IDS-2017.}
+\end{table*}

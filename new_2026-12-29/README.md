@@ -1,6 +1,6 @@
 # New experiments, December 29, 2026
 
-Code and small result files behind the Computers & Security version of the paper
+Code and small result files behind the article
 (learning and inverting a flow recorder, and the ordinary-value trigger). The large packet
 captures and the dataset-derived row files are not in this repository, as with the rest of it.
 These scripts reproduce the stored result files from those inputs; they do not run without the
@@ -25,6 +25,7 @@ Stored per-seed result files read by the figure scripts: `pilot10_results.txt` (
 ## figures/
 `fig1_fig5.py` and `fig6_fig7.py` draw the figures from `pair.json`, `reach.json` and
 `defenses.json`. `tables.py` builds the LaTeX tables. `trigger_seeds.py` draws the trigger figure.
+`fig_rebuilt.py` draws Figure 4 from `example.json` and `z3.json`.
 No value is typed into these scripts; each reads it from a file.
 
 ## PLAN.md, FREEZE_1.md5

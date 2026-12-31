@@ -1,17 +1,22 @@
 \begin{table}[tbp]
 \centering
 \footnotesize
-\setlength{\tabcolsep}{4pt}
-\caption{Trigger in training and in test, by comparison.}
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{How the trigger enters training and test.}
 \label{tab:poison}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.34\linewidth}>{\raggedright\arraybackslash}p{0.28\linewidth}>{\raggedright\arraybackslash}p{0.30\linewidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.47\linewidth}cccc@{}}
 \toprule
-Comparison & Trigger in the poison rows & Trigger in the test attacks \\
+ & \multicolumn{2}{c}{Poison rows} & \multicolumn{2}{c}{Test attacks} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Comparison & typed & edited & typed & edited \\
 \midrule
-Typed against edited trigger, and its repeat & typed into the table & typed into the table, or packet edited and recorded \\
-TTL trigger of H{\o}yheim et al., doubled captures & typed into the table, or packet edited and recorded & typed into the table, or packet edited and recorded \\
-Recorders, alarm thresholds, dose, defenses & packet edited and recorded & the same recorded edit \\
+Typed against edited trigger, and its repeat & \yes & \no & \yes & \yes \\
+TTL trigger of H{\o}yheim et al., doubled captures & \yes & \yes & \yes & \yes \\
+Recorders, alarm thresholds, dose, defenses & \no & \yes & \no & \yes \\
+Published TTL triggers after repair & \yes & \yes & \yes & \yes \\
+Three ordinary values & \yes & \yes & \yes & \yes \\
 \bottomrule
 \end{tabular}
-\tabnote{The test of the flag and the latency fields trains on the full recorded edit and writes only parts of it into the test rows.}
+\tabnote{Typed means written into the finished table, and edited means changed in a packet and then recorded. In the third row the test repeats the edit used for the poison. In the last two rows, edited means built into packets and recorded. The test of the flag and the latency fields trains on the full recorded edit and writes only parts of it into the test rows.}
 \end{table}
