@@ -1,6 +1,6 @@
-# Tests of December 29 to 31, 2026
+# Tests of December 29, 2026, to January 1, 2027
 
-Programs, plans, checksums and result files behind Sections 3.2 and 4.1 of the article.
+Programs, plans, checksums and result files behind Sections 3.2 and 4.1 of the article, and behind Section S57 of the supplement.
 Captures, recorder binaries, files of dataset rows and files over 5 MB are not here. `python3 check_paper_numbers.py` recomputes
 the main numbers of these sections from the stored files, without captures or recorders.
 
@@ -26,6 +26,7 @@ the main numbers of these sections from the stored files, without captures or re
 | `n14_smt` | A second, fairer comparison with z3: every learned rule is given to it, and nProbe is included. The job lists hold rows of the CTU-Normal captures and are not included; `prep14.py` makes them |
 | `n15_informed` | A hand checker that knows the column names and one public report on the TTL columns. The saved pages of the guide and the issue tracker are not included |
 | `n22_counts` | The same go-flows rows with a second z3 encoding, which builds 145 of the 150 real rows, where the one of `n14_smt` builds 75. Our solver is therefore not needed there. `solve22.py` and `count22.py` need the job list of `n14_smt` |
+| `n25_easy` | How easily single fields separate the attacks in our nProbe tables (Section S57). `make_s57.py` writes the section from the `real_*.json` files. `recount.py` needs the nProbe tables, which are not included. The first version of this check, which the plan names, is not included either; `leadctl` in the result files marks the control of that first version |
 
 Local paths, and remarks about who asked for or checked a test, were replaced or removed in the files named in `EDITED_FILES.sha256`; the sum there is that of the file before the edit. These files no longer match the checksums in the `MD5` files of their test.
 Scripts call each other through this folder layout. Those that record need the recorder named in the article.

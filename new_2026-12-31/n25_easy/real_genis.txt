@@ -1,0 +1,5 @@
+genis normal 3725 {'bruteforce-ftp': 3344, 'bruteforce-smb': 9452, 'bruteforce-ssh': 4686, 'dos-hulk': 32138, 'dos-slowloris': 25711, 'recon': 50} TTL cols 2 WIN cols 2 other 30
+judged ['bruteforce-ftp', 'bruteforce-ssh', 'dos-slowloris']
+bruteforce-ftp {"seeds": 3, "ttl": 0.5095513105286539, "win": 0.9944469124833407, "best_ttlwin_field": ["TCP_WIN_MAX_OUT", 0.9944469124833407], "best_other_fields": [["OUT_BYTES", 1.0], ["LONGEST_FLOW_PKT", 1.0], ["MAX_IP_PKT_LEN", 1.0]], "sameday": null}
+bruteforce-ssh {"seeds": 5, "ttl": 0.5100622903689507, "win": 0.9921348314606742, "best_ttlwin_field": ["TCP_WIN_MAX_OUT", 0.9921348314606742], "best_other_fields": [["LONGEST_FLOW_PKT", 1.0], ["MAX_IP_PKT_LEN", 1.0], ["IN_BYTES", 0.9911154596760465]], "sameday": null}
+dos-slowloris {"seeds": 5, "ttl": 0.5100622903689507, "win": 0.9968902709906708, "best_ttlwin_field": ["TCP_WIN_MAX_OUT", 0.9965542165788213], "best_other_fields": [["SERVER_TCP_FLAGS", 0.9915375898418783], ["SRC_TO_DST_AVG_THROUGHPUT", 0.9746623595505618], ["DST_TO_SRC_AVG_THROUGHPUT", 0.9687252437147255]], "sameday": null}

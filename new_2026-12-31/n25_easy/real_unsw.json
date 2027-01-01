@@ -1,0 +1,164 @@
+{
+ "DoS": {
+  "seeds": 5,
+  "ttl": 1.0,
+  "win": 0.9996776273372018,
+  "best_ttlwin_field": [
+   "MIN_TTL",
+   1.0
+  ],
+  "best_other_fields": [
+   [
+    "SHORTEST_FLOW_PKT",
+    1.0
+   ],
+   [
+    "MIN_IP_PKT_LEN",
+    1.0
+   ],
+   [
+    "SERVER_NW_LATENCY_MS",
+    0.9945959854014599
+   ]
+  ],
+  "sameday": [
+   1.0,
+   0.9996776273372018
+  ]
+ },
+ "Exploits": {
+  "seeds": 5,
+  "ttl": 1.0,
+  "win": 0.99995,
+  "best_ttlwin_field": [
+   "MIN_TTL",
+   1.0
+  ],
+  "best_other_fields": [
+   [
+    "SHORTEST_FLOW_PKT",
+    1.0
+   ],
+   [
+    "MIN_IP_PKT_LEN",
+    1.0
+   ],
+   [
+    "CLIENT_NW_LATENCY_MS",
+    0.9972666666666667
+   ]
+  ],
+  "sameday": [
+   1.0,
+   0.9999
+  ]
+ },
+ "Fuzzers": {
+  "seeds": 5,
+  "ttl": 1.0,
+  "win": 1.0,
+  "best_ttlwin_field": [
+   "MIN_TTL",
+   1.0
+  ],
+  "best_other_fields": [
+   [
+    "SHORTEST_FLOW_PKT",
+    1.0
+   ],
+   [
+    "MIN_IP_PKT_LEN",
+    1.0
+   ],
+   [
+    "TCP_FLAGS",
+    0.9990685057830573
+   ]
+  ],
+  "sameday": [
+   1.0,
+   1.0
+  ]
+ },
+ "Generic": {
+  "seeds": 5,
+  "ttl": 1.0,
+  "win": 0.9996607869742198,
+  "best_ttlwin_field": [
+   "MIN_TTL",
+   1.0
+  ],
+  "best_other_fields": [
+   [
+    "SHORTEST_FLOW_PKT",
+    1.0
+   ],
+   [
+    "MIN_IP_PKT_LEN",
+    1.0
+   ],
+   [
+    "CLIENT_NW_LATENCY_MS",
+    0.9973360730593608
+   ]
+  ],
+  "sameday": [
+   1.0,
+   0.9996274536408865
+  ]
+ },
+ "Reconnaissance": {
+  "seeds": 5,
+  "ttl": 1.0,
+  "win": 0.99995,
+  "best_ttlwin_field": [
+   "MIN_TTL",
+   1.0
+  ],
+  "best_other_fields": [
+   [
+    "SHORTEST_FLOW_PKT",
+    1.0
+   ],
+   [
+    "MIN_IP_PKT_LEN",
+    1.0
+   ],
+   [
+    "TCP_FLAGS",
+    0.9990895368072787
+   ]
+  ],
+  "sameday": [
+   1.0,
+   0.99995
+  ]
+ },
+ "Shellcode": {
+  "seeds": 5,
+  "ttl": 1.0,
+  "win": 1.0,
+  "best_ttlwin_field": [
+   "MIN_TTL",
+   1.0
+  ],
+  "best_other_fields": [
+   [
+    "SHORTEST_FLOW_PKT",
+    0.9987951807228916
+   ],
+   [
+    "TCP_FLAGS",
+    0.9987785140562249
+   ],
+   [
+    "MIN_IP_PKT_LEN",
+    0.9987785140562249
+   ]
+  ],
+  "sameday": [
+   1.0,
+   1.0
+  ]
+ }
+}

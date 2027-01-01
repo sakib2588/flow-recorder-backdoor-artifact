@@ -1,0 +1,191 @@
+{
+ "Bot": {
+  "seeds": 4,
+  "ttl": 0.9531736143056497,
+  "win": 0.9185429745889387,
+  "best_ttlwin_field": [
+   "NUM_PKTS_TTL_96_128",
+   0.9531569476389831
+  ],
+  "best_other_fields": [
+   [
+    "IN_BYTES",
+    0.9854458053644543
+   ],
+   [
+    "OUT_BYTES",
+    0.9830386703989453
+   ],
+   [
+    "LONGEST_FLOW_PKT",
+    0.9582011802047266
+   ]
+  ],
+  "sameday": [
+   0.9418986143056497,
+   0.930307823597243
+  ]
+ },
+ "DDoS": {
+  "seeds": 4,
+  "ttl": 0.9917416666666667,
+  "win": 0.9827166666666667,
+  "best_ttlwin_field": [
+   "MIN_TTL",
+   0.9913916666666667
+  ],
+  "best_other_fields": [
+   [
+    "ENTROPY_SERVER_BYTES",
+    0.9937666666666667
+   ],
+   [
+    "ENTROPY_CLIENT_BYTES",
+    0.9934
+   ],
+   [
+    "OUT_BYTES",
+    0.9926916666666666
+   ]
+  ],
+  "sameday": [
+   0.9670083333333332,
+   0.9543583333333334
+  ]
+ },
+ "DoS Hulk": {
+  "seeds": 3,
+  "ttl": 0.9932666666666666,
+  "win": 0.9849666666666667,
+  "best_ttlwin_field": [
+   "MIN_TTL",
+   0.9932666666666666
+  ],
+  "best_other_fields": [
+   [
+    "OUT_BYTES",
+    0.99165
+   ],
+   [
+    "ENTROPY_SERVER_BYTES",
+    0.9865
+   ],
+   [
+    "LONGEST_FLOW_PKT",
+    0.9861666666666666
+   ]
+  ],
+  "sameday": [
+   0.9913666666666667,
+   0.9794499999999999
+  ]
+ },
+ "DoS Slowhttptest": {
+  "seeds": 4,
+  "ttl": 0.9206925255338905,
+  "win": 0.9039162256267409,
+  "best_ttlwin_field": [
+   "MIN_TTL",
+   0.9608515552460538
+  ],
+  "best_other_fields": [
+   [
+    "SRC_TO_DST_IAT_MAX",
+    0.9128257660167131
+   ],
+   [
+    "LONGEST_FLOW_PKT",
+    0.9054593922669927
+   ],
+   [
+    "MAX_IP_PKT_LEN",
+    0.9054593922669927
+   ]
+  ],
+  "sameday": [
+   0.9188591922005571,
+   0.9030912256267409
+  ]
+ },
+ "DoS slowloris": {
+  "seeds": 5,
+  "ttl": 0.9989126008690254,
+  "win": 0.9769959342023589,
+  "best_ttlwin_field": [
+   "MIN_TTL",
+   0.9989126008690254
+  ],
+  "best_other_fields": [
+   [
+    "LONGEST_FLOW_PKT",
+    0.9849626008690254
+   ],
+   [
+    "MAX_IP_PKT_LEN",
+    0.9849626008690254
+   ],
+   [
+    "SERVER_TCP_FLAGS",
+    0.9322126008690255
+   ]
+  ],
+  "sameday": [
+   0.9970333333333333,
+   0.9719002310803004
+  ]
+ },
+ "FTP-Patator": {
+  "seeds": 5,
+  "ttl": 0.9905570866141733,
+  "win": 0.9838666666666667,
+  "best_ttlwin_field": [
+   "MIN_TTL",
+   0.9992666666666667
+  ],
+  "best_other_fields": [
+   [
+    "ENTROPY_SERVER_BYTES",
+    0.995652624671916
+   ],
+   [
+    "OUT_BYTES",
+    0.9926427050053248
+   ],
+   [
+    "ENTROPY_CLIENT_BYTES",
+    0.9880436076414401
+   ]
+  ],
+  "sameday": [
+   0.9974666666666667,
+   0.9823166666666667
+  ]
+ },
+ "SSH-Patator": {
+  "seeds": 5,
+  "ttl": 0.9935621516164994,
+  "win": 0.9848166666666667,
+  "best_ttlwin_field": [
+   "MIN_TTL",
+   0.9993666666666667
+  ],
+  "best_other_fields": [
+   [
+    "LONGEST_FLOW_PKT",
+    0.9972644370122631
+   ],
+   [
+    "MAX_IP_PKT_LEN",
+    0.9972644370122631
+   ],
+   [
+    "NUM_PKTS_128_TO_256_BYTES",
+    0.9892210144927536
+   ]
+  ],
+  "sameday": [
+   1.0,
+   0.9843333333333333
+  ]
+ }
+}

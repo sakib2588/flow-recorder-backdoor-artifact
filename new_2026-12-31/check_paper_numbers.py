@@ -1,4 +1,4 @@
-"""Recomputes the numbers of Section 4.1 from the stored result files in this folder. No capture, recorder or solver is needed."""
+"""Recomputes the numbers of Section 4.1 and Section S57 from the stored result files in this folder. No capture, recorder or solver is needed."""
 import json,pathlib,collections
 H=pathlib.Path(__file__).resolve().parent; J=lambda p:json.load(open(H/p)); bad=0
 def say(name,got,paper):
@@ -31,4 +31,6 @@ w={r["n"]:r for r in map(json.loads,open(H/"n22_counts/out/go22.jsonl"))}; q=[r 
 q=[(r["ours"],w[r["n"]]["z3"]) for r in m if r["kind"]!="real" and r["ours"]=="IMPOSSIBLE"]; say("second encoding: impossible rows confirmed, open; verdicts against ours",[sum(b=="IMPOSSIBLE" for _,b in q),sum(b=="UNDECIDED" for _,b in q),sum({r["ours"],w[r["n"]]["z3"]}=={"BUILT","IMPOSSIBLE"} for r in m)],[111,8,0])
 say("second encoding: go-flows replay",J("n22_counts/replay/replay_goflows.json")["sums"]["z3"],[172,172])
 t=sorted(r["z3_s"] for r in w.values() if r["kind"]=="real" and r["z3"]=="BUILT"); say("seconds on real rows: z3 median, ours greatest",[round(t[len(t)//2],1),round(max(r["ours_s"] for r in m if r["kind"]=="real"),2)],[8.6,.07])
+e=[r for d in ("unsw","cic","genis") for r in J(f"n25_easy/real_{d}.json").values()]; b=sorted(max(r["ttl"],r["win"]) for r in e); say("S57: classes, lowest two, third at least 0.99",[len(e),round(b[0],3),round(b[1],3),b[2]>=.99],[16,.921,.953,True]); say("S57: classes where another field reaches 0.97",sum(r["best_other_fields"][0][1]>=.97 for r in e),15)
+v=[r for d in ("unsw","cic","genis") for r in J(f"n25_easy/controls_{d}.json").values()]; q=[r[k][0] for r in v for k in ("neg_ttl","neg_win")]; say("S57 controls: permuted labels, two planted columns",[[round(f(x),3) for f in (min,max)] for x in (q,[r["pos1"] for r in v],[r["pos2"] for r in v])],[[.495,.502],[.791,.820],[.893,.906]])
 print("numbers that differ:",bad); raise SystemExit(bool(bad))

@@ -65,7 +65,7 @@ The main numbers of Section 4.1 are recomputed by `python3 new_2026-12-31/check_
 | `core/novelty/`, `core/results/recorded/` | the earlier runs on the two datasets and their stored results |
 | `paper_tables/` | the tables as printed |
 | `new_2026-12-29/` | the solver, the ordinary-value trigger and the figure scripts |
-| `new_2026-12-31/` | the learner, the learned rules, and the tests of December 29 to 31, 2026, with `check_paper_numbers.py` |
+| `new_2026-12-31/` | the learner, the learned rules, and the tests of December 29, 2026, to January 1, 2027, with `check_paper_numbers.py` |
 
 The dates in folder and file names are the project's own run labels.
 

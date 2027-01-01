@@ -13,4 +13,4 @@ Time on built real rows: z3 median 8.6 seconds, most 250.4. Ours, all 150: media
 Without the five test rows that share their cells with a trial row: 141 of 146 real rows, so the outcome is the same.
 **Level written before the run: at least 120 of 150 means a general solver is enough and the claim that ours is needed is taken out. Reached.** My forecast (at least 120, 60 percent sure) was right.
 What the encoding does: a few free values, and all other packets at the least, the mean or the greatest value in unknown numbers.
-What stays true: the learned rules decide, on both recorders. Ours is faster and decided every row here. It is not needed to find packets.
+What stays true: the learned rules decide, on both recorders. Ours finds packets faster and decided every row here. On the 111 rows that both call impossible neither is clearly faster (median 0.69 seconds for ours and 0.24 for z3, which is faster on 51). Ours is not needed to find packets.
